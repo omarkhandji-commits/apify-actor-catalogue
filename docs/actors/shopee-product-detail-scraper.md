@@ -1,13 +1,13 @@
 ---
 title: "Shopee Price Tracker - Exact Price, Variants, Units Sold"
-description: "Shopee price tracker by product URL: exact price included, rating, SKU variants, description, images and the seller profile (followers, response rate). price_verified flag. Our fee $4 per 1,000 products, $3 from Nov 28, 2026, + supplier (~$4.20). All supplier fields included."
+description: "Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026, rows still billed. Our fee $3 per 1,000 products + supplier (~$4.20)."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Shopee Price Tracker - Exact Price, Variants, Units Sold
 
-Shopee price tracker by product URL: exact price included, rating, SKU variants, description, images and the seller profile (followers, response rate). price_verified flag. Our fee $4 per 1,000 products, $3 from Nov 28, 2026, + supplier (~$4.20). All supplier fields included.
+Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026, rows still billed. Our fee $3 per 1,000 products + supplier (~$4.20).
 
 **Run it on Apify:** [https://apify.com/om_kh/shopee-product-detail-scraper](https://apify.com/om_kh/shopee-product-detail-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ Shopee price tracker by product URL: exact price included, rating, SKU variants,
 |---|---|
 | **You give** | Shopee product links or item IDs |
 | **We do** | Read each product's page |
-| **You get** | One row per product: title, exact price, rating, SKU variants, description, category, images, specifications, option lists (colours, sizes), ship-from location, delivery estimate, units sold, favourites and the seller's profile (rating, followers, response rate, official shop), plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.004 per product ($0.003 from Nov 28, 2026, 12:00 UTC) + $0.002 per priced SKU variant, + $0.001 per run. Apify also bills the supplier Actor `lergassy/shopee-scraper` that this robot runs for you, at its own price (about $3.20 per 1,000 products + $0.005 per batch of up to 5). An item that returns an error is never charged |
+| **You get** | One row per product: title, SKU variants, description, category, images, specifications, option lists (colours, sizes), ship-from location, delivery estimate and the seller's profile (rating, followers, response rate, official shop), plus every field the supplier returns (`source_data`). Price, rating, units sold and favourites only when Shopee shows them |
+| **It costs** | $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run. Apify also bills the supplier Actor `lergassy/shopee-scraper` that this robot runs for you, at its own price (about $3.20 per 1,000 products + $0.005 per batch of up to 5). An item that returns an error is never charged |
 | **It does not** | Sign in to Shopee or place orders |
 
 ## Input fields

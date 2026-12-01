@@ -74,9 +74,9 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Reddit Keyword Search Scraper - Posts, Comments, Upvotes](reddit-posts-comments-scraper.md) — $0.75 per 1,000 posts from 25 November 2026, no start fee ($9 until then; lowered from $10 on 21 November 2026)
 - [Reddit Subreddit Posts Scraper - Upvotes, Comments, Media](reddit-subreddit-scraper.md) — $0.75 per 1,000 posts, no start fee (lowered on 21 November 2026 from $10)
 - [Reddit User Scraper API - Posts, Comments, Upvotes, Flair](reddit-user-scraper.md) — Our fee is $0.75 per 1,000 posts; the optional scheduled monitoring adds $0.005 per check (one-off runs never pay it)
-- [Redfin Search Scraper - Homes for Sale, Prices, Photos](redfin-scraper.md) — **$0.40 per 1,000 homes**, + $0.001 per run from Nov 24, 2026 (no start fee before)
+- [Redfin Search Scraper - Homes for Sale, Prices, Photos](redfin-scraper.md) — **$0.40 per 1,000 homes**, + $0.001 per run
 - [Review Cleaner & Deduplicator - Fakes, Duplicates, Score](reviews-cleaner-deduplicator.md) — $0.02 per review row delivered + $0.001 per run
-- [Shopee Price Tracker - Exact Price, Variants, Units Sold](shopee-product-detail-scraper.md) — $0.004 per product ($0.003 from Nov 28, 2026, 12:00 UTC) + $0.002 per priced SKU variant, + $0.001 per run
+- [Shopee Price Tracker - Exact Price, Variants, Units Sold](shopee-product-detail-scraper.md) — $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run
 - [Snapchat Profile Scraper - Subscribers, Bio, Spotlight](snapchat-profile-scraper.md) — $1.50 per 1,000 profiles, + $0.001 per Spotlight video if you ask for them, + $0.001 per run from Dec 2, 2026 (no start fee before)
 - [Stack Overflow Scraper - Questions, Answers, Vote Count](stack-overflow-scraper.md) — $2 per 1,000 questions + $0.001 per run
 - [Substack Posts Scraper - Newsletters, Subscribers, Likes](substack-scraper.md) — $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run from Dec 4, 2026 (no start fee before)
@@ -90,7 +90,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [TikTok Keyword Search Scraper - Views, New Videos](tiktok-search-scraper.md) — $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run
 - [TikTok Profile Videos Scraper - Views, Followers, Music](tiktok-profile-scraper.md) — $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run
 - [TikTok Shop Creator Finder](tiktok-shop-creator-finder.md) — $0.005 per qualified creator (since 21 Nov 2026; was $0.03) + $0.002 per shop activity signal, + $0.001 per run
-- [TikTok Shop Product Detail Scraper](tiktok-shop-product-detail-scraper.md) — $0.0125 per product + $0.002 per SKU variant, + $0.001 per run from Nov 26, 2026 (no start fee before)
+- [TikTok Shop Product Detail Scraper](tiktok-shop-product-detail-scraper.md) — $0.0125 per product + $0.002 per SKU variant, + $0.001 per run
 - [Tripadvisor Reviews Scraper API - Ratings, Owner Replies](tripadvisor-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2)
 - [Trustpilot Company Reviews Scraper - Rating, Text, Reviewer](trustpilot-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60)
 - [Truth Social Scraper API - Posts, Likes, ReTruths](truth-social-scraper.md) — $1 per 1,000 posts (from 4 December 2026: $3 per 1,000) + $0.001 per run
@@ -107,7 +107,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [YouTube Creator Lead Finder - Views, Niche, Email](youtube-creator-lead-finder.md) — $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run
 - [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$0.50 per 1,000 videos** (from 4 December 2026: $1.50 per 1,000) + $0.001 per run
 - [YouTube Search Scraper API - Videos, Views, $0.50/1K](vigia-youtube-search-monitor.md) — **$0.50 per 1,000 videos** + $0.001 per run
-- [YouTube Subtitle Scraper - Captions, SRT, Timestamps](youtube-transcript-scraper.md) — $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run from Nov 24, 2026 (no start fee before)
+- [YouTube Subtitle Scraper - Captions, SRT, Timestamps](youtube-transcript-scraper.md) — $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run
 - [YouTube Transcript Scraper - Full Text, Timestamps, Language](youtube-transcript-api.md) — **$1 per 1,000 transcripts, $2 per 1,000 from 13 December 2026.** 100 videos = $0.10 today, $0.20 from 13 December
-- [YouTube Video Transcript API - Text, Timestamps, JSON](video-transcript-api.md) — $2.50 per 1,000 transcripts: 100 videos = **$0.25**, + $0.001 per run from Nov 24, 2026 (no start fee before)
+- [YouTube Video Transcript API - Text, Timestamps, JSON](video-transcript-api.md) — $2.50 per 1,000 transcripts: 100 videos = **$0.25**, + $0.001 per run
 - [Zillow Scraper API - Listings, Zestimate, Price Cuts, ZIP](zillow-listings-scraper.md) — $5 per 1,000 listings today, $0.30 per 1,000 from 16 December 2026 + $0.001 per run

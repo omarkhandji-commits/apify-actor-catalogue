@@ -1,6 +1,6 @@
 ---
 title: "Shopee Price Tracker — Exact Price, Variants and Units Sold by Product Link"
-description: "Track Shopee prices: give product links, run it daily and get each day's exact price, SKU variants, units sold, rating and seller, as JSON, CSV or Google Sheets."
+description: "Track Shopee products by link: SKU variants and seller, plus price and units sold when Shopee shows them (often hidden from logged-out visitors)."
 ---
 
 [← All guides](index.md) · [All Actors](../all-actors.md)
@@ -9,7 +9,7 @@ description: "Track Shopee prices: give product links, run it daily and get each
 
 ## How do I track Shopee prices?
 
-Use the **Shopee Price Tracker** robot on Apify. Give it Shopee product links or item IDs; every run returns one row per product with the exact price (with a `price_verified` flag), rating, SKU variants, units sold, favourites, category, images and the seller's profile. Schedule it daily on the same links and keep the runs, or send them to Google Sheets, to build the price history: the robot itself does not store past prices.
+Use the **Shopee Price Tracker** robot on Apify. Give it Shopee product links or item IDs; every run returns one row per product with SKU variants, category, images and the seller's profile. Price, rating, units sold and favourites are filled only when Shopee shows them to logged-out visitors (`price_verified` says if the price is there; on 1 Dec 2026 none of 4 test products had one, and such rows are still billed). Schedule it daily on the same links and keep the runs, or send them to Google Sheets, to build the price history: the robot itself does not store past prices.
 
 **Try it:** [Shopee Price Tracker on Apify](https://apify.com/om_kh/shopee-product-detail-scraper) — click *Try for free*, the input is prefilled.
 
@@ -89,5 +89,5 @@ No. It does not sign in or place orders.
 - [AliExpress Product Search Scraper - Real Prices, Units Sold](https://apify.com/om_kh/aliexpress-search-scraper)
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I track Shopee prices?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Shopee Price Tracker robot on Apify. Give it Shopee product links or item IDs; every run returns one row per product with the exact price (with a `price_verified` flag), rating, SKU variants, units sold, favourites, category, images and the seller's profile. Schedule it daily on the same links and keep the runs, or send them to Google Sheets, to build the price history: the robot itself does not store past prices."}}, {"@type": "Question", "name": "Does it keep the price history?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each run gives the current price; keep the runs or send them to Google Sheets to see the history."}}, {"@type": "Question", "name": "Does it need a Shopee account?", "acceptedAnswer": {"@type": "Answer", "text": "No. It does not sign in or place orders."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I track Shopee prices?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Shopee Price Tracker robot on Apify. Give it Shopee product links or item IDs; every run returns one row per product with SKU variants, category, images and the seller's profile. Price, rating, units sold and favourites are filled only when Shopee shows them to logged-out visitors (`price_verified` says if the price is there; on 1 Dec 2026 none of 4 test products had one, and such rows are still billed). Schedule it daily on the same links and keep the runs, or send them to Google Sheets, to build the price history: the robot itself does not store past prices."}}, {"@type": "Question", "name": "Does it keep the price history?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each run gives the current price; keep the runs or send them to Google Sheets to see the history."}}, {"@type": "Question", "name": "Does it need a Shopee account?", "acceptedAnswer": {"@type": "Answer", "text": "No. It does not sign in or place orders."}}]}
 </script>
