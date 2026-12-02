@@ -1,13 +1,13 @@
 ---
 title: "Google Hotels Search Scraper - Prices, OTA Rates, Ratings"
-description: "Google Hotels search scraper that does not fail: 100% of runs succeeded in the last 30 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000."
+description: "Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Hotels Search Scraper - Prices, OTA Rates, Ratings
 
-Google Hotels search scraper that does not fail: 100% of runs succeeded in the last 30 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000.
+Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-hotels-scraper](https://apify.com/om_kh/google-hotels-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
