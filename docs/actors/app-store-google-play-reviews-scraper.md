@@ -1,13 +1,13 @@
 ---
 title: "App Store & Google Play Reviews Scraper - Ratings"
-description: "Bulk-download app reviews from the Apple App Store and Google Play in one run: rating, title, text, author, app version and date. Export to JSON, CSV or Excel, or call it as an API. No login needed. For app sentiment analysis, release-quality tracking and competitor research. $0.02 per review."
+description: "App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.02 per actionable review ($0.19 per 1,000 from 2 Dec), others free. JSON, CSV, API."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # App Store & Google Play Reviews Scraper - Ratings
 
-Bulk-download app reviews from the Apple App Store and Google Play in one run: rating, title, text, author, app version and date. Export to JSON, CSV or Excel, or call it as an API. No login needed. For app sentiment analysis, release-quality tracking and competitor research. $0.02 per review.
+App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.02 per actionable review ($0.19 per 1,000 from 2 Dec), others free. JSON, CSV, API.
 
 **Run it on Apify:** [https://apify.com/om_kh/app-store-google-play-reviews-scraper](https://apify.com/om_kh/app-store-google-play-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -15,8 +15,8 @@ Bulk-download app reviews from the Apple App Store and Google Play in one run: r
 
 | | |
 |---|---|
-| **You give** | Apple App Store and Google Play app IDs |
-| **We do** | Read the reviews from both stores in one run |
+| **You give** | Apple App Store and Google Play app IDs or links, or keywords to find the apps |
+| **We do** | Read the reviews from both stores, in the countries you choose, and filter them before billing |
 | **You get** | One row per review: store, rating, title, text, author, app version, helpful votes, country and date, with a topic and severity |
 | **It costs** | $0.02 per actionable review, $0.00019 ($0.19 per 1,000) from 2 December 2026, + $0.001 per run; other reviews are free. Optional scheduled monitoring: +$0.03 per check (one-off runs never pay it). The first 10 results of every run are free. For App Store reviews in bulk at $0.10 per 1,000, see our App Store Reviews API |
 | **It does not** | Sign in to the stores or reply to reviews |
@@ -25,15 +25,31 @@ Bulk-download app reviews from the Apple App Store and Google Play in one run: r
 
 | Field | Type | What it does |
 |---|---|---|
-| `appStoreApps` | array | iOS App Store apps to monitor. |
-| `playStoreApps` | array | Google Play apps to monitor. |
+| `appStoreApps` | array | iOS App Store apps. |
+| `playStoreApps` | array | Google Play apps. |
+| `apps` | array | One list of app ids, package names or store links: each one is sent to its own store. |
+| `searchKeywords` | array | Each keyword is searched in both stores and the apps found are read. |
+| `maxAppsPerSearch` | integer | How many apps each search returns, per store. Default: `10`. |
+| `searchStores` | array | Empty = both. |
+| `maxReviewsPerApp` | integer | How many reviews to read per app and country (1 to 5,000; Apple's public feed stops at 500 per country). Default: `50`. |
+| `countries` | array | Two-letter store countries (us, gb, de, jp...). Default: `["us"]`. |
+| `language` | string | Two-letter code, default en. |
+| `sortBy` | string | Order of the delivered reviews. |
+| `minScore` | integer | Keep reviews with at least this many stars. |
+| `maxScore` | integer | Keep reviews with at most this many stars, e.g. 2 for complaints. |
+| `keywords` | array | Keep reviews whose title or text contains one of these. |
+| `dateFrom` | string | A date (YYYY-MM-DD) or an age such as 30 days. |
+| `dateTo` | string | A date (YYYY-MM-DD). |
+| `developerReplyFilter` | string | Keep reviews by whether the developer answered. Default: `"all"`. |
+| `minThumbsUp` | integer | Keep reviews with at least this many helpful votes. |
+| `minReviewLength` | integer | Keep reviews with at least this many characters. |
+| `includeAppInfo` | boolean | Adds app_name, app_developer, app_rating and app_rating_count. Default: `true`. |
 | `currentReviews` | array | Skip the chained fetch and pass review data directly. |
 | `previousReviews` | array | Reviews from the prior run; used to identify new reviews when not using persistent monitor mode. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained App Store reviews actor", "authorization"`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
-| `maxReviewsPerApp` | integer | Newest reviews to read for each app and store (up to 500). Default: `50`. |
 
 ## Example output
 

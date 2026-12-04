@@ -1,13 +1,13 @@
 ---
 title: "Google News Scraper - Headlines, Source, Date, API"
-description: "Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $2 per 1,000 articles ($3 from Nov 12)."
+description: "Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $3 per 1,000 articles."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google News Scraper - Headlines, Source, Date, API
 
-Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $2 per 1,000 articles ($3 from Nov 12).
+Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $3 per 1,000 articles.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-news-scraper](https://apify.com/om_kh/google-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

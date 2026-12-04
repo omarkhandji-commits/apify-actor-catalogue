@@ -31,7 +31,7 @@ YouTube comments and replies scraper: youTube comments scraper: up to 50,000 com
 | `sortBy` | string | Newest first (default) or YouTube's Top comments order. Default: `"newest"`. |
 | `includeReplies` | boolean | Open every comment thread and return its replies too. Default: `false`. |
 | `maxRepliesPerComment` | integer | How many replies to read under each comment (1 to 1,000). Default: `100`. |
-| `oldestCommentDate` | string | YYYY-MM-DD. |
+| `oldestCommentDate` | string | A date (YYYY-MM-DD) or an age such as 3 days or 2 months. |
 | `currentItems` | array | Optional: pass records you already have instead of fetching them from YouTube. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "YouTube public endpoints (first-party)", "authori`. |

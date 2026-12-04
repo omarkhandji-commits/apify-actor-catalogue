@@ -1,13 +1,13 @@
 ---
 title: "1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo"
-description: "1688 reverse image search: 1688 supplier finder by product photo: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Our fee $0.012 per match + supplier."
+description: "1688 reverse image search: 1688 supplier finder by product photo: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Fee $0.012/match ($0.0035 from 3 Dec) + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # 1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo
 
-1688 reverse image search: 1688 supplier finder by product photo: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Our fee $0.012 per match + supplier.
+1688 reverse image search: 1688 supplier finder by product photo: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Fee $0.012/match ($0.0035 from 3 Dec) + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-reverse-image-product-finder](https://apify.com/om_kh/1688-reverse-image-product-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ description: "1688 reverse image search: 1688 supplier finder by product photo: 
 | **You give** | Links to product photos |
 | **We do** | Search 1688 by image and check each matching supplier |
 | **You get** | One row per match (the Matches table view lists each product on its own line): price range in CNY and USD, minimum order quantity (MOQ), price per quantity tier, units sold, repeat-buyer rate, supplier name, type, city, province, years on 1688, score and factory audit, the factory link and the source page behind every match, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.012 per match (**$0.0035 from 3 December 2026**) + $0.002 per image + $0.001 per supplier check, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $1.40 per 1,000 matches with 10 matches per photo, read on 2026-11-10; **about $2.35 from 25 November 2026**, when it starts billing the English title). The first 3 results of every run are free of this robot's fee; an item that returns an error is never charged |
+| **It costs** | $0.012 per match (**$0.0035 from 3 December 2026**) + $0.002 per image + $0.001 per supplier check, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $2.35 per 1,000 matches with 10 matches per photo, English titles included, read on 2026-11-27). The first 3 results of every run are free of this robot's fee; an item that returns an error is never charged |
 | **It does not** | Sign in to 1688, place orders or contact sellers |
 
 ## Input fields

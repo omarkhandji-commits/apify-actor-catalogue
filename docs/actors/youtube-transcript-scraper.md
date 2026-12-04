@@ -18,7 +18,7 @@ YouTube subtitle scraper and downloader for videos and whole channels: every cap
 | **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, or whole channels |
 | **We do** | Read YouTube's own subtitles, human-written first, in the language you choose |
 | **You get** | One row per video: every caption line with its start time and duration, plus the full text |
-| **It costs** | $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run from Nov 24, 2026 (no start fee before). Videos without captions are never charged; the first result of every run is free |
+| **It costs** | $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run. Videos without captions are never charged; the first result of every run is free |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
 
 ## Input fields

@@ -18,7 +18,7 @@ Amazon review details scraper: bulk-download product reviews with rating, title,
 | **You give** | Amazon ASINs or product links |
 | **We do** | Read each product's reviews and flag unusual review spikes |
 | **You get** | One row per review: rating, title, text, date, verified purchase, Vine, helpful votes and photos, plus the product's rating and review counts, plus every field the supplier returns (`source_data`) |
-| **It costs** | $20 per 1,000 reviews, $0.45 per 1,000 from 2 December 2026, + $0.001 per run. Optional scheduled monitoring: +$0.45 per check ($0.008 from 2 December 2026) (one-off runs never pay it). Apify also bills the supplier Actor `axesso_data/amazon-reviews-scraper` that this robot runs for you, at its own price (about $0.90 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $20 per 1,000 reviews, $0.45 per 1,000 from 2 December 2026, + $0.001 per run. Optional scheduled monitoring: +$0.45 per check ($0.008 from 2 December 2026) (one-off runs never pay it). Apify also bills the supplier Actor `axesso_data/amazon-reviews-scraper` that this robot runs for you, at its own price (about $0.90 per 1,000 results, $1.50 from 3 December 2026). The first 10 results of every run are free of this robot's fee. |
 | **It does not** | Sign in to Amazon or write reviews |
 
 ## Input fields

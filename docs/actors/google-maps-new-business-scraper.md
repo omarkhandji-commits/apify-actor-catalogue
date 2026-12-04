@@ -18,7 +18,7 @@ New business leads from Google Maps: give a city and category, get the businesse
 | **You give** | A city and a business category |
 | **We do** | Search Google Maps and compare with your previous check |
 | **You get** | One row per business newly listed since your last check: name, category, address, phone, website, rating, review count, coordinates and link |
-| **It costs** | $10 per 1,000 new businesses today, $3 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.08 per check today, $0.01 from 16 December 2026 (one-off runs never pay it). The first 10 results of every run are free. |
+| **It costs** | $10 per 1,000 new businesses today, $3 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.08 per check today, $0.01 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `compass/crawler-google-places` that this robot runs for you, at its own price (about $4 per 1,000 places read on the free plan, $3 on Bronze, read on 2026-11-27; every place read counts, new or not). The first 10 results of every run are free of this robot's fee. |
 | **It does not** | Prove a business just opened: "new" means it was not in the results at your previous check |
 
 ## Input fields

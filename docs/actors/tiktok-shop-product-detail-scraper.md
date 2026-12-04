@@ -18,7 +18,7 @@ TikTok Shop product detail with verified price, exact SKU variants, stock and se
 | **You give** | TikTok Shop product links |
 | **We do** | Read each product and verify its price |
 | **You get** | One row per product: title, verified price, named SKU variants (e.g. `Color: Red`), stock and seller, description, photos, category, rating and review count, original price and discount, shipping price, units sold, sales in the last 30 days, total sales value (GMV), creator videos and affiliate creators, every value with its source link and a verification flag, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.0125 per product + $0.002 per SKU variant, + $0.001 per run from Nov 26, 2026 (no start fee before). Apify also bills the supplier Actor `pratikdani/tiktok-shop-scraper` that this robot runs for you, at its own price (about $0.025 per product on the free plan, $0.015 on paid plans), so about **$0.0375 per product in total**. An item that returns an error is never charged |
+| **It costs** | $0.0125 per product + $0.002 per SKU variant, + $0.001 per run. Apify also bills the supplier Actor `pratikdani/tiktok-shop-scraper` that this robot runs for you, at its own price (about $0.025 per product on the free plan, $0.015 on paid plans), so about **$0.0375 per product in total**. An item that returns an error is never charged |
 | **It does not** | Sign in to TikTok or place orders |
 
 ## Input fields

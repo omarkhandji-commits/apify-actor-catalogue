@@ -18,7 +18,7 @@ Redfin search scraper: every home for sale in a city, county or neighborhood: pr
 | **You give** | A Redfin city, county or neighborhood link, or home links |
 | **We do** | Read every home for sale in that area, not just the first page |
 | **You get** | One row per home: price, beds, baths, square feet, price per square foot against the area median, HOA, days on market, open houses, facts, description, broker, GPS and photos |
-| **It costs** | **$0.40 per 1,000 homes**, + $0.001 per run from Nov 24, 2026 (no start fee before). Links that fail and homes your filters drop are never charged |
+| **It costs** | **$0.40 per 1,000 homes**, + $0.001 per run. Links that fail and homes your filters drop are never charged |
 | **It does not** | Sign in to Redfin or contact agents |
 
 ## Input fields
