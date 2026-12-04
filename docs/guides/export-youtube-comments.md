@@ -96,7 +96,7 @@ No YouTube API quota applies.
 ## Related
 
 - [YouTube Transcript Scraper - Full Text, Timestamps, Language](https://apify.com/om_kh/youtube-transcript-api)
-- [YouTube Channel Videos Scraper - Exact Views, $0.50/1K](https://apify.com/om_kh/youtube-channel-videos-scraper)
+- [YouTube Channel Videos Scraper - Exact Views, $1.50/1K](https://apify.com/om_kh/youtube-channel-videos-scraper)
 - [YouTube Search Scraper - Videos, Views, $0.50/1K](https://apify.com/om_kh/vigia-youtube-search-monitor)
 
 <script type="application/ld+json">

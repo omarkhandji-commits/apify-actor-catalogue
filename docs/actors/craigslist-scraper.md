@@ -1,13 +1,13 @@
 ---
 title: "Craigslist Classifieds Scraper - Listings, Prices, Photos"
-description: "Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, + $0.001 per run from Dec 4, 2026."
+description: "Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, $1.50 with details."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Craigslist Classifieds Scraper - Listings, Prices, Photos
 
-Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, + $0.001 per run from Dec 4, 2026.
+Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, $1.50 with details.
 
 **Run it on Apify:** [https://apify.com/om_kh/craigslist-scraper](https://apify.com/om_kh/craigslist-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Craigslist classifieds scraper by search or posting link, any city: title, price
 | **You give** | Craigslist search links or single posting links, or cities with a category and keywords |
 | **We do** | Read the listings, beyond Craigslist's 360-result limit |
 | **You get** | One row per listing: title, price, currency, date, region, category name, GPS, photos and link; option: full description, attributes as a key → value map (bedrooms, condition, odometer, make...), city, state and ZIP code, subcategory, post ID and reply token |
-| **It costs** | $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run from Dec 4, 2026 (no start fee before). The first 20 listings of every run are free. No supplier fee |
+| **It costs** | $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run. The first 20 listings of every run are free. No supplier fee |
 | **It does not** | Reveal the poster's hidden contact (Craigslist relays it); emails and phone numbers written in the posting text are extracted |
 
 ## Input fields

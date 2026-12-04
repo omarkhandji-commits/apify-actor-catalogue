@@ -1,13 +1,13 @@
 ---
 title: "Telegram Channel Posts Scraper - Views, Reactions"
-description: "Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.50 per 1,000 posts."
+description: "Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.40 per 1,000 posts."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Telegram Channel Posts Scraper - Views, Reactions
 
-Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.50 per 1,000 posts.
+Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.40 per 1,000 posts.
 
 **Run it on Apify:** [https://apify.com/om_kh/telegram-channel-scraper](https://apify.com/om_kh/telegram-channel-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Telegram channel posts scraper: scrape public Telegram channels: post text, date
 | **You give** | Public Telegram channel names or links |
 | **We do** | Read each channel's public web preview |
 | **You get** | One row per post: text, date, views, reactions, photos, video flag, links and forwards, with the channel's title and subscriber count |
-| **It costs** | $0.50 per 1,000 posts (lowered to $0.40 on 4 December 2026) + $0.001 per run. The last 1,000 posts of 10 channels = **$5**. No supplier fee |
+| **It costs** | $0.40 per 1,000 posts + $0.001 per run. The last 1,000 posts of 10 channels = **$4**. No supplier fee |
 | **It does not** | Read private channels, groups or member lists, or need a phone number |
 
 ## Input fields

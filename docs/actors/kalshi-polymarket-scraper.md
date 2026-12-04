@@ -1,13 +1,13 @@
 ---
 title: "Polymarket & Kalshi API - Prediction Market Odds"
-description: "Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1 per 1,000 markets."
+description: "Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1/1K markets, $3 from Dec 19."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Polymarket & Kalshi API - Prediction Market Odds
 
-Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1 per 1,000 markets.
+Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1/1K markets, $3 from Dec 19.
 
 **Run it on Apify:** [https://apify.com/om_kh/kalshi-polymarket-scraper](https://apify.com/om_kh/kalshi-polymarket-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Polymarket & Kalshi API: prediction-market odds in one table: implied probabilit
 | **You give** | Topics (elections, the Fed, crypto, sports...) or nothing, for the biggest markets |
 | **We do** | Read Kalshi and Polymarket |
 | **You get** | One row per market: implied probability, yes price, bid / ask, spread, 24-hour move, volume, liquidity, open interest, close time, resolution rules, No price, resolved outcome, resolution source, event and token IDs, bid / ask size, optional live order book |
-| **It costs** | $1 per 1,000 markets + $0.001 per run. A daily snapshot of 200 markets for a month = **$6**. The first 20 rows of every run are free. No supplier fee |
+| **It costs** | $1 per 1,000 markets today, $3 from 19 December 2026, + $0.001 per run. A daily snapshot of 200 markets for a month = **$6** today, **$18** from 19 December. The first 20 rows of every run are free. No supplier fee |
 | **It does not** | Place trades or give financial advice |
 
 ## Input fields

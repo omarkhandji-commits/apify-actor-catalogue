@@ -1,13 +1,13 @@
 ---
 title: "Truth Social Scraper API - Posts, Likes, ReTruths"
-description: "Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $1 per 1,000 posts."
+description: "Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $3 per 1,000 posts."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Truth Social Scraper API - Posts, Likes, ReTruths
 
-Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $1 per 1,000 posts.
+Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $3 per 1,000 posts.
 
 **Run it on Apify:** [https://apify.com/om_kh/truth-social-scraper](https://apify.com/om_kh/truth-social-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Truth Social scraper API: public accounts and posts with text, date, replies, Re
 | **You give** | Public Truth Social account names |
 | **We do** | Read each account's posts, back to any date |
 | **You get** | One row per post: text, date, likes, ReTruths, replies, media, links, hashtags and mentions, with the account's followers and verified badge |
-| **It costs** | $1 per 1,000 posts (from 4 December 2026: $3 per 1,000) + $0.001 per run. The first 20 posts of every run are free; an account that does not exist is never charged. No supplier fee |
+| **It costs** | $3 per 1,000 posts + $0.001 per run. The first 20 posts of every run are free; an account that does not exist is never charged. No supplier fee |
 | **It does not** | Search by keyword or show trends (Truth Social needs a login for those) |
 
 ## Input fields

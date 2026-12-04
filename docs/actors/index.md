@@ -28,7 +28,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K](civitai-scraper.md) — **$0.35 per 1,000 models** + $0.001 per run
 - [Coles Scraper - Australia Prices, Specials, Barcodes](coles-australia-scraper.md) — $1 per 1,000 products, $3 per 1,000 with details, no start fee
 - [Company Careers Page Scraper - Jobs from Any Career Site](careers-page-scraper.md) — **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans)
-- [Craigslist Classifieds Scraper - Listings, Prices, Photos](craigslist-scraper.md) — $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run from Dec 4, 2026 (no start fee before)
+- [Craigslist Classifieds Scraper - Listings, Prices, Photos](craigslist-scraper.md) — $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run
 - [eBay Sold Listing Prices Scraper - Sold Price, Date, Title](ebay-sold-listings-scraper.md) — $10 per 1,000 sold listings today, $2 per 1,000 from 16 December 2026 + $0.001 per run
 - [Etsy Listings Scraper - Price, Stock, Ratings](etsy-listings-scraper.md) — $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run
 - [Eventbrite Events Scraper - Prices, Organizers $2/1K](eventbrite-scraper.md) — $2 per 1,000 events (organizer details included) + $0.001 per run
@@ -68,7 +68,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Medium Scraper - Articles, Full Text, Tags $2/1K](medium-scraper.md) — $2 per 1,000 articles + $0.001 per run
 - [Netherlands Company Registry Scraper - Name, KVK, Status](netherlands-company-registry-scraper.md) — $0.012 per company, $0.002 from 6 December 2026, + $0.001 per run
 - [New Business Leads - New Google Maps Listings by City](google-maps-new-business-scraper.md) — $10 per 1,000 new businesses today, $3 per 1,000 from 16 December 2026 + $0.001 per run
-- [Polymarket & Kalshi API - Prediction Market Odds](kalshi-polymarket-scraper.md) — $1 per 1,000 markets + $0.001 per run
+- [Polymarket & Kalshi API - Prediction Market Odds](kalshi-polymarket-scraper.md) — $1 per 1,000 markets today, $3 from 19 December 2026, + $0.001 per run
 - [Product Hunt Leaderboard Scraper - Daily Launches, Upvotes](product-hunt-scraper.md) — $7.50 per 1,000 launches today, $1 per 1,000 from 16 December 2026 + $0.001 per run
 - [Quora Search Scraper - Questions, Answers, Views by Keyword](quora-scraper.md) — $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run
 - [Reddit Keyword Search Scraper - Posts, Comments, Upvotes](reddit-posts-comments-scraper.md) — $0.75 per 1,000 posts from 25 November 2026, no start fee ($9 until then; lowered from $10 on 21 November 2026)
@@ -82,7 +82,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Substack Posts Scraper - Newsletters, Subscribers, Likes](substack-scraper.md) — $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run from Dec 4, 2026 (no start fee before)
 - [Taobao 淘宝 & Tmall 天猫 Product Detail Scraper - Real Price](taobao-tmall-product-scraper.md) — $0.005 per product ($0.002 from Nov 28, 2026, 12:00 UTC) + $0.002 per SKU variant + $0.001 per verified coupon price, + $0.001 per run
 - [TED Europa Tenders Scraper - EU Public Procurement, Winners](eu-tenders-scraper.md) — $1.50 per 1,000 notices + $0.001 per run
-- [Telegram Channel Posts Scraper - Views, Reactions](telegram-channel-scraper.md) — $0.50 per 1,000 posts (lowered to $0.40 on 4 December 2026) + $0.001 per run
+- [Telegram Channel Posts Scraper - Views, Reactions](telegram-channel-scraper.md) — $0.40 per 1,000 posts + $0.001 per run
 - [ThomasNet Supplier Scraper - Name, Address, Verified Status](thomasnet-supplier-scraper.md) — $0.011 per verified supplier, $0.0025 from 2 December 2026, + $0.001 per run
 - [Threads Replies Scraper API - Comments, Likes $2/1K](threads-replies-scraper.md) — $2 per 1,000 replies, + $0.001 per run
 - [TikTok Hashtag Posts Scraper - Views, Creator Bio, Music](vigia-tiktok-hashtag-monitor.md) — $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run
@@ -93,7 +93,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [TikTok Shop Product Detail Scraper](tiktok-shop-product-detail-scraper.md) — $0.0125 per product + $0.002 per SKU variant, + $0.001 per run
 - [Tripadvisor Reviews Scraper API - Ratings, Owner Replies](tripadvisor-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2)
 - [Trustpilot Company Reviews Scraper - Rating, Text, Reviewer](trustpilot-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60)
-- [Truth Social Scraper API - Posts, Likes, ReTruths](truth-social-scraper.md) — $1 per 1,000 posts (from 4 December 2026: $3 per 1,000) + $0.001 per run
+- [Truth Social Scraper API - Posts, Likes, ReTruths](truth-social-scraper.md) — $3 per 1,000 posts + $0.001 per run
 - [Twitch Clips Scraper - Clips, View Counts, Creator Names](twitch-clips-scraper.md) — $5 per 1,000 clips today, $1 per 1,000 from 16 December 2026 + $0.001 per run
 - [Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies](twitter-x-search-scraper.md) — $1 per 1,000 posts today, $0.32 per 1,000 from 16 December 2026. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.25 per 1,000), so about **$1.25 per 1,000 in total today ($0.57 from 16 December 2026)**
 - [Website Screenshot Generator API - Full Page, PDF $2.50/1K](website-screenshot-api.md) — $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB)
@@ -105,7 +105,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [YouTube Channel Transcripts Scraper - Every Video to Text](youtube-channel-transcripts.md) — $5 per 1,000 transcripts until 21 December 2026, then **$1 per 1,000**: a 100-video channel = **$0.50** now, **$0.10** from 21 December, + $0.001 per run
 - [YouTube Comments & Replies Scraper - Playlists $0.40/1K](youtube-comments-scraper.md) — **$0.40 per 1,000 comments** + $0.001 per run
 - [YouTube Creator Lead Finder - Views, Niche, Email](youtube-creator-lead-finder.md) — $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run
-- [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$0.50 per 1,000 videos** (from 4 December 2026: $1.50 per 1,000) + $0.001 per run
+- [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$1.50 per 1,000 videos** + $0.001 per run
 - [YouTube Search Scraper API - Videos, Views, $0.50/1K](vigia-youtube-search-monitor.md) — **$0.50 per 1,000 videos** + $0.001 per run
 - [YouTube Subtitle Scraper - Captions, SRT, Timestamps](youtube-transcript-scraper.md) — $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run
 - [YouTube Transcript Scraper - Full Text, Timestamps, Language](youtube-transcript-api.md) — **$1 per 1,000 transcripts, $2 per 1,000 from 13 December 2026.** 100 videos = $0.10 today, $0.20 from 13 December

@@ -106,7 +106,7 @@ Use [YouTube Creator Lead Finder](https://apify.com/om_kh/youtube-creator-lead-f
 ## Related
 
 - [YouTube Creator Lead Finder - Views, Niche, Email](https://apify.com/om_kh/youtube-creator-lead-finder)
-- [YouTube Channel Videos Scraper - Exact Views, $0.50/1K](https://apify.com/om_kh/youtube-channel-videos-scraper)
+- [YouTube Channel Videos Scraper - Exact Views, $1.50/1K](https://apify.com/om_kh/youtube-channel-videos-scraper)
 - [Instagram Following & Related Profiles Scraper - Full List](https://apify.com/om_kh/instagram-following-scraper)
 
 <script type="application/ld+json">
