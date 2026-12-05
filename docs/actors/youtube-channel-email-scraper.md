@@ -31,6 +31,9 @@ YouTube business email scraper: find more YouTube creator emails: from the bio, 
 | `minSubscribers` | integer | Optional, keyword search only: skip channels below this size. |
 | `maxSubscribers` | integer | Optional, keyword search only: skip channels above this size (micro-influencers). |
 | `country` | string | Optional: keep only channels whose About page shows this country (e.g. United States, France). |
+| `language` | string | Optional two-letter language (es, fr, de, pt...): YouTube ranks the keyword search in that language. |
+| `joinedAfter` | string | YYYY-MM-DD: keep only channels created on or after this date. Unknown dates are left out and not billed. |
+| `joinedBefore` | string | YYYY-MM-DD: keep only channels created on or before this date. |
 | `followWebsites` | boolean | When the bio has no email, open the creator's own links (website contact, about and legal pages, Linktree-type pages) and then the descriptions of the 5 latest videos to find a public email. Default: `true`. |
 | `includeActivity` | boolean | Adds lastUploadAt, daysSinceLastUpload and recentAvgViews (average views of the 10 latest videos) to every channel, so you can skip inactive creators. Default: `true`. |
 | `onlyWithEmail` | boolean | Hide checked channels without a public email from the results. Default: `false`. |
