@@ -34,6 +34,9 @@ Polymarket & Kalshi API: prediction-market odds in one table: implied probabilit
 | `sortBy` | string | 24h volume (default), total volume, liquidity or closing soonest. Default: `"volume24h"`. |
 | `includeOrderbook` | boolean | Add an orderbook object to each market (YES side): the best bids and asks with their size, read live from Kalshi and the Polymarket CLOB. Default: `false`. |
 | `orderbookDepth` | integer | How many price levels per side (1 to 50). Default: `10`. |
+| `historyDays` | integer | 0 = off. 1 to 30: daily price of each market over that many days (priceHistory) and its change (priceChangeOverPeriod). Default: `0`. |
+| `compareAcrossPlatforms` | boolean | The same market on the other exchange with the price gap (crossPlatformMatch). Same numbers, same direction, same qualifiers only. Default: `false`. |
+| `compareMinScore` | number | Share of shared words needed for a match (0.2 to 1). Default: `0.5`. |
 | `analyzeWithAi` | boolean | Add an ai object to each market: what it asks, what settles it, key factors and ambiguities in its rules. Default: `false`. |
 | `anthropicApiKey` | string | Needed only for the AI analysis. |
 | `aiModel` | string | Claude model ID, e.g. claude-opus-5-5 (default), claude-sonnet-5-5 or claude-haiku-4-5 for a lower cost. Default: `"claude-opus-5-5"`. |
