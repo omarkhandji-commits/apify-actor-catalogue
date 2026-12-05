@@ -11,7 +11,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 
 - [11st (11번가) Korea Product Scraper - Prices, Sales $0.90/1K](11st-korea-product-scraper.md) — $0.90 per 1,000 products + $0.001 per run
 - [1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader](1688-wholesale-supplier-scraper.md) — $0.0028 per product (since 21 Nov 2026; was $0.012) + $0.002 per verified supplier + $0.0008 per price tier, + $0.001 per run
-- [1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo](1688-reverse-image-product-finder.md) — $0.012 per match (**$0.0035 from 3 December 2026**) + $0.002 per image + $0.001 per supplier check, + $0.001 per run
+- [1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo](1688-reverse-image-product-finder.md) — $0.0035 per match + $0.002 per image + $0.001 per supplier check, + $0.001 per run
 - [AliExpress (速卖通) Image Search - Find Products by Photo](visual-product-matcher.md) — $0.003 per match (since 21 Nov 2026; was $0.015) + $0.002 per image + $0.001 per run
 - [AliExpress Product Search Scraper - Real Prices, Units Sold](aliexpress-search-scraper.md) — $1.50 per 1,000 products (since 21 Nov 2026; was $3), + $0.001 per run
 - [Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime](amazon-best-sellers-scraper.md) — $10 per 1,000 products today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run
@@ -42,7 +42,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20)
 - [Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
 - [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $7.50 per 1,000 unanswered questions today, $0.50 per 1,000 from 16 December 2026, + $0.001 per run
-- [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run from Dec 4, 2026 (no start fee before)
+- [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run
 - [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $4 per 1,000 jobs on the free plan, $3.40 to $2.20 on paid plans, no start fee
 - [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80)
@@ -79,7 +79,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Shopee Price Tracker - Exact Price, Variants, Units Sold](shopee-product-detail-scraper.md) — $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run
 - [Snapchat Profile Scraper - Subscribers, Bio, Spotlight](snapchat-profile-scraper.md) — $1.50 per 1,000 profiles, + $0.001 per Spotlight video if you ask for them, + $0.001 per run from Dec 2, 2026 (no start fee before)
 - [Stack Overflow Scraper - Questions, Answers, Vote Count](stack-overflow-scraper.md) — $2 per 1,000 questions + $0.001 per run
-- [Substack Posts Scraper - Newsletters, Subscribers, Likes](substack-scraper.md) — $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run from Dec 4, 2026 (no start fee before)
+- [Substack Posts Scraper - Newsletters, Subscribers, Likes](substack-scraper.md) — $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run
 - [Taobao 淘宝 & Tmall 天猫 Product Detail Scraper - Real Price](taobao-tmall-product-scraper.md) — $0.005 per product ($0.002 from Nov 28, 2026, 12:00 UTC) + $0.002 per SKU variant + $0.001 per verified coupon price, + $0.001 per run
 - [TED Europa Tenders Scraper - EU Public Procurement, Winners](eu-tenders-scraper.md) — $1.50 per 1,000 notices + $0.001 per run
 - [Telegram Channel Posts Scraper - Views, Reactions](telegram-channel-scraper.md) — $0.40 per 1,000 posts + $0.001 per run

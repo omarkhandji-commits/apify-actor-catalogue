@@ -18,7 +18,7 @@ Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and 
 | **You give** | Cities and dates, with Google's own sort and filters |
 | **We do** | Read Google Hotels |
 | **You get** | One row per property: nightly and total price, star class, guest rating, review count and themes, amenities, eco flag, GPS, photos, nearby places; option: prices from every booking site with links, room rates and free-cancellation dates |
-| **It costs** | $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run from Dec 4, 2026 (no start fee before). The first 20 properties of every run are free. No supplier fee |
+| **It costs** | $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run. The first 20 properties of every run are free. No supplier fee |
 | **It does not** | Book rooms, or return more than a few hundred properties per search (split big cities by neighborhood) |
 
 ## Input fields
