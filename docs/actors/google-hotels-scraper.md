@@ -28,6 +28,7 @@ Google Hotels search scraper with a cheapest-date search over up to 14 days. Any
 | `locations` | array | Cities, neighborhoods or full searches: Lisbon, Paris 11e, Miami Beach, 'boutique hotels near the Eiffel Tower' (up to 50). Default: `["Lisbon"]`. |
 | `checkInDate` | string | YYYY-MM-DD. |
 | `checkOutDate` | string | YYYY-MM-DD. |
+| `flexibleDates` | integer | 1 = your dates only. 2 to 14 = also the next check-in days, same nights, same properties: each row says its date and the property's cheapest date (cheapestCheckInDate, cheapestDatePricePerNight, isCheapestDate). Each date is one result. Default: `1`. |
 | `adults` | integer | Guests per room. Default: `2`. |
 | `children` | integer | Children per room. Default: `0`. |
 | `currency` | string | Three-letter code: USD, EUR, GBP, CAD, AUD, JPY, INR... Default: `"USD"`. |
