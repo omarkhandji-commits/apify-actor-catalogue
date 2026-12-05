@@ -22,7 +22,7 @@ Store figures read on 2026-10-17. Prices are the free-plan prices.
 | zerobreak / Google Hotels Scraper | 522 | 5.0 (7 reviews) | 67% | $4.99 per 1,000 results |
 | kestrel / Google Hotels Prices | 67 | — | 99% | $4 per 1,000 hotels + $2 per 1,000 offers |
 | johnvc / Google Hotels Search Scraper | 60 | 5.0 (5 reviews) | 100% | $0.02 per run + $0.02 per page, plus photos and reviews |
-| **om_kh / Google Hotels Scraper** | new | — | **100%** | **$2 per 1,000 hotels, $4 with every site's prices** |
+| **om_kh / Google Hotels Scraper** | new | — | **100%** | **$0.40 per 1,000 hotels, $0.80 with every site's prices, from 5 January 2027** (before: $2 / $4) |
 
 ## The 3-city test
 
@@ -47,7 +47,7 @@ Run on 2026-10-17 with both tools, same evening.
 | Prices per hotel | **about 20, one per booking site** | 1 |
 | Hotel's own website price | **54 hotels** | no |
 | Time | 92 s | **24 s** |
-| Cost | **$0.36** with every site's prices | $0.39 |
+| Cost (prices of 17 October 2026) | **$0.36** with every site's prices | $0.39 |
 
 ## Which one should I pick?
 
@@ -59,5 +59,5 @@ Run on 2026-10-17 with both tools, same evening.
 Yes, through the Apify API. It also works as an MCP tool: add `om_kh/google-hotels-scraper` at `https://mcp.apify.com`.
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Google Hotels scraper is the most reliable?", "acceptedAnswer": {"@type": "Answer", "text": "On 2026-10-17 the most-used Google Hotels Actor on the Apify Store had 67% of its runs succeed over 30 days, with 14,207 failed. All runs of the Google Hotels Scraper by om_kh succeeded, and a test on Paris, New York and Tokyo returned 90 of 90 hotels in 92 seconds with about 20 booking-site offers per hotel."}}, {"@type": "Question", "name": "Can I get prices from every booking site on Google Hotels?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With prices on, each hotel row lists one offer per booking site (Booking.com, Expedia, Agoda, the hotel's own site...), nightly and total, with the cheapest site marked. $4 per 1,000 hotels."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Google Hotels scraper is the most reliable?", "acceptedAnswer": {"@type": "Answer", "text": "On 2026-10-17 the most-used Google Hotels Actor on the Apify Store had 67% of its runs succeed over 30 days, with 14,207 failed. All runs of the Google Hotels Scraper by om_kh succeeded, and a test on Paris, New York and Tokyo returned 90 of 90 hotels in 92 seconds with about 20 booking-site offers per hotel."}}, {"@type": "Question", "name": "Can I get prices from every booking site on Google Hotels?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With prices on, each hotel row lists one offer per booking site (Booking.com, Expedia, Agoda, the hotel's own site...), nightly and total, with the cheapest site marked. $0.80 per 1,000 hotels from 5 January 2027 (before: $4)."}}]}
 </script>

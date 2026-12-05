@@ -1,13 +1,13 @@
 ---
 title: "Google Hotels Search Scraper - Prices, OTA Rates, Ratings"
-description: "Google Hotels search scraper with a cheapest-date search over up to 14 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000."
+description: "Google Hotels search scraper for any city and dates: nightly and total price, about 20 booking-site offers per hotel, rating, review themes, photos, cheapest date over 14 days. $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4)."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Hotels Search Scraper - Prices, OTA Rates, Ratings
 
-Google Hotels search scraper with a cheapest-date search over up to 14 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000.
+Google Hotels search scraper for any city and dates: nightly and total price, about 20 booking-site offers per hotel, rating, review themes, photos, cheapest date over 14 days. $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4).
 
 **Run it on Apify:** [https://apify.com/om_kh/google-hotels-scraper](https://apify.com/om_kh/google-hotels-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Google Hotels search scraper with a cheapest-date search over up to 14 days. Any
 | **You give** | Cities and dates, with Google's own sort and filters |
 | **We do** | Read Google Hotels |
 | **You get** | One row per property: nightly and total price, star class, guest rating, review count and themes, amenities, eco flag, GPS, photos, nearby places; options: prices from every booking site with links, room rates and free-cancellation dates; the same properties on up to 14 check-in dates, with each one's cheapest date |
-| **It costs** | $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run. The first 20 properties of every run are free. No supplier fee |
+| **It costs** | $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run. The first 20 properties of every run are free. No supplier fee |
 | **It does not** | Book rooms, or return more than a few hundred properties per search (split big cities by neighborhood) |
 
 ## Input fields
@@ -28,7 +28,7 @@ Google Hotels search scraper with a cheapest-date search over up to 14 days. Any
 | `locations` | array | Cities, neighborhoods or full searches: Lisbon, Paris 11e, Miami Beach, 'boutique hotels near the Eiffel Tower' (up to 50). Default: `["Lisbon"]`. |
 | `checkInDate` | string | YYYY-MM-DD. |
 | `checkOutDate` | string | YYYY-MM-DD. |
-| `flexibleDates` | integer | 1 = your dates only. 2 to 14 = also the next check-in days, same nights, same properties: each row says its date and the property's cheapest date (cheapestCheckInDate, cheapestDatePricePerNight, isCheapestDate). Each date is one result. Default: `1`. |
+| `flexibleDates` | integer | 1 = only your dates. 2 to 14 = also search the next check-in days for the same number of nights, so you see each property's price on every date and its cheapest one (fields cheapestCheckInDate, cheapestDatePricePerNight, isCheapestDate). Default: `1`. |
 | `adults` | integer | Guests per room. Default: `2`. |
 | `children` | integer | Children per room. Default: `0`. |
 | `currency` | string | Three-letter code: USD, EUR, GBP, CAD, AUD, JPY, INR... Default: `"USD"`. |
@@ -45,7 +45,7 @@ Google Hotels search scraper with a cheapest-date search over up to 14 days. Any
 | `ecoCertified` | boolean | Keep only hotels Google marks as eco-certified. Default: `false`. |
 | `specialOffers` | boolean | Keep only properties with a deal for your dates. Default: `false`. |
 | `language` | string | Two-letter language of descriptions, amenities and review themes: en, fr, es, de, it, pt, ja... Default: `"en"`. |
-| `includePrices` | boolean | Open each property for every booking site's offer (Booking.com, Expedia, Agoda, hotel website...) with nightly and total price and booking link, plus address, phone, check-in times and ratings from other sites. $0.004 instead of $0.002 per…. Default: `false`. |
+| `includePrices` | boolean | Open each property for every booking site's offer (Booking.com, Expedia, Agoda, hotel website...) with nightly and total price and booking link, plus address, phone, check-in times and ratings from other sites. $0.80 instead of $0.40 per…. Default: `false`. |
 | `maxTotalChargeUsd` | number | Optional hard cost cap for this run. |
 | `days` | integer | Used when no check-out date is given. |
 | `entity` | array | Google Travel hotel IDs (start with `Ch`) or exact hotel names: prices from every booking site are read for them. |

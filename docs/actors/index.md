@@ -42,7 +42,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20)
 - [Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
 - [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $7.50 per 1,000 unanswered questions today, $0.50 per 1,000 from 16 December 2026, + $0.001 per run
-- [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run
+- [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run
 - [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $4 per 1,000 jobs on the free plan, $3.40 to $2.20 on paid plans, no start fee
 - [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80)
