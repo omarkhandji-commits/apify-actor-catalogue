@@ -1,13 +1,13 @@
 ---
 title: "Google Hotels Search Scraper - Prices, OTA Rates, Ratings"
-description: "Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000."
+description: "Google Hotels search scraper with a cheapest-date search over up to 14 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Hotels Search Scraper - Prices, OTA Rates, Ratings
 
-Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000.
+Google Hotels search scraper with a cheapest-date search over up to 14 days. Any city and dates: nightly and total price, about 20 booking-site offers per hotel, stars, rating, review themes, amenities, nearby places, photos. Google's own sort and filters. From $2 per 1,000.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-hotels-scraper](https://apify.com/om_kh/google-hotels-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,7 +17,7 @@ Google Hotels search scraper: big runs arrive 40 hotels at a time. Any city and 
 |---|---|
 | **You give** | Cities and dates, with Google's own sort and filters |
 | **We do** | Read Google Hotels |
-| **You get** | One row per property: nightly and total price, star class, guest rating, review count and themes, amenities, eco flag, GPS, photos, nearby places; option: prices from every booking site with links, room rates and free-cancellation dates |
+| **You get** | One row per property: nightly and total price, star class, guest rating, review count and themes, amenities, eco flag, GPS, photos, nearby places; options: prices from every booking site with links, room rates and free-cancellation dates; the same properties on up to 14 check-in dates, with each one's cheapest date |
 | **It costs** | $2 per 1,000 properties, $4 per 1,000 with every booking site's prices, + $0.001 per run. The first 20 properties of every run are free. No supplier fee |
 | **It does not** | Book rooms, or return more than a few hundred properties per search (split big cities by neighborhood) |
 
