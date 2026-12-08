@@ -1,13 +1,13 @@
 ---
 title: "App Store & Google Play Reviews Scraper - Ratings"
-description: "App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.02 per actionable review ($0.19 per 1,000 from 2 Dec), others free. JSON, CSV, API."
+description: "App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.19 per 1,000 actionable reviews, others free. JSON, CSV, API."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # App Store & Google Play Reviews Scraper - Ratings
 
-App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.02 per actionable review ($0.19 per 1,000 from 2 Dec), others free. JSON, CSV, API.
+App reviews from the App Store and Google Play in one run: find apps by keyword, several countries, filter by stars, dates and words, sort, developer replies, app rating, new-review monitoring. $0.19 per 1,000 actionable reviews, others free. JSON, CSV, API.
 
 **Run it on Apify:** [https://apify.com/om_kh/app-store-google-play-reviews-scraper](https://apify.com/om_kh/app-store-google-play-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ App reviews from the App Store and Google Play in one run: find apps by keyword,
 | **You give** | Apple App Store and Google Play app IDs or links, or keywords to find the apps |
 | **We do** | Read the reviews from both stores, in the countries you choose, and filter them before billing |
 | **You get** | One row per review: store, rating, title, text, author, app version, helpful votes, country and date, with a topic and severity |
-| **It costs** | $0.02 per actionable review, $0.00019 ($0.19 per 1,000) from 2 December 2026, + $0.001 per run; other reviews are free. Optional scheduled monitoring: +$0.03 per check (one-off runs never pay it). The first 10 results of every run are free. For App Store reviews in bulk at $0.10 per 1,000, see our App Store Reviews API |
+| **It costs** | $0.00019 per actionable review ($0.19 per 1,000) + $0.001 per run; other reviews are free. Optional scheduled monitoring: +$0.03 per check (one-off runs never pay it). The first 10 results of every run are free. For App Store reviews in bulk at $0.10 per 1,000, see our App Store Reviews API |
 | **It does not** | Sign in to the stores or reply to reviews |
 
 ## Input fields

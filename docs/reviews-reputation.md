@@ -19,11 +19,11 @@ Reviews live scattered across a dozen platforms — Google, Yelp, Trustpilot, G2
 | [Google Maps Reviews Scraper](https://apify.com/om_kh/google-maps-reviews-scraper) | Google Maps listings | $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80) |
 | [Yelp Reviews Scraper](https://apify.com/om_kh/yelp-reviews-scraper) | Yelp business pages | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60) |
 | [Trustpilot Reviews Scraper](https://apify.com/om_kh/trustpilot-reviews-scraper) | Trustpilot company pages | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60) |
-| [G2 Software Reviews Scraper](https://apify.com/om_kh/g2-reviews-scraper) | G2 product pages (B2B software) | $20 per 1,000 reviews, $1 per 1,000 from 7 December 2026, + $0.001 per run |
+| [G2 Software Reviews Scraper](https://apify.com/om_kh/g2-reviews-scraper) | G2 product pages (B2B software) | $1 per 1,000 reviews + $0.001 per run |
 | [TripAdvisor Reviews Scraper](https://apify.com/om_kh/tripadvisor-reviews-scraper) | Hotels/restaurants/attractions | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2) |
 | [Glassdoor Reviews Scraper](https://apify.com/om_kh/glassdoor-reviews-scraper) | Employer/workplace reviews | $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20) |
-| [Amazon Reviews Scraper](https://apify.com/om_kh/amazon-reviews-scraper) | Amazon product reviews, with a review-velocity flag | $20 per 1,000 reviews, $0.45 per 1,000 from 2 December 2026, + $0.001 per run |
-| [App Store & Google Play Reviews Scraper](https://apify.com/om_kh/app-store-google-play-reviews-scraper) | Mobile app reviews, both stores in one run | $0.02 per actionable review, $0.00019 ($0.19 per 1,000) from 2 December 2026, + $0.001 per run; other reviews are free |
+| [Amazon Reviews Scraper](https://apify.com/om_kh/amazon-reviews-scraper) | Amazon product reviews, with a review-velocity flag | $0.45 per 1,000 reviews + $0.001 per run |
+| [App Store & Google Play Reviews Scraper](https://apify.com/om_kh/app-store-google-play-reviews-scraper) | Mobile app reviews, both stores in one run | $0.00019 per actionable review ($0.19 per 1,000) + $0.001 per run; other reviews are free |
 
 Plus one companion utility, not a source:
 

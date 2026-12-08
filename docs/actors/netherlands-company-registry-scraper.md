@@ -1,13 +1,13 @@
 ---
 title: "Netherlands Company Registry Scraper - Name, KVK, Status"
-description: "Verify Dutch companies against the KVK Handelsregister: legal name, KVK number, status, legal form, registered address and trade names, with the source for every field. Search by name or number, export to JSON, CSV or Excel. Our fee $0.012 per company + supplier. All supplier fields included."
+description: "Verify Dutch companies against the KVK Handelsregister: legal name, KVK number, status, legal form, registered address and trade names, with the source for every field. Search by name or number, export to JSON, CSV or Excel. Our fee $0.002 per company + supplier. All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Netherlands Company Registry Scraper - Name, KVK, Status
 
-Verify Dutch companies against the KVK Handelsregister: legal name, KVK number, status, legal form, registered address and trade names, with the source for every field. Search by name or number, export to JSON, CSV or Excel. Our fee $0.012 per company + supplier. All supplier fields included.
+Verify Dutch companies against the KVK Handelsregister: legal name, KVK number, status, legal form, registered address and trade names, with the source for every field. Search by name or number, export to JSON, CSV or Excel. Our fee $0.002 per company + supplier. All supplier fields included.
 
 **Run it on Apify:** [https://apify.com/om_kh/netherlands-company-registry-scraper](https://apify.com/om_kh/netherlands-company-registry-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Verify Dutch companies against the KVK Handelsregister: legal name, KVK number, 
 | **You give** | Dutch company names or KVK numbers |
 | **We do** | Look each one up in the Dutch business registry (KVK) and check the match |
 | **You get** | One row per company: KVK number, legal name, status, legal form and registered address, with a warning when names could be confused, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.012 per company, $0.002 from 6 December 2026, + $0.001 per run. Apify also bills the supplier Actor `dltik/netherlands-kvk-company-scraper` that this robot runs for you, at its own price (about $5 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $0.002 per company + $0.001 per run. Apify also bills the supplier Actor `dltik/netherlands-kvk-company-scraper` that this robot runs for you, at its own price (about $5 per 1,000 results). An item that returns an error is never charged |
 | **It does not** | Sign in to KVK or buy paid registry extracts |
 
 ## Input fields

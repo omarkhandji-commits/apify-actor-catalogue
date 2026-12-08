@@ -25,7 +25,7 @@ Tracking a specific account, or searching a platform for a keyword or hashtag, a
 | [X (Twitter) Search Scraper](https://apify.com/om_kh/twitter-x-search-scraper) | X | Keyword | $1 per 1,000 posts today, $0.32 per 1,000 from 16 December 2026 |
 | [Facebook Page Scraper](https://apify.com/om_kh/facebook-page-scraper) | Facebook | Page profile/followers | $10 per 1,000 pages today, $1.56 per 1,000 from 16 December 2026 + $0.001 per run |
 | [Facebook Page Posts Scraper](https://apify.com/om_kh/facebook-page-posts-scraper) | Facebook | Page posts | $10 per 1,000 posts today, $2.33 per 1,000 from 16 December 2026 + $0.001 per run |
-| [LinkedIn Company Scraper](https://apify.com/om_kh/linkedin-company-scraper) | LinkedIn | Company page | $4 per 1,000 companies, $3 per 1,000 from 7 December 2026, + $0.001 per run |
+| [LinkedIn Company Scraper](https://apify.com/om_kh/linkedin-company-scraper) | LinkedIn | Company page | $3 per 1,000 companies + $0.001 per run |
 | [Twitch Clips Scraper](https://apify.com/om_kh/twitch-clips-scraper) | Twitch | Channel/game clips | $5 per 1,000 clips today, $1 per 1,000 from 16 December 2026 + $0.001 per run |
 | [Instagram & TikTok Profile Scraper](https://apify.com/om_kh/instagram-tiktok-profile-scraper) | Instagram/TikTok | Growth delta (follower/engagement trend) | $6 per 1,000 profiles today, $2.16 per 1,000 from 16 December 2026 + $0.001 per run |
 

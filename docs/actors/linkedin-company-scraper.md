@@ -1,13 +1,13 @@
 ---
 title: "LinkedIn Company Info Scraper - Employee Count, Size, HQ"
-description: "LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $4 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP."
+description: "LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $3 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # LinkedIn Company Info Scraper - Employee Count, Size, HQ
 
-LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $4 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP.
+LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $3 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP.
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-company-scraper](https://apify.com/om_kh/linkedin-company-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ LinkedIn company info scraper: name, tagline, industry, size, exact employee cou
 | **You give** | Company names or LinkedIn company links |
 | **We do** | Read each company's public LinkedIn page |
 | **You get** | One row per company: name, industry, size, employee count, followers, headquarters, founded year, specialties, website, description, every office, similar and affiliated pages, cover image and latest post, plus every field the supplier returns (`source_data`) |
-| **It costs** | $4 per 1,000 companies, $3 per 1,000 from 7 December 2026, + $0.001 per run. A company that cannot be found is not charged. No supplier fee |
+| **It costs** | $3 per 1,000 companies + $0.001 per run. A company that cannot be found is not charged. No supplier fee |
 | **It does not** | Sign in to LinkedIn or list employees |
 
 ## Input fields
