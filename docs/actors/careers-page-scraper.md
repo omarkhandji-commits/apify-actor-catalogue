@@ -1,13 +1,13 @@
 ---
 title: "Company Careers Page Scraper - Jobs from Any Career Site"
-description: "Company careers page scraper: paste company websites, get every open job with remote/hybrid/on-site, contract type, city, country, yearly salary, benefits, skills and apply link. Finds the ATS behind each site (123 systems, each tested on a real employer). $2.50 per 1,000 jobs, first 3 free."
+description: "Company careers page scraper: paste company websites, get every open job with remote/hybrid/on-site, contract type, city, country, yearly salary, benefits, skills and apply link. Finds the ATS behind each site (122 systems, each tested on a real employer). $2.50 per 1,000 jobs, first 3 free."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Company Careers Page Scraper - Jobs from Any Career Site
 
-Company careers page scraper: paste company websites, get every open job with remote/hybrid/on-site, contract type, city, country, yearly salary, benefits, skills and apply link. Finds the ATS behind each site (123 systems, each tested on a real employer). $2.50 per 1,000 jobs, first 3 free.
+Company careers page scraper: paste company websites, get every open job with remote/hybrid/on-site, contract type, city, country, yearly salary, benefits, skills and apply link. Finds the ATS behind each site (122 systems, each tested on a real employer). $2.50 per 1,000 jobs, first 3 free.
 
 **Run it on Apify:** [https://apify.com/om_kh/careers-page-scraper](https://apify.com/om_kh/careers-page-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

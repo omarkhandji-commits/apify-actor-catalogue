@@ -18,7 +18,7 @@ Reddit keyword search scraper: search all of Reddit for any keyword or brand: po
 | **You give** | Keywords or brand names |
 | **We do** | Search all of Reddit, and optionally read the comments |
 | **You get** | One row per post: title, text, link, subreddit, author, upvotes, upvote ratio, comments, awards, media and date, plus sentiment, topic and our free lead score (asks for a tool, complains, talks price), plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.75 per 1,000 posts from 25 November 2026, no start fee ($9 until then; lowered from $10 on 21 November 2026). Optional scheduled monitoring: +$0.014 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.014 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. |
 | **It does not** | Need a Reddit API key, sign in, or post for you |
 
 ## Input fields

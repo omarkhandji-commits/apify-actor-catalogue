@@ -18,7 +18,7 @@ Business email finder and verifier for CRM-ready lead lists. Give company domain
 | **You give** | Company domains or names |
 | **We do** | Find and verify business emails for each company |
 | **You get** | One row per company: verified business emails with a confidence score, mail-server check, role type and the source where each was found |
-| **It costs** | $0.01 per verified lead (was $0.035 until 20 November 2026) + $0.001 per run. Only verified leads are charged; the first 5 of every run are free |
+| **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; the first 5 of every run are free |
 | **It does not** | Send emails for you |
 
 ## Input fields

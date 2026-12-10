@@ -1,13 +1,13 @@
 ---
 title: "Amazon Price & Stock Scraper - Price, Stock, Drops"
-description: "Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Run it on a schedule to build a price history and catch drops and restocks. For sellers and deal hunters. $10 per 1,000 products, $0.50 from 30 Nov 2026."
+description: "Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Run it on a schedule to build a price history and catch drops and restocks. For sellers and deal hunters. $0.50 per 1,000 products."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Price & Stock Scraper - Price, Stock, Drops
 
-Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Run it on a schedule to build a price history and catch drops and restocks. For sellers and deal hunters. $10 per 1,000 products, $0.50 from 30 Nov 2026.
+Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Run it on a schedule to build a price history and catch drops and restocks. For sellers and deal hunters. $0.50 per 1,000 products.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-price-stock-tracker](https://apify.com/om_kh/amazon-price-stock-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Get the current price and stock status for a list of Amazon ASINs or Shopify pro
 | **You give** | Amazon ASINs or Shopify product links |
 | **We do** | Read each product's current price and stock, and compare with your last run |
 | **You get** | One row per product: name, price, in stock or not, store, link, and what changed (price drop, restock), plus every field the supplier returns (`source_data`) |
-| **It costs** | **$10 per 1,000 products** ($0.01 each) until 29 November 2026, **$0.50 per 1,000 from 30 November 2026** ($0.0005 each), no start fee. Optional scheduled monitoring: +$0.30 per check until 29 November, +$0.005 from 30 November (one-off runs never pay it). Apify also bills the supplier Actor `delicious_zebu/amazon-product-details-scraper` that this robot runs for you, at its own price ($2.50 per 1,000 products on the free plan, $1.50 on paid plans). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | **$0.50 per 1,000 products** ($0.0005 each), no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `delicious_zebu/amazon-product-details-scraper` that this robot runs for you, at its own price ($2.50 per 1,000 products on the free plan, $1.50 on paid plans). The first 10 results of every run are free of this robot's fee. |
 | **It does not** | Sign in to Amazon or buy anything. A price history builds up only if you run it on a schedule |
 
 ## Input fields

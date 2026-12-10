@@ -1,13 +1,13 @@
 ---
-title: "YouTube Business Email Scraper - Bio, Website, Videos $4/1K"
-description: "YouTube business email scraper: find more YouTube creator emails: from the bio, the creator's website and link page, and their latest videos, Steam and podcast pages. MX-checked, no login, with last upload date and average views. Tested: 36 of 59 channels. $4 per 1,000 emails."
+title: "YouTube Business Email Scraper - Bio, Website, Videos $10/1K"
+description: "YouTube business email scraper: find more YouTube creator emails: from the bio, the creator's website and link page, and their latest videos, Steam and podcast pages. MX-checked, no login, with last upload date and average views. Tested: 36 of 59 channels. $4/1K emails, $10 from 20 Dec 2026."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# YouTube Business Email Scraper - Bio, Website, Videos $4/1K
+# YouTube Business Email Scraper - Bio, Website, Videos $10/1K
 
-YouTube business email scraper: find more YouTube creator emails: from the bio, the creator's website and link page, and their latest videos, Steam and podcast pages. MX-checked, no login, with last upload date and average views. Tested: 36 of 59 channels. $4 per 1,000 emails.
+YouTube business email scraper: find more YouTube creator emails: from the bio, the creator's website and link page, and their latest videos, Steam and podcast pages. MX-checked, no login, with last upload date and average views. Tested: 36 of 59 channels. $4/1K emails, $10 from 20 Dec 2026.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-email-scraper](https://apify.com/om_kh/youtube-channel-email-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -15,10 +15,10 @@ YouTube business email scraper: find more YouTube creator emails: from the bio, 
 
 | | |
 |---|---|
-| **You give** | YouTube @handles, channel links, or a keyword such as `home workout` |
+| **You give** | YouTube @handles, channel links, or a keyword such as `home workout`, optionally in another language (`es`, `fr`, `de`…) and for channels created in a date window |
 | **We do** | Read the channel bio, the creator's own website and link-in-bio page, their latest video descriptions, their Steam game page and their podcast feed, then check that the email's domain can receive mail |
 | **You get** | One row per channel: the public email, where it was found, subscribers, country, social links, website, last upload date and average views of the latest videos. Expect an email for about 6 channels in 10 (36 of 59 in our public test of 2026-11-03) |
-| **It costs** | $0.50 per 1,000 channels checked + $4 per 1,000 emails found, + $0.001 per run from Dec 1, 2026 (no start fee before). 1,000 channels with 250 emails = **$1.50**. The first 10 results of every run are free |
+| **It costs** | $0.50 per 1,000 channels checked + $4 per 1,000 emails found ($10 per 1,000 from 20 December 2026), + $0.001 per run. 1,000 channels with 250 emails = **$1.50**, **$3.00** from 20 December 2026 (plus the run fee). The first 10 results of every run are free |
 | **It does not** | Sign in to YouTube, solve CAPTCHAs, or read the email hidden behind YouTube's "View email address" button (those channels are flagged with `hasHiddenEmail`) |
 
 ## Input fields
@@ -31,9 +31,9 @@ YouTube business email scraper: find more YouTube creator emails: from the bio, 
 | `minSubscribers` | integer | Optional, keyword search only: skip channels below this size. |
 | `maxSubscribers` | integer | Optional, keyword search only: skip channels above this size (micro-influencers). |
 | `country` | string | Optional: keep only channels whose About page shows this country (e.g. United States, France). |
-| `language` | string | Optional two-letter language (es, fr, de, pt...): YouTube ranks the keyword search in that language. |
-| `joinedAfter` | string | YYYY-MM-DD: keep only channels created on or after this date. Unknown dates are left out and not billed. |
-| `joinedBefore` | string | YYYY-MM-DD: keep only channels created on or before this date. |
+| `language` | string | Two letters (es, fr, de, pt, ja...): the keyword search is ranked in this language, so you get Spanish, French or German creators for the same keywords. |
+| `joinedAfter` | string | YYYY-MM-DD. |
+| `joinedBefore` | string | YYYY-MM-DD. |
 | `followWebsites` | boolean | When the bio has no email, open the creator's own links (website contact, about and legal pages, Linktree-type pages) and then the descriptions of the 5 latest videos to find a public email. Default: `true`. |
 | `includeActivity` | boolean | Adds lastUploadAt, daysSinceLastUpload and recentAvgViews (average views of the 10 latest videos) to every channel, so you can skip inactive creators. Default: `true`. |
 | `onlyWithEmail` | boolean | Hide checked channels without a public email from the results. Default: `false`. |
@@ -110,4 +110,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~youtube-channel-email-scraper/
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/youtube-channel-email-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [YouTube Business Email Scraper - Bio, Website, Videos $4/1K](https://apify.com/om_kh/youtube-channel-email-scraper).
+Full documentation, pricing and the latest changes: [YouTube Business Email Scraper - Bio, Website, Videos $10/1K](https://apify.com/om_kh/youtube-channel-email-scraper).

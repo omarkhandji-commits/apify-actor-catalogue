@@ -18,7 +18,7 @@ Quora search scraper: scrape Quora for any keyword: question, URL, answer text, 
 | **You give** | Keywords |
 | **We do** | Search Quora for questions and answers |
 | **You get** | One row per question or answer: title, text, author, views, shares, comments, date and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.18 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/quora-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.18 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/quora-scraper` that this robot runs for you, at its own price (about $0.80 per 1,000 results + $0.005 per run start). The first 10 results of every run are free of this robot's fee. |
 | **It does not** | Sign in to Quora or post answers |
 
 ## Input fields
@@ -89,8 +89,8 @@ from apify_client import ApifyClient
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/quora-scraper").call(run_input={
     "keywords": [
-        "your brand",
-        "your product category"
+        "notion app",
+        "project management software"
     ]
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -102,7 +102,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~quora-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"keywords": ["your brand", "your product category"]}'
+  -d '{"keywords": ["notion app", "project management software"]}'
 ```
 
 ## Use it from an AI agent (MCP)

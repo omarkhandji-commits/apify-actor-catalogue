@@ -1,13 +1,13 @@
 ---
-title: "Shopee Price Tracker - Exact Price, Variants, Units Sold"
-description: "Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026, rows still billed. Our fee $3 per 1,000 products + supplier (~$4.20)."
+title: "Shopee Price Tracker - Variants, Seller, Price When Shown"
+description: "Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026; our fee is not charged on rows without a price. Our fee $3 per 1,000 products + supplier (~$4.20)."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Shopee Price Tracker - Exact Price, Variants, Units Sold
+# Shopee Price Tracker - Variants, Seller, Price When Shown
 
-Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026, rows still billed. Our fee $3 per 1,000 products + supplier (~$4.20).
+Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026; our fee is not charged on rows without a price. Our fee $3 per 1,000 products + supplier (~$4.20).
 
 **Run it on Apify:** [https://apify.com/om_kh/shopee-product-detail-scraper](https://apify.com/om_kh/shopee-product-detail-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -114,4 +114,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~shopee-product-detail-scraper/
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/shopee-product-detail-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Shopee Price Tracker - Exact Price, Variants, Units Sold](https://apify.com/om_kh/shopee-product-detail-scraper).
+Full documentation, pricing and the latest changes: [Shopee Price Tracker - Variants, Seller, Price When Shown](https://apify.com/om_kh/shopee-product-detail-scraper).

@@ -18,7 +18,7 @@ Hiring signals API for sales and recruiting prospecting. Give a company and get 
 | **You give** | The company websites you want to watch (`stripe.com`), up to 200 per run |
 | **We do** | Read each company's own hiring page and compare it with your last run |
 | **You get** | One row per company, scored 0 to 100 with the reason for every point: started hiring, first sales hire, new office, hiring faster, hiring freeze. Option: only the companies that changed |
-| **It costs** | $0.005 per company checked (was $0.02 until 20 November 2026) + $0.001 per run, even when nothing changed (the check is the work). The first 5 companies of every run are free |
+| **It costs** | $0.005 per company checked + $0.001 per run, even when nothing changed (the check is the work). The first 5 companies of every run are free |
 | **It does not** | Give the job rows themselves (that is [ATS Jobs API](https://apify.com/om_kh/ats-jobs-api)), or read companies whose hiring page is not public |
 
 ## Input fields

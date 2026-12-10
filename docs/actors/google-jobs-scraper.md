@@ -1,13 +1,13 @@
 ---
 title: "Google Jobs API - Salary, Apply Links, Job Postings"
-description: "Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google Jobs link: salary as numbers and yearly pay, remote/hybrid/on-site, contract type, city and country, benefits, posted date, description and every apply link. Only-new-jobs mode. $4 per 1,000 jobs, less on paid plans."
+description: "Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google Jobs link: salary as numbers and yearly pay, remote/hybrid/on-site, contract type, city and country, benefits, posted date, description and every apply link. Only-new-jobs mode. $4/1K jobs, $8 from 20 Dec 2026."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Jobs API - Salary, Apply Links, Job Postings
 
-Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google Jobs link: salary as numbers and yearly pay, remote/hybrid/on-site, contract type, city and country, benefits, posted date, description and every apply link. Only-new-jobs mode. $4 per 1,000 jobs, less on paid plans.
+Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google Jobs link: salary as numbers and yearly pay, remote/hybrid/on-site, contract type, city and country, benefits, posted date, description and every apply link. Only-new-jobs mode. $4/1K jobs, $8 from 20 Dec 2026.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-jobs-scraper](https://apify.com/om_kh/google-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 | **You give** | A job title or keyword and a city, for example `software engineer` in `New York, NY` |
 | **We do** | Search Google Jobs, which gathers LinkedIn, Indeed, Glassdoor, ZipRecruiter and company sites, and open every posting |
 | **You get** | One row per job: title, company, location, posted date, job type, salary split into min / max / period when published, description and every "Apply on" link. In our test: salary as numbers on 16 of 30 jobs, posted date on 23 of 30 |
-| **It costs** | $4 per 1,000 jobs on the free plan, $3.40 to $2.20 on paid plans, no start fee. Free plan: 5 jobs free on every run. A search Google cannot answer costs nothing |
+| **It costs** | $4 per 1,000 jobs on the free plan, $8 per 1,000 from 20 December 2026; paid plans $3.40 to $2.20 ($6.80 to $4.40 from that date), no start fee. Free plan: 5 jobs free on every run. A search Google cannot answer costs nothing |
 | **It does not** | Return more than a few hundred jobs per search (split by city for more), work in every country (see the country list under Tips and limits), or invent a salary the employer did not publish |
 
 ## Input fields

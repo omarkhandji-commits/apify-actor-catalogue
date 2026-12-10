@@ -1,13 +1,13 @@
 ---
-title: "ATS Jobs API - 123 ATS: Greenhouse, Lever, Workday Jobs"
-description: "ATS jobs API for 123 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs, first 3 per run free."
+title: "ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs"
+description: "ATS jobs API for 122 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs, first 3 per run free."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# ATS Jobs API - 123 ATS: Greenhouse, Lever, Workday Jobs
+# ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs
 
-ATS jobs API for 123 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs, first 3 per run free.
+ATS jobs API for 122 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs, first 3 per run free.
 
 **Run it on Apify:** [https://apify.com/om_kh/ats-jobs-api](https://apify.com/om_kh/ats-jobs-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -16,7 +16,7 @@ ATS jobs API for 123 applicant tracking systems, each tested on a real employer:
 | | |
 |---|---|
 | **You give** | Company websites (`stripe.com`) or job board links, or tick **Search all companies** with a keyword and/or a city |
-| **We do** | Find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 123 systems) and read its official public feed |
+| **We do** | Find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 122 systems) and read its official public feed |
 | **You get** | One row per open job: title, company, location, department, posted date, salary when published (with `has_salary` and a readable `salary_text` such as "USD 248,000-310,000 per year"), apply link, full description, plus facts read from the text (years of experience, skills, remote or office, visa) |
 | **It costs** | $1.50 per 1,000 jobs (down to $0.90 on larger Apify plans), + $0.001 per run. A company with 35 open roles costs about **$0.05**. The first 3 jobs of every run are free; a run that finds nothing costs $0 |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday is capped at 200 roles per company |
@@ -46,7 +46,6 @@ ATS jobs API for 123 applicant tracking systems, each tested on a real employer:
 | `homerunCompanies` | array | Homerun: company from .homerun.co. |
 | `hirehiveCompanies` | array | HireHive: company from .hirehive.com. |
 | `manatalCompanies` | array | Manatal: company from careers-page.com/. |
-| `doverCompanies` | array | Dover: company from app.dover.com/jobs/. |
 | `avatureTenants` | array | Avature: tenant from .avature.net. |
 | `pageupBoards` | array | PageUp: id/site from careers.pageuppeople.com//. |
 | `zohoRecruitHosts` | array | Zoho Recruit: host like acme.zohorecruit.com. |
@@ -266,4 +265,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~ats-jobs-api/run-sync-get-data
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/ats-jobs-api` as a tool.
 
-Full documentation, pricing and the latest changes: [ATS Jobs API - 123 ATS: Greenhouse, Lever, Workday Jobs](https://apify.com/om_kh/ats-jobs-api).
+Full documentation, pricing and the latest changes: [ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs](https://apify.com/om_kh/ats-jobs-api).

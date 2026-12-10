@@ -18,7 +18,7 @@ Workday jobs API: jobs from any Workday careers site, or search 2,000+ Workday c
 | **You give** | Workday careers links (myworkdayjobs.com), up to 100 per run, or nothing: search all Workday companies by keyword |
 | **We do** | Read each company's official public Workday job feed; filters run before billing |
 | **You get** | One row per open job: title, location, posted date, apply link, contract type, work arrangement, city and country, salary when written, job function, seniority; full description when you tick it |
-| **It costs** | $0.10 per 1,000 jobs + $0.001 per run, from Nov 24, 2026 (was $1.50 per 1,000). A company with 35 open roles costs about **$0.004**. The first 3 jobs of every run are free. No supplier fee |
+| **It costs** | $0.10 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.004**. The first 3 jobs of every run are free. No supplier fee |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login |
 
 ## Input fields

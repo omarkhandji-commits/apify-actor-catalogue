@@ -15,7 +15,7 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 
 | | |
 |---|---|
-| **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, or whole channels |
+| **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, whole channels, or search words |
 | **We do** | Read YouTube's own captions, human-written first, in the language you choose |
 | **You get** | One row per video: the full transcript as clean text, plus timestamped lines if you want them, and the list of languages available |
 | **It costs** | **$1 per 1,000 transcripts, $2 per 1,000 from 13 December 2026.** 100 videos = $0.10 today, $0.20 from 13 December. Videos without captions are never charged; the first result of every run is free on the free Apify plan |
@@ -30,6 +30,9 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 | `maxVideosPerChannel` | integer | Per channel or playlist. Default: `10`. |
 | `publishedAfter` | string | Only channel videos uploaded on or after this date (YYYY-MM-DD). |
 | `publishedBefore` | string | Only channel videos uploaded on or before this date (YYYY-MM-DD). |
+| `searchQueries` | array | Words to search on YouTube, one search per line (for example "rust tutorial"). |
+| `maxVideosPerSearch` | integer | Videos transcribed per search, 1 to 200. Default: `10`. |
+| `searchIncludeShorts` | boolean | Also search YouTube Shorts for the same words (up to the same number per search). Default: `false`. |
 | `language` | string | Two-letter language code (en, fr, es, de...). |
 | `includeSegments` | boolean | Keep the per-line segments with start time and duration. Default: `true`. |
 | `includeStats` | boolean | Add likes, comment count and upload date to every transcript (views, description, channel and thumbnail are always included). Default: `true`. |

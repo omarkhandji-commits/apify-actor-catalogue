@@ -1,13 +1,13 @@
 ---
 title: "JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU"
-description: "Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run from Dec 1, 2026."
+description: "Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU
 
-Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run from Dec 1, 2026.
+Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/seek-jobstreet-jobs-scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and 
 | **You give** | Keywords and countries (SEEK Australia and New Zealand, JobStreet Malaysia, Singapore, Indonesia and Philippines, JobsDB Hong Kong and Thailand) |
 | **We do** | Search those 8 job boards |
 | **You get** | One row per job: title, company, location, salary as min / max / period, work type, category and date; option: full description, company size, industry, website and rating |
-| **It costs** | $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run from Dec 1, 2026 (no start fee before). 5,000 jobs with details = **$10**. The first 20 jobs of every run are free. No supplier fee |
+| **It costs** | $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run. 5,000 jobs with details = **$10**. The first 20 jobs of every run are free. No supplier fee |
 | **It does not** | Sign in or apply to jobs |
 
 ## Input fields
