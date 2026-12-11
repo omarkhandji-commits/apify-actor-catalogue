@@ -29,7 +29,10 @@ Scrape Medium articles from writers, publications (custom domains too) and tags:
 | `publications` | array | Medium publications: slug (better-programming), medium.com link or the publication's own domain (betterprogramming.pub). Default: `["better-programming"]`. |
 | `tags` | array | Medium tags (artificial-intelligence, python, startup...). |
 | `feedUrls` | array | Any Medium-hosted site or feed link. |
+| `startUrls` | array | Paste Medium pages: a tag page (medium.com/tag/ai), a writer (medium.com/@name or name.medium.com) or a publication (medium.com/towards-data-science or its own domain). |
 | `keywords` | array | Keep only articles whose title, tags or text contain one of these words (case-insensitive). |
+| `maxArticles` | integer | Stop after this many articles across all feeds (0 = every article the feeds hold, about 10 to 50 per feed). Default: `0`. |
+| `includeContent` | boolean | Add the plain-text body (full text for writers and publications, a preview for tags). Default: `true`. |
 | `publishedAfter` | string | Keep only articles published on or after this date. |
 | `includeHtml` | boolean | Adds the original HTML of each article (with images and links) next to the plain text. Default: `false`. |
 | `onlyNewArticles` | boolean | Each run delivers only articles you have not received yet. Default: `false`. |

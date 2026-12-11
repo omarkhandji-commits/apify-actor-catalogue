@@ -36,8 +36,11 @@ Company careers page scraper: paste company websites, get every open job with re
 | `employmentTypes` | array | Keep only these contract types (read from the job system's own field, the title, or a clear phrase in the text). |
 | `workArrangements` | array | Keep only these work arrangements. |
 | `countries` | array | Keep only jobs in these countries: names or 2-letter codes (United States, US, Germany, DE...). |
+| `atsSystems` | array | Keep only jobs read from these systems, e.g. greenhouse, lever, ashby, workday, smartrecruiters. |
+| `excludeAtsSystems` | array | Drop jobs read from these systems, e.g. workday. |
 | `excludeTitleKeywords` | array | Drop jobs whose TITLE has any of these words (e.g. senior, intern, manager), even if the description mentions them. |
 | `excludeCompanies` | array | Drop jobs from these companies (part of the name is enough). |
+| `excludeDomains` | array | Drop jobs of companies with these websites (acme.com also drops careers.acme.com). |
 | `excludeLocations` | array | Drop jobs whose location contains any of these words (e.g. India, Remote - EMEA). |
 | `departments` | array | Keep only these departments or teams (e.g. Engineering, Sales). |
 | `excludeAgencies` | boolean | Drop jobs posted by staffing or recruitment agencies for a client. Default: `false`. |
@@ -55,6 +58,7 @@ Company careers page scraper: paste company websites, get every open job with re
 | `languages` | array | Keep only postings written in these languages (read from the text). |
 | `onlyCompanies` | array | With "search all companies": keep only jobs of companies whose name contains one of these words. |
 | `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Default: `false`. |
+| `maxJobs` | integer | Stop after this many jobs in total (0 = no cap). Default: `0`. |
 | `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
 | `includeDescription` | boolean | Add the full job description (plain text), salary, contract type, workplace type and apply link when the company's ATS publishes them (Greenhouse, Lever, Ashby). Default: `true`. |
 | `includeCompanyProfile` | boolean | Add each company's industry, employee count, size band (1-10 ... 10,001+), headquarters and founding year, from Wikidata by the company's website. Default: `true`. |

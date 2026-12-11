@@ -27,6 +27,7 @@ Scrape Civitai AI image models by keyword, creator or tag: checkpoints, LoRAs, e
 |---|---|---|
 | `mode` | string | Models: by keyword, creator, tag or id. Default: `"models"`. |
 | `models` | array | Civitai model ids (4201) or links (https://civitai.com/models/4201/...). |
+| `startUrls` | array | Paste Civitai pages: a model page (civitai.com/models/4201/...) gives that model; a user page (civitai.com/user/) gives that creator's models (or images in Images mode). |
 | `searchQueries` | array | Words to search model names and tags, as on civitai.com/models. Default: `["portrait", "anime style"]`. |
 | `creators` | array | Civitai usernames: every model they published. |
 | `tags` | array | Civitai tags (style, character, photorealistic, concept...). |
@@ -34,7 +35,7 @@ Scrape Civitai AI image models by keyword, creator or tag: checkpoints, LoRAs, e
 | `baseModels` | array | Only models for these base models, exactly as Civitai writes them: SDXL 1.0, Flux.1 D, Pony, SD 1.5, Illustrious... |
 | `sort` | string | Civitai's own order for model searches. Default: `"Highest Rated"`. |
 | `period` | string | Rank models by their rating or downloads over this period. Default: `"AllTime"`. |
-| `maxModelsPerSearch` | integer | Up to 1,000 models, images or creators for each keyword, creator, tag or model. Default: `100`. |
+| `maxModelsPerSearch` | integer | Up to 5,000 models, images or creators for each keyword, creator, tag or model. Default: `100`. |
 | `browseAll` | boolean | With no keyword, creator, tag or model: the top models (or images) of the whole site for the sort, period and filters above. Default: `false`. |
 | `includeDescription` | boolean | The creator's description as plain text (up to 2,000 characters). Default: `true`. |
 | `includeAllVersions` | boolean | Adds allVersions: each version's base model, trigger words, downloads, likes, file, hash and safe previews (the row already has the latest version). Default: `false`. |

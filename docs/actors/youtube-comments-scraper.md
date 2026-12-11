@@ -1,13 +1,13 @@
 ---
 title: "YouTube Comments & Replies Scraper - Playlists $0.40/1K"
-description: "YouTube comments and replies scraper: youTube comments scraper: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP."
+description: "YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Comments & Replies Scraper - Playlists $0.40/1K
 
-YouTube comments and replies scraper: youTube comments scraper: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP.
+YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-comments-scraper](https://apify.com/om_kh/youtube-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
