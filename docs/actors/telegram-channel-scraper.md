@@ -1,11 +1,11 @@
 ---
-title: "Telegram Channel Posts Scraper - Views, Reactions"
+title: "Telegram Channel Scraper"
 description: "Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.40 per 1,000 posts."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Telegram Channel Posts Scraper - Views, Reactions
+# Telegram Channel Scraper
 
 Telegram channel posts scraper: scrape public Telegram channels: post text, date, views, reactions, media, polls, replies, links and forwards. Channel profile and subscribers, keyword search, date and last-N-days filters. No login, no phone. $0.40 per 1,000 posts.
 
@@ -90,4 +90,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~telegram-channel-scraper/run-s
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/telegram-channel-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Telegram Channel Posts Scraper - Views, Reactions](https://apify.com/om_kh/telegram-channel-scraper).
+Full documentation, pricing and the latest changes: [Telegram Channel Scraper](https://apify.com/om_kh/telegram-channel-scraper).

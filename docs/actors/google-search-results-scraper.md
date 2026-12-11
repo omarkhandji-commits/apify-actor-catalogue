@@ -1,11 +1,11 @@
 ---
-title: "Google Search Results Scraper - Rankings, SERP, Position"
+title: "Google Search Results Scraper"
 description: "Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. For SEO rank checks, keyword research and competitor analysis. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Google Search Results Scraper - Rankings, SERP, Position
+# Google Search Results Scraper
 
 Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. For SEO rank checks, keyword research and competitor analysis. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included.
 
@@ -111,4 +111,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-search-results-scraper/
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-search-results-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Google Search Results Scraper - Rankings, SERP, Position](https://apify.com/om_kh/google-search-results-scraper).
+Full documentation, pricing and the latest changes: [Google Search Results Scraper](https://apify.com/om_kh/google-search-results-scraper).

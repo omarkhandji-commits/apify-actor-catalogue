@@ -1,11 +1,11 @@
 ---
-title: "Tripadvisor Reviews Scraper API - Ratings, Owner Replies"
+title: "Tripadvisor Reviews Scraper"
 description: "Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. JSON, CSV, Excel or API. No login. For hospitality benchmarking. $0.00025 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Tripadvisor Reviews Scraper API - Ratings, Owner Replies
+# Tripadvisor Reviews Scraper
 
 Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. JSON, CSV, Excel or API. No login. For hospitality benchmarking. $0.00025 per review.
 
@@ -114,4 +114,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~tripadvisor-reviews-scraper/ru
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/tripadvisor-reviews-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Tripadvisor Reviews Scraper API - Ratings, Owner Replies](https://apify.com/om_kh/tripadvisor-reviews-scraper).
+Full documentation, pricing and the latest changes: [Tripadvisor Reviews Scraper](https://apify.com/om_kh/tripadvisor-reviews-scraper).

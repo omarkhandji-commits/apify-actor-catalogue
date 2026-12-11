@@ -1,11 +1,11 @@
 ---
-title: "App Store Reviews Scraper API - Ratings, Text, $0.10/1K"
+title: "App Store Reviews Scraper"
 description: "App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews, first 50 per run free. No API key, no login. JSON, CSV, Excel, API, MCP."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# App Store Reviews Scraper API - Ratings, Text, $0.10/1K
+# App Store Reviews Scraper
 
 App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews, first 50 per run free. No API key, no login. JSON, CSV, Excel, API, MCP.
 
@@ -89,4 +89,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~appstore-reviews-api/run-sync-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/appstore-reviews-api` as a tool.
 
-Full documentation, pricing and the latest changes: [App Store Reviews Scraper API - Ratings, Text, $0.10/1K](https://apify.com/om_kh/appstore-reviews-api).
+Full documentation, pricing and the latest changes: [App Store Reviews Scraper](https://apify.com/om_kh/appstore-reviews-api).

@@ -1,11 +1,11 @@
 ---
-title: "AliExpress Product Search Scraper - Real Prices, Units Sold"
+title: "AliExpress Scraper"
 description: "AliExpress product search scraper: search results with the seller's real price, not the new-shopper teaser: list price, discount, rating, units sold, photos, free shipping, delivery estimate, ads flagged. Tested: 0 teaser prices vs 19 of 48 for a rival. $1.50 per 1,000."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# AliExpress Product Search Scraper - Real Prices, Units Sold
+# AliExpress Scraper
 
 AliExpress product search scraper: search results with the seller's real price, not the new-shopper teaser: list price, discount, rating, units sold, photos, free shipping, delivery estimate, ads flagged. Tested: 0 teaser prices vs 19 of 48 for a rival. $1.50 per 1,000.
 
@@ -107,4 +107,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~aliexpress-search-scraper/run-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/aliexpress-search-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [AliExpress Product Search Scraper - Real Prices, Units Sold](https://apify.com/om_kh/aliexpress-search-scraper).
+Full documentation, pricing and the latest changes: [AliExpress Scraper](https://apify.com/om_kh/aliexpress-search-scraper).

@@ -1,11 +1,11 @@
 ---
-title: "Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K"
+title: "Google Ads Transparency Scraper"
 description: "Google Ads Transparency scraper for any domain, advertiser name or ID: ad headline and description, format, first and last shown, days running, image or video, countries, and EU impressions and targeting. Filter by country, platform, format, dates. $1.40 per 1,000 ads, details included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K
+# Google Ads Transparency Scraper
 
 Google Ads Transparency scraper for any domain, advertiser name or ID: ad headline and description, format, first and last shown, days running, image or video, countries, and EU impressions and targeting. Filter by country, platform, format, dates. $1.40 per 1,000 ads, details included.
 
@@ -127,4 +127,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-ads-transparency-scrape
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-ads-transparency-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K](https://apify.com/om_kh/google-ads-transparency-scraper).
+Full documentation, pricing and the latest changes: [Google Ads Transparency Scraper](https://apify.com/om_kh/google-ads-transparency-scraper).

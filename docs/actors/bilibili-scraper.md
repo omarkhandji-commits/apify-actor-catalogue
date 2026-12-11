@@ -1,11 +1,11 @@
 ---
-title: "Bilibili Video Scraper - Search, Creators, Danmaku $4/1K"
+title: "Bilibili Scraper"
 description: "Bilibili video scraper: bilibili (B站) scraper by keyword (with date window), video link, creator or the popular board: views, likes, coins, favorites, shares, danmaku and comment counts, tags, creator followers and verified title, top comments and danmaku. No login. $4 per 1,000 videos."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Bilibili Video Scraper - Search, Creators, Danmaku $4/1K
+# Bilibili Scraper
 
 Bilibili video scraper: bilibili (B站) scraper by keyword (with date window), video link, creator or the popular board: views, likes, coins, favorites, shares, danmaku and comment counts, tags, creator followers and verified title, top comments and danmaku. No login. $4 per 1,000 videos.
 
@@ -121,4 +121,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~bilibili-scraper/run-sync-get-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/bilibili-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Bilibili Video Scraper - Search, Creators, Danmaku $4/1K](https://apify.com/om_kh/bilibili-scraper).
+Full documentation, pricing and the latest changes: [Bilibili Scraper](https://apify.com/om_kh/bilibili-scraper).

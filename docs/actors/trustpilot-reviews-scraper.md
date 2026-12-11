@@ -1,11 +1,11 @@
 ---
-title: "Trustpilot Company Reviews Scraper - Rating, Text, Reviewer"
+title: "Trustpilot Reviews Scraper"
 description: "Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. JSON, CSV or Excel, or call it as an API. No login needed. For competitor and reputation research. $0.00025 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Trustpilot Company Reviews Scraper - Rating, Text, Reviewer
+# Trustpilot Reviews Scraper
 
 Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. JSON, CSV or Excel, or call it as an API. No login needed. For competitor and reputation research. $0.00025 per review.
 
@@ -114,4 +114,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~trustpilot-reviews-scraper/run
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/trustpilot-reviews-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Trustpilot Company Reviews Scraper - Rating, Text, Reviewer](https://apify.com/om_kh/trustpilot-reviews-scraper).
+Full documentation, pricing and the latest changes: [Trustpilot Reviews Scraper](https://apify.com/om_kh/trustpilot-reviews-scraper).

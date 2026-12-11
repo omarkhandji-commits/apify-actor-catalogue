@@ -1,11 +1,11 @@
 ---
-title: "Google Play Store Scraper - Reviews, Apps, Developer Email"
+title: "Google Play Scraper"
 description: "Google Play scraper: app details (exact installs, rating histogram, developer email, website, price) and reviews with filters by rating, date, language, device, version and keyword. Any country. $0.14 per 1,000 apps, $0.10 per 1,000 reviews, no start fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Google Play Store Scraper - Reviews, Apps, Developer Email
+# Google Play Scraper
 
 Google Play scraper: app details (exact installs, rating histogram, developer email, website, price) and reviews with filters by rating, date, language, device, version and keyword. Any country. $0.14 per 1,000 apps, $0.10 per 1,000 reviews, no start fee.
 
@@ -129,4 +129,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-play-store-scraper/run-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-play-store-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Google Play Store Scraper - Reviews, Apps, Developer Email](https://apify.com/om_kh/google-play-store-scraper).
+Full documentation, pricing and the latest changes: [Google Play Scraper](https://apify.com/om_kh/google-play-store-scraper).

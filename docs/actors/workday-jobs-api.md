@@ -1,11 +1,11 @@
 ---
-title: "Workday Jobs API - Title, Location, Seniority, Remote"
+title: "Workday Jobs Scraper"
 description: "Workday jobs API: jobs from any Workday careers site, or search 2,000+ Workday companies by keyword. Title, location, date, apply link, contract, salary, seniority; full text on request. $0.10 per 1,000 jobs, 3 free per run. Filters before billing. No login."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Workday Jobs API - Title, Location, Seniority, Remote
+# Workday Jobs Scraper
 
 Workday jobs API: jobs from any Workday careers site, or search 2,000+ Workday companies by keyword. Title, location, date, apply link, contract, salary, seniority; full text on request. $0.10 per 1,000 jobs, 3 free per run. Filters before billing. No login.
 
@@ -118,4 +118,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~workday-jobs-api/run-sync-get-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/workday-jobs-api` as a tool.
 
-Full documentation, pricing and the latest changes: [Workday Jobs API - Title, Location, Seniority, Remote](https://apify.com/om_kh/workday-jobs-api).
+Full documentation, pricing and the latest changes: [Workday Jobs Scraper](https://apify.com/om_kh/workday-jobs-api).

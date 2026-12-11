@@ -13,16 +13,16 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader](1688-wholesale-supplier-scraper.md) — $0.0028 per product (since 21 Nov 2026; was $0.012) + $0.002 per verified supplier + $0.0008 per price tier, + $0.001 per run
 - [1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo](1688-reverse-image-product-finder.md) — $0.0035 per match + $0.002 per image + $0.001 per supplier check, + $0.001 per run
 - [AliExpress (速卖通) Image Search - Find Products by Photo](visual-product-matcher.md) — $0.003 per match (since 21 Nov 2026; was $0.015) + $0.002 per image + $0.001 per run
-- [AliExpress Product Search Scraper - Real Prices, Units Sold](aliexpress-search-scraper.md) — $1.50 per 1,000 products (since 21 Nov 2026; was $3), + $0.001 per run
+- [AliExpress Scraper](aliexpress-search-scraper.md) — $1.50 per 1,000 products (since 21 Nov 2026; was $3), + $0.001 per run
 - [Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime](amazon-best-sellers-scraper.md) — $10 per 1,000 products today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run
 - [Amazon Price & Stock Scraper - Price, Stock, Drops](amazon-price-stock-tracker.md) — **$0.50 per 1,000 products** ($0.0005 each), no start fee
 - [Amazon Review Details Scraper - Ratings, Text, Verified](amazon-reviews-scraper.md) — $0.45 per 1,000 reviews + $0.001 per run
 - [Amazon Search Results Scraper - Price, Rating, Listing](amazon-product-search-scraper.md) — $10 per 1,000 products today, $1.57 per 1,000 from 16 December 2026 + $0.001 per run
 - [App Store & Google Play Reviews Scraper - Ratings](app-store-google-play-reviews-scraper.md) — $0.00019 per actionable review ($0.19 per 1,000) + $0.001 per run; other reviews are free
-- [App Store Reviews Scraper API - Ratings, Text, $0.10/1K](appstore-reviews-api.md) — **$0.10 per 1,000 reviews**, + $0.001 per run
+- [App Store Reviews Scraper](appstore-reviews-api.md) — **$0.10 per 1,000 reviews**, + $0.001 per run
 - [Ashby Jobs Scraper API - Title, Location, Department](ashby-jobs-api.md) — $1.50 per 1,000 jobs + $0.001 per run
 - [ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs](ats-jobs-api.md) — $1.50 per 1,000 jobs (down to $0.90 on larger Apify plans), + $0.001 per run
-- [Bilibili Video Scraper - Search, Creators, Danmaku $4/1K](bilibili-scraper.md) — $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run
+- [Bilibili Scraper](bilibili-scraper.md) — $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run
 - [Booking.com Reviews Scraper - Score, Text, Guest Name](booking-com-reviews-scraper.md) — $1 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $3)
 - [Business Email Finder API - Verify, Score, Confidence](vigia-lead-quality-api.md) — $0.01 per verified lead + $0.001 per run
 - [Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K](civitai-scraper.md) — **$0.35 per 1,000 models** + $0.001 per run
@@ -30,7 +30,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Company Careers Page Scraper - Jobs from Any Career Site](careers-page-scraper.md) — **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans)
 - [Craigslist Classifieds Scraper - Listings, Prices, Photos](craigslist-scraper.md) — $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run
 - [eBay Sold Listing Prices Scraper - Sold Price, Date, Title](ebay-sold-listings-scraper.md) — $10 per 1,000 sold listings today, $2 per 1,000 from 16 December 2026 + $0.001 per run
-- [Etsy Listings Scraper - Price, Stock, Ratings](etsy-listings-scraper.md) — $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run
+- [Etsy Scraper](etsy-listings-scraper.md) — $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run
 - [Eventbrite Events Scraper - Prices, Organizers $2/1K](eventbrite-scraper.md) — $2 per 1,000 events (organizer details included) + $0.001 per run
 - [Facebook Ad Creative Tracker - New, Edited, Dropped Ads](facebook-ad-creative-tracker.md) — $2 per 1,000 changed ads + $0.001 per run
 - [Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions](facebook-ads-library-scraper.md) — $12.50 per 1,000 ads today, $1.95 per 1,000 from 16 December 2026 + $0.001 per run
@@ -39,16 +39,16 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [FlixBus Scraper - Bus & Train Prices, Seats $1/1K](flixbus-scraper.md) — $1 per 1,000 trips + $0.001 per run
 - [France Company Registry Scraper - Search, SIREN, VAT](france-company-registry-scraper.md) — $2.50 per 1,000 companies (since 21 Nov 2026; was $4) + $0.001 per run
 - [G2 Software Reviews Scraper - Ratings, Pros, Cons](g2-reviews-scraper.md) — $1 per 1,000 reviews + $0.001 per run
-- [Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20)
-- [Google Ads Transparency Scraper - Ad Text & Countries $1.40/1K](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
+- [Glassdoor Reviews Scraper](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20)
+- [Google Ads Transparency Scraper](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
 - [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $7.50 per 1,000 unanswered questions today, $0.50 per 1,000 from 16 December 2026, + $0.001 per run
 - [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run
 - [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $4 per 1,000 jobs on the free plan, $8 per 1,000 from 20 December 2026; paid plans $3.40 to $2.20 ($6.80 to $4.40 from that date), no start fee
 - [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80)
 - [Google News Scraper - Headlines, Source, Date, API](google-news-scraper.md) — **$3 per 1,000 articles**, no start fee
-- [Google Play Store Scraper - Reviews, Apps, Developer Email](google-play-store-scraper.md) — $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee
-- [Google Search Results Scraper - Rankings, SERP, Position](google-search-results-scraper.md) — **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run
+- [Google Play Scraper](google-play-store-scraper.md) — $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee
+- [Google Search Results Scraper](google-search-results-scraper.md) — **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run
 - [Google Trends Data Scraper - Interest, Regions, $2/1K](google-trends-scraper.md) — $2 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run
 - [Greenhouse Jobs Scraper - Title, Location, Salary API](greenhouse-jobs-api.md) — $1.50 per 1,000 jobs + $0.001 per run
 - [Hacker News Data Scraper - Stories, Comments, Points](hacker-news-scraper.md) — $0.19 per 1,000 stories and comments + $0.001 per run
@@ -82,7 +82,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Substack Posts Scraper - Newsletters, Subscribers, Likes](substack-scraper.md) — $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run
 - [Taobao 淘宝 & Tmall 天猫 Product Detail Scraper - Real Price](taobao-tmall-product-scraper.md) — $0.002 per product + $0.002 per SKU variant + $0.001 per verified coupon price, + $0.001 per run
 - [TED Europa Tenders Scraper - EU Public Procurement, Winners](eu-tenders-scraper.md) — $1.50 per 1,000 notices + $0.001 per run
-- [Telegram Channel Posts Scraper - Views, Reactions](telegram-channel-scraper.md) — $0.40 per 1,000 posts + $0.001 per run
+- [Telegram Channel Scraper](telegram-channel-scraper.md) — $0.40 per 1,000 posts + $0.001 per run
 - [ThomasNet Supplier Scraper - Name, Address, Verified Status](thomasnet-supplier-scraper.md) — $0.0025 per verified supplier + $0.001 per run
 - [Threads Replies Scraper API - Comments, Likes $2/1K](threads-replies-scraper.md) — $2 per 1,000 replies, + $0.001 per run
 - [TikTok Hashtag Posts Scraper - Views, Creator Bio, Music](vigia-tiktok-hashtag-monitor.md) — $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run
@@ -91,13 +91,13 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [TikTok Profile Videos Scraper - Views, Followers, Music](tiktok-profile-scraper.md) — $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run
 - [TikTok Shop Creator Finder](tiktok-shop-creator-finder.md) — $0.005 per qualified creator (since 21 Nov 2026; was $0.03) + $0.002 per shop activity signal, + $0.001 per run
 - [TikTok Shop Product Detail Scraper](tiktok-shop-product-detail-scraper.md) — $0.0125 per product + $0.002 per SKU variant, + $0.001 per run
-- [Tripadvisor Reviews Scraper API - Ratings, Owner Replies](tripadvisor-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2)
-- [Trustpilot Company Reviews Scraper - Rating, Text, Reviewer](trustpilot-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60)
+- [Tripadvisor Reviews Scraper](tripadvisor-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2)
+- [Trustpilot Reviews Scraper](trustpilot-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60)
 - [Truth Social Scraper API - Posts, Likes, ReTruths](truth-social-scraper.md) — $3 per 1,000 posts + $0.001 per run
 - [Twitch Clips Scraper - Clips, View Counts, Creator Names](twitch-clips-scraper.md) — $5 per 1,000 clips today, $1 per 1,000 from 16 December 2026 + $0.001 per run
 - [Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies](twitter-x-search-scraper.md) — $1 per 1,000 posts today, $0.32 per 1,000 from 16 December 2026. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.25 per 1,000), so about **$1.25 per 1,000 in total today ($0.57 from 16 December 2026)**
 - [Website Screenshot Generator API - Full Page, PDF $2.50/1K](website-screenshot-api.md) — $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB)
-- [Workday Jobs API - Title, Location, Seniority, Remote](workday-jobs-api.md) — $0.10 per 1,000 jobs + $0.001 per run
+- [Workday Jobs Scraper](workday-jobs-api.md) — $0.10 per 1,000 jobs + $0.001 per run
 - [X Twitter User Profile Scraper - Posts, Followers, Views](twitter-x-profile-scraper.md) — $0.29 per 1,000 posts, no start fee (lowered on 21 November 2026 from $10)
 - [Yelp Reviews Scraper API - Ratings, Owner Replies, Elite](yelp-reviews-scraper.md) — $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60)
 - [YouTube Business Email Scraper - Bio, Website, Videos $10/1K](youtube-channel-email-scraper.md) — $0.50 per 1,000 channels checked + $4 per 1,000 emails found ($10 per 1,000 from 20 December 2026), + $0.001 per run

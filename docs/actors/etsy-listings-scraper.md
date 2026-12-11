@@ -1,11 +1,11 @@
 ---
-title: "Etsy Listings Scraper - Price, Stock, Ratings"
+title: "Etsy Scraper"
 description: "Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Export to JSON, CSV or Excel, or use the API, n8n or Make. No login. For pricing research and product ideas. $7 per 1,000 listings, $1.75 from 16 Dec 2026."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Etsy Listings Scraper - Price, Stock, Ratings
+# Etsy Scraper
 
 Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Export to JSON, CSV or Excel, or use the API, n8n or Make. No login. For pricing research and product ideas. $7 per 1,000 listings, $1.75 from 16 Dec 2026.
 
@@ -113,4 +113,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~etsy-listings-scraper/run-sync
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/etsy-listings-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Etsy Listings Scraper - Price, Stock, Ratings](https://apify.com/om_kh/etsy-listings-scraper).
+Full documentation, pricing and the latest changes: [Etsy Scraper](https://apify.com/om_kh/etsy-listings-scraper).

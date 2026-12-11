@@ -1,11 +1,11 @@
 ---
-title: "Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title"
+title: "Glassdoor Reviews Scraper"
 description: "Bulk-download Glassdoor employee reviews for any company: overall rating, every sub-rating, pros, cons, advice, job title, location, employment status, helpful votes and review link. Paste the reviews URL for the cheapest source. No login. Our fee $4.50 per 1,000 reviews + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title
+# Glassdoor Reviews Scraper
 
 Bulk-download Glassdoor employee reviews for any company: overall rating, every sub-rating, pros, cons, advice, job title, location, employment status, helpful votes and review link. Paste the reviews URL for the cheapest source. No login. Our fee $4.50 per 1,000 reviews + supplier.
 
@@ -114,4 +114,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~glassdoor-reviews-scraper/run-
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/glassdoor-reviews-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Glassdoor Reviews Scraper - Ratings, Pros, Cons, Job Title](https://apify.com/om_kh/glassdoor-reviews-scraper).
+Full documentation, pricing and the latest changes: [Glassdoor Reviews Scraper](https://apify.com/om_kh/glassdoor-reviews-scraper).
