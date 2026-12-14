@@ -1,13 +1,13 @@
 ---
 title: "Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime"
-description: "Scrape any Amazon Best Sellers category: rank, title, ASIN, price, star rating, review count, Prime and Amazon's Choice flags, deal badge, category path, image and URL. No login. For product research, trends, dropshipping and competitor analysis. $10/1K best sellers, $0.50/1K from 16 Dec."
+description: "Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, reviews, Prime and Choice flags, plus new entrants and how many places each product moved since your last run. No login. Product research, trends, dropshipping. $10/1K best sellers, $0.50/1K from 16 Dec."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime
 
-Scrape any Amazon Best Sellers category: rank, title, ASIN, price, star rating, review count, Prime and Amazon's Choice flags, deal badge, category path, image and URL. No login. For product research, trends, dropshipping and competitor analysis. $10/1K best sellers, $0.50/1K from 16 Dec.
+Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, reviews, Prime and Choice flags, plus new entrants and how many places each product moved since your last run. No login. Product research, trends, dropshipping. $10/1K best sellers, $0.50/1K from 16 Dec.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-best-sellers-scraper](https://apify.com/om_kh/amazon-best-sellers-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ Scrape any Amazon Best Sellers category: rank, title, ASIN, price, star rating, 
 |---|---|
 | **You give** | Amazon Best Sellers category links |
 | **We do** | Read the category's best-seller list |
-| **You get** | One row per product: rank, title, ASIN, price, stars, review count, Prime, Amazon's Choice and deal flags, category path, image and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $10 per 1,000 products today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.20 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `santamaria-automations/amazon-bestsellers-scraper` that this robot runs for you, at its own price (about $1 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **You get** | One row per product: rank, title, ASIN, price, stars, review count, Prime, Amazon's Choice and deal flags, category path, image and link, plus every field the supplier returns (`source_data`). **Added by us:** in monitor mode, only the new entrants since your last run, and how many places each product moved up or down |
+| **It costs** | $10 per 1,000 products today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.20 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `santamaria-automations/amazon-bestsellers-scraper` that this robot runs for you, at its own price (about $1 per 1,000 results). The first 10 results of every run are free of this robot's fee. Products re-delivered because they moved (only when you ask for them) cost the same per result. |
 | **It does not** | Sign in to Amazon or give sales numbers |
 
 ## Input fields
@@ -26,6 +26,8 @@ Scrape any Amazon Best Sellers category: rank, title, ASIN, price, star rating, 
 | Field | Type | What it does |
 |---|---|---|
 | `categoryUrls` | array | Amazon Best Sellers category URLs to monitor for new entrants. |
+| `includeRankMovers` | boolean | With monitoring on: besides the new entrants, also deliver products already seen whose rank moved by at least the number of places below. Default: `false`. |
+| `minRankMove` | integer | Used with the option above: a product is delivered again when it moved up or down by at least this many places. Default: `3`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
