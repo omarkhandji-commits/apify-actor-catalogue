@@ -18,8 +18,9 @@ Scrape 11st (11번가), a top South Korean marketplace: price in won, list price
 | **You give** | Search words in Korean or English, or 11st search links |
 | **We do** | Read 11st (11번가) search results, logged out |
 | **You get** | One row per product: price in won, list price, discount, brand, seller, sales count, rating, review count, delivery, sold-out and lowest-price flags |
-| **It costs** | $0.90 per 1,000 products + $0.001 per run. The first 10 products of every run are free; searches with no product and 11st outages are not charged. No supplier fee |
+| **It costs** | $0.90 per 1,000 products + $0.001 per run. The first 10 products of every run are free; searches with no product and 11st outages are not charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Include card or membership discounts, or open product pages |
+| **What others don't do** | Searches in Korean or English and shows the real price in won with list price, discount and sales count, and flags sold-out and lowest-price items. |
 
 ## Input fields
 

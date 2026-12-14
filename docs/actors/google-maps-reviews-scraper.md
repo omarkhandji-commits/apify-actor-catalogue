@@ -1,13 +1,13 @@
 ---
 title: "Google Maps Reviews Scraper API - Rating, Text, Reviewer"
-description: "Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login or Google API key needed. For reputation and local-market research. $0.0003 per review."
+description: "Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Each review gets a topic, severity and needs-a-reply flag, plus surge alerts; monitor mode returns only new reviews. No login or API key. $0.0003 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Reviews Scraper API - Rating, Text, Reviewer
 
-Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login or Google API key needed. For reputation and local-market research. $0.0003 per review.
+Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Each review gets a topic, severity and needs-a-reply flag, plus surge alerts; monitor mode returns only new reviews. No login or API key. $0.0003 per review.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-reviews-scraper](https://apify.com/om_kh/google-maps-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Google Maps reviews scraper API: bulk-download reviews for any business or place
 | **You give** | Google Maps places (business names or links) |
 | **We do** | Read each place's Google Maps reviews |
 | **You get** | One row per review: stars, text, date, likes, reviewer (Local Guide or not, number of reviews), the owner's reply, plus the place's score, review count, address and category, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/Google-Maps-Reviews-Scraper` that this robot runs for you, at its own price (about $0.60 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $0.30 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/Google-Maps-Reviews-Scraper` that this robot runs for you, at its own price (about $0.60 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key, sign in, or reply to reviews |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

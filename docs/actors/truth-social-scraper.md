@@ -18,8 +18,9 @@ Truth Social scraper API: public accounts and posts with text, date, replies, Re
 | **You give** | Public Truth Social account names |
 | **We do** | Read each account's posts, back to any date |
 | **You get** | One row per post: text, date, likes, ReTruths, replies, media, links, hashtags and mentions, with the account's followers and verified badge |
-| **It costs** | $3 per 1,000 posts + $0.001 per run. The first 20 posts of every run are free; an account that does not exist is never charged. No supplier fee |
+| **It costs** | $3 per 1,000 posts + $0.001 per run. The first 20 posts of every run are free; an account that does not exist is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Search by keyword or show trends (Truth Social needs a login for those) |
+| **What others don't do** | Includes polls and an only-new-since-last-run mode, with filters by date, replies and media. |
 
 ## Input fields
 

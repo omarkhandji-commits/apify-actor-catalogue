@@ -18,8 +18,9 @@ Shopee products by URL: SKU variants, description, images, seller profile. Price
 | **You give** | Shopee product links or item IDs |
 | **We do** | Read each product's page |
 | **You get** | One row per product: title, SKU variants, description, category, images, specifications, option lists (colours, sizes), ship-from location, delivery estimate and the seller's profile (rating, followers, response rate, official shop), plus every field the supplier returns (`source_data`). Price, rating, units sold and favourites only when Shopee shows them |
-| **It costs** | $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run. Apify also bills the supplier Actor `lergassy/shopee-scraper` that this robot runs for you, at its own price (about $3.20 per 1,000 products + $0.005 per batch of up to 5). An item that returns an error is never charged |
+| **It costs** | $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run. Apify also bills the supplier Actor `lergassy/shopee-scraper` that this robot runs for you, at its own price (about $3.20 per 1,000 products + $0.005 per batch of up to 5). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Shopee or place orders |
+| **What others don't do** | Combines two sources (list plus detail), removes duplicates, and sets a price_verified flag so you never mistake a missing price for a real one. Our own fee is not charged on rows without a price. |
 
 ## Input fields
 

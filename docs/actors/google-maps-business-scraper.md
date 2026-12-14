@@ -1,13 +1,13 @@
 ---
 title: "Google Maps Business Scraper API - Name, Rating, Phone"
-description: "Google Maps business scraper API: businesses for any search and location: name, address, phone, website, category, rating, review count and coordinates. No login or Google API key needed. For lead generation and local-market research. $9/1K places, $0.92/1K from 16 Dec. All supplier fields included."
+description: "Google Maps business scraper API: businesses for any search and location: name, address, phone, website, category, rating, review count and coordinates. No login or API key. Monitor mode: closed or reopened, rating trend. $9/1K places, $0.92/1K from 16 Dec. All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Business Scraper API - Name, Rating, Phone
 
-Google Maps business scraper API: businesses for any search and location: name, address, phone, website, category, rating, review count and coordinates. No login or Google API key needed. For lead generation and local-market research. $9/1K places, $0.92/1K from 16 Dec. All supplier fields included.
+Google Maps business scraper API: businesses for any search and location: name, address, phone, website, category, rating, review count and coordinates. No login or API key. Monitor mode: closed or reopened, rating trend. $9/1K places, $0.92/1K from 16 Dec. All supplier fields included.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-business-scraper](https://apify.com/om_kh/google-maps-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Google Maps business scraper API: businesses for any search and location: name, 
 | **You give** | A search and a place, such as `dentist` in `Montreal` |
 | **We do** | Search Google Maps and read each business, and compare with your last run |
 | **You get** | One row per place: name, category, rating, review count, address, phone, website, opening status, coordinates, place ID and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.10 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `kaix/google-maps-places-scraper` that this robot runs for you, at its own price (about $0.08 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.10 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `kaix/google-maps-places-scraper` that this robot runs for you, at its own price (about $0.08 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key or sign in to Google |
+| **What others don't do** | Monitor mode tells you whether a business is still open or has closed or reopened, how its rating is trending, and when its hours or review pace change, instead of a plain list of places. |
 
 ## Input fields
 
@@ -28,7 +29,7 @@ Google Maps business scraper API: businesses for any search and location: name, 
 | `placeUrls` | array | Google Maps URLs for the business(es) or competitors to track. |
 | `searchQueries` | array | Alternative to placeUrls: search terms, e.g. "coffee shop" combined with a location. |
 | `locationQuery` | string | City/region to search in, e.g. "Montreal, Canada". |
-| `currentPlaces` | array | Bring your own place records (e.g. from a prior Google Maps scraper run) instead of Vigia fetching them. |
+| `currentPlaces` | array | Bring your own place records (e.g. from a prior Google Maps scraper run) instead of fetching them. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run's own change events may charge. |

@@ -18,8 +18,9 @@ AliExpress product search scraper: search results with the seller's real price, 
 | **You give** | Search words (`phone case`) or AliExpress search links |
 | **We do** | Read AliExpress search results, logged out, with your price, rating and order filters |
 | **You get** | One row per product (up to 3,000 per search): the seller's real price, list price, discount, rating, units sold, Choice flag, delivery estimate and badges, with ads flagged |
-| **It costs** | $1.50 per 1,000 products (since 21 Nov 2026; was $3), + $0.001 per run. The first 10 products of every run are free; searches with no product and AliExpress outages are not charged |
+| **It costs** | $1.50 per 1,000 products, + $0.001 per run. The first 10 products of every run are free; searches with no product and AliExpress outages are not charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Open product pages, so there are no variants and no reviews |
+| **What others don't do** | Returns the seller's real price, not the new-shopper teaser price, and flags sponsored results, so the numbers match what a normal buyer pays. |
 
 ## Input fields
 

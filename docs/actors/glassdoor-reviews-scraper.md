@@ -1,13 +1,13 @@
 ---
 title: "Glassdoor Reviews Scraper"
-description: "Bulk-download Glassdoor employee reviews for any company: overall rating, every sub-rating, pros, cons, advice, job title, location, employment status, helpful votes and review link. Paste the reviews URL for the cheapest source. No login. Our fee $4.50 per 1,000 reviews + supplier."
+description: "Bulk-download Glassdoor employee reviews for any company: rating, sub-ratings, pros, cons, advice, job title, location, status. Paste the reviews URL for the cheapest source. Topic, severity and reply flags, surge alert, new-only monitor mode. Our fee $4.50 per 1,000 reviews + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Glassdoor Reviews Scraper
 
-Bulk-download Glassdoor employee reviews for any company: overall rating, every sub-rating, pros, cons, advice, job title, location, employment status, helpful votes and review link. Paste the reviews URL for the cheapest source. No login. Our fee $4.50 per 1,000 reviews + supplier.
+Bulk-download Glassdoor employee reviews for any company: rating, sub-ratings, pros, cons, advice, job title, location, status. Paste the reviews URL for the cheapest source. Topic, severity and reply flags, surge alert, new-only monitor mode. Our fee $4.50 per 1,000 reviews + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/glassdoor-reviews-scraper](https://apify.com/om_kh/glassdoor-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Bulk-download Glassdoor employee reviews for any company: overall rating, every 
 | **You give** | A company's Glassdoor reviews link (the cheapest way) or its name |
 | **We do** | Read the company's employee reviews |
 | **You get** | One row per review: overall rating and every sub-rating, pros, cons, advice, job title, location, current or former employee, helpful votes and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $4.50 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $20). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `getdataforme/glassdoor-reviews-scraper` that this robot runs for you, at its own price (about $9 per 1,000 reviews). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $4.50 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `getdataforme/glassdoor-reviews-scraper` that this robot runs for you, at its own price (about $9 per 1,000 reviews). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Glassdoor |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

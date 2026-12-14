@@ -18,8 +18,9 @@ YouTube channel search: find channels by keyword or through the videos that rank
 | **You give** | Keywords (up to 500 per run) or YouTube search links |
 | **We do** | Search YouTube for channels, through its channel filter or through the videos that rank |
 | **You get** | One row per channel: name, handle, subscribers, description and link. Option: country, total views, video count, join date, social links, the public email from the bio (mail-checked), whether a business-email button exists, family-safe flag, the countries where the channel is available, and the latest uploads with views, date and length |
-| **It costs** | $0.50 per 1,000 channels, + $0.002 per channel with the option on, + $0.001 per run. The first 10 channels of every run are free |
+| **It costs** | $0.50 per 1,000 channels, + $0.002 per channel with the option on, + $0.001 per run. The first 10 channels of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read emails hidden behind YouTube's "View email address" button, or keep channels that hide their subscriber count when you set a minimum |
+| **What others don't do** | Finds channels by keyword or through the videos that rank for it, with filters on subscribers, country and verification, and an optional public business email. |
 
 ## Input fields
 

@@ -1,13 +1,13 @@
 ---
 title: "ThomasNet Supplier Scraper - Name, Address, Verified Status"
-description: "Verify US industrial suppliers against ThomasNet: legal name, address, year established, employee range, product and service categories and public contact. One failed lookup never stops your batch. Export to JSON, CSV or Excel. Our fee $0.0025 per supplier + source. All supplier fields included."
+description: "Verify US industrial suppliers against ThomasNet: legal name, address, year established, employee range, product and service categories and public contact. One failed lookup never stops your batch. Our fee $0.0025 per supplier + source. All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # ThomasNet Supplier Scraper - Name, Address, Verified Status
 
-Verify US industrial suppliers against ThomasNet: legal name, address, year established, employee range, product and service categories and public contact. One failed lookup never stops your batch. Export to JSON, CSV or Excel. Our fee $0.0025 per supplier + source. All supplier fields included.
+Verify US industrial suppliers against ThomasNet: legal name, address, year established, employee range, product and service categories and public contact. One failed lookup never stops your batch. Our fee $0.0025 per supplier + source. All supplier fields included.
 
 **Run it on Apify:** [https://apify.com/om_kh/thomasnet-supplier-scraper](https://apify.com/om_kh/thomasnet-supplier-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Verify US industrial suppliers against ThomasNet: legal name, address, year esta
 | **You give** | Company names |
 | **We do** | Find and check each company's ThomasNet listing |
 | **You get** | One row per supplier: legal name, website, address, year founded, employee range, products, capabilities and a public contact, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.0025 per verified supplier + $0.001 per run. Apify also bills the supplier Actor `zen-studio/thomasnet-suppliers-scraper` that this robot runs for you, at its own price (about $4.99 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $0.0025 per verified supplier + $0.001 per run. Apify also bills the supplier Actor `zen-studio/thomasnet-suppliers-scraper` that this robot runs for you, at its own price (about $4.99 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to ThomasNet or send quote requests |
+| **What others don't do** | Checks a specific supplier by name and confirms the row returned is the company you asked for. One failed lookup never stops your batch. Monitor mode returns only what is new. |
 
 ## Input fields
 

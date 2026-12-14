@@ -18,8 +18,9 @@ Business email finder and verifier for CRM-ready lead lists. Give company domain
 | **You give** | Company domains or names |
 | **We do** | Find and verify business emails for each company |
 | **You get** | One row per company: verified business emails with a confidence score, mail-server check, role type and the source where each was found |
-| **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; the first 5 of every run are free |
+| **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; the first 5 of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Send emails for you |
+| **What others don't do** | Verified emails with a confidence score, MX check, role type and evidence source, and you are charged only for verified leads. |
 
 ## Input fields
 
@@ -28,9 +29,9 @@ Business email finder and verifier for CRM-ready lead lists. Give company domain
 | `websiteUrls` | array | Optional HTTP(S) URLs. |
 | `candidates` | array | Optional pre-collected candidates. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Customer CRM export", "authorization": "customer_`. |
-| `monitorEnabled` | boolean | On the first monitored run, Vigia saves a free baseline. Default: `false`. |
+| `monitorEnabled` | boolean | On the first monitored run, This Actor saves a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
-| `maxTotalChargeUsd` | number | Hard cap for Vigia qualified-lead events. |
+| `maxTotalChargeUsd` | number | Hard cap for qualified-lead events. |
 
 ## Example output
 

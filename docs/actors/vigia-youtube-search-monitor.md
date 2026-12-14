@@ -18,8 +18,9 @@ YouTube search scraper API: up to 1,000 videos per keyword with exact views, dur
 | **You give** | Keywords, with optional filters (upload date, length, HD, 4K, subtitles) |
 | **We do** | Search YouTube |
 | **You get** | One row per video: exact views, length, channel, handle, verified badge, 4K / CC / live badges, date and rank, plus Shorts and live streams |
-| **It costs** | **$0.50 per 1,000 videos** + $0.001 per run. The first 10 results of every run are free. No supplier fee |
+| **It costs** | **$0.50 per 1,000 videos** + $0.001 per run. The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a YouTube API key. YouTube stops one search after a few hundred results: split the search for more |
+| **What others don't do** | Up to 1,000 videos per keyword with exact views, 4K, CC and live badges, plus Shorts and live streams, with no API key. |
 
 ## Input fields
 

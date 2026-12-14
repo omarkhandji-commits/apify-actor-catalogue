@@ -18,7 +18,7 @@ Scrape Twitch clips for any channel or game: clip title, URL, creator, view coun
 | **You give** | Twitch channels or games |
 | **We do** | Read their clips |
 | **You get** | One row per clip: title, link, creator, game, view count, length, clipper and date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $5 per 1,000 clips today, $1 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/twitch-scraper` that this robot runs for you, at its own price (about $3.45 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $5 per 1,000 clips today, $1 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/twitch-scraper` that this robot runs for you, at its own price (about $3.45 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Twitch or download the videos |
 
 ## Input fields

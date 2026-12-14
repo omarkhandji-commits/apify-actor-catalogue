@@ -1,13 +1,13 @@
 ---
 title: "Facebook Ad Creative Tracker - New, Edited, Dropped Ads"
-description: "Compare two ad-creative snapshots and get back only what changed: new ads, edited copy, swapped landing pages, dropped ads. Bring your own ad records -- this does not fetch ads. Pricing: $0.02 per change, first 10 free. $2 per 1,000 ads."
+description: "Compare two ad-creative snapshots and get back only what changed: new ads, edited copy, swapped landing pages, dropped ads. Bring your own ad records -- this does not fetch ads. Pricing: $0.002 per change ($2 per 1,000), up to 10 free per run. Long-running ads flagged."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Ad Creative Tracker - New, Edited, Dropped Ads
 
-Compare two ad-creative snapshots and get back only what changed: new ads, edited copy, swapped landing pages, dropped ads. Bring your own ad records -- this does not fetch ads. Pricing: $0.02 per change, first 10 free. $2 per 1,000 ads.
+Compare two ad-creative snapshots and get back only what changed: new ads, edited copy, swapped landing pages, dropped ads. Bring your own ad records -- this does not fetch ads. Pricing: $0.002 per change ($2 per 1,000), up to 10 free per run. Long-running ads flagged.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-ad-creative-tracker](https://apify.com/om_kh/facebook-ad-creative-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Compare two ad-creative snapshots and get back only what changed: new ads, edite
 | **You give** | Two snapshots of your own ad records (before and after) |
 | **We do** | Compare them and keep only what changed |
 | **You get** | One row per change: new ad, edited copy, swapped landing page or dropped ad, with the advertiser, headline, landing page and why it matters |
-| **It costs** | $2 per 1,000 changed ads + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee |
+| **It costs** | $2 per 1,000 changed ads + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Fetch ads from Facebook: you bring the records (for that, use our Facebook Ads Library Scraper) |
+| **What others don't do** | Compares two snapshots of ad creatives and returns only what changed: new ads, edited copy or landing page, and ads that stopped. Long-running ads are flagged as likely winners. |
 
 ## Input fields
 

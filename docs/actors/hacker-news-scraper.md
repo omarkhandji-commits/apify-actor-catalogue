@@ -1,13 +1,13 @@
 ---
 title: "Hacker News Data Scraper - Stories, Comments, Points"
-description: "Hacker News data scraper: search stories and comments by keyword, or read the front page, newest, Ask, Show, jobs and best. Filters by date, points and comments, up to 10,000 per search. Official HN APIs, so it never breaks. $0.19 per 1,000 stories and comments."
+description: "Hacker News data scraper: search stories and comments by keyword, or read the front page, newest, Ask, Show, jobs and best. Filters by date, points and comments, up to 10,000 per search. Official HN APIs, no page layout to break. $0.19 per 1,000 stories and comments."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Hacker News Data Scraper - Stories, Comments, Points
 
-Hacker News data scraper: search stories and comments by keyword, or read the front page, newest, Ask, Show, jobs and best. Filters by date, points and comments, up to 10,000 per search. Official HN APIs, so it never breaks. $0.19 per 1,000 stories and comments.
+Hacker News data scraper: search stories and comments by keyword, or read the front page, newest, Ask, Show, jobs and best. Filters by date, points and comments, up to 10,000 per search. Official HN APIs, no page layout to break. $0.19 per 1,000 stories and comments.
 
 **Run it on Apify:** [https://apify.com/om_kh/hacker-news-scraper](https://apify.com/om_kh/hacker-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Hacker News data scraper: search stories and comments by keyword, or read the fr
 | **You give** | Keywords, with optional dates and minimum points |
 | **We do** | Search the official Hacker News (Algolia) API |
 | **You get** | One row per story or comment: title, link, author, points, comment count, date, text and the Hacker News link |
-| **It costs** | $0.19 per 1,000 stories and comments + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee |
+| **It costs** | $0.19 per 1,000 stories and comments + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, vote or post |
+| **What others don't do** | Reads Hacker News through its official APIs, with filters on points and comments and up to 10,000 results per search. |
 
 ## Input fields
 
@@ -50,7 +51,7 @@ A row as shown in the Actor's README:
   "query_id": "your product",
   "title": "Show HN: Claude Code(and others) embedded in your app",
   "url": "https://github.com/gtanczyk/genaicode",
-  "text": "I started this project in 2024 when I got fascinated with LLMs, and what I did was a coding agent (CLI -&gt; interactive -&gt; GUI). I al...",
+  "text": "I started this project in 2024 when I got fascinated with LLMs, and what I did was a coding agent (CLI -> interactive -> GUI). I al...",
   "author": "(hidden here)",
   "published_at": "2026-10-24T20:54:27Z",
   "score": 1,

@@ -18,8 +18,9 @@ Google Hotels search scraper for any city and dates: nightly and total price, ab
 | **You give** | Cities and dates, with Google's own sort and filters |
 | **We do** | Read Google Hotels |
 | **You get** | One row per property: nightly and total price, star class, guest rating, review count and themes, amenities, eco flag, GPS, photos, nearby places; options: prices from every booking site with links, room rates and free-cancellation dates; the same properties on up to 14 check-in dates, with each one's cheapest date |
-| **It costs** | $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run. The first 20 properties of every run are free. No supplier fee |
+| **It costs** | $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run. The first 20 properties of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Book rooms, or return more than a few hundred properties per search (split big cities by neighborhood) |
+| **What others don't do** | Returns about 20 booking-site offers per hotel and the cheapest date over 14 days, next to the nightly and total price. |
 
 ## Input fields
 

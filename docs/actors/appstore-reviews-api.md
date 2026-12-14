@@ -18,8 +18,9 @@ App Store reviews scraper API: Apple reviews for any app, several countries per 
 | **You give** | Apple App Store app IDs or links, and countries |
 | **We do** | Read the apps' customer reviews |
 | **You get** | One row per review: rating, title, text, app version, helpful votes, date and link, with the app's name, developer, average rating and rating count |
-| **It costs** | **$0.10 per 1,000 reviews**, + $0.001 per run. Private, deleted or invalid inputs are never charged. No supplier fee |
+| **It costs** | **$0.10 per 1,000 reviews**, + $0.001 per run. Private, deleted or invalid inputs are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need an API key or cookies, or read Google Play (for both stores, see our App Store & Google Play Reviews Scraper) |
+| **What others don't do** | Several countries in one run, with app version on each review and no API key or login. Reads App Store reviews only; for both stores see App Store & Google Play Reviews. |
 
 ## Input fields
 

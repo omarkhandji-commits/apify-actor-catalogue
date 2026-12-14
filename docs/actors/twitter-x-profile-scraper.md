@@ -1,13 +1,13 @@
 ---
 title: "X Twitter User Profile Scraper - Posts, Followers, Views"
-description: "X Twitter user profile scraper: any account's profile (followers, following, bio, location, verified type, post count) and its recent posts with text, likes, reposts, replies, quotes, views, bookmarks and date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29 per 1,000 posts + supplier."
+description: "X Twitter user profile scraper: any account's profile (followers, bio, verified) and recent posts with likes, reposts, replies, views, plus the profile's engagement rate, posts per week and last post date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29/1K posts + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # X Twitter User Profile Scraper - Posts, Followers, Views
 
-X Twitter user profile scraper: any account's profile (followers, following, bio, location, verified type, post count) and its recent posts with text, likes, reposts, replies, quotes, views, bookmarks and date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29 per 1,000 posts + supplier.
+X Twitter user profile scraper: any account's profile (followers, bio, verified) and recent posts with likes, reposts, replies, views, plus the profile's engagement rate, posts per week and last post date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29/1K posts + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-profile-scraper](https://apify.com/om_kh/twitter-x-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ X Twitter user profile scraper: any account's profile (followers, following, bio
 |---|---|
 | **You give** | X (Twitter) handles |
 | **We do** | Read each account's profile and its recent posts |
-| **You get** | The profile (followers, following, bio, location, verified type, post count) and one row per post: text, likes, reposts, replies, quotes, views, bookmarks and date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.29 per 1,000 posts, no start fee (lowered on 21 November 2026 from $10). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `xquik/x-profile-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **You get** | The profile (followers, following, bio, location, verified type, post count) and one row per post: text, likes, reposts, replies, quotes, views, bookmarks and date, plus every field the supplier returns (`source_data`). **Added by us:** the profile's engagement rate, posts per week and last post date, on every row |
+| **It costs** | $0.29 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `xquik/x-profile-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields

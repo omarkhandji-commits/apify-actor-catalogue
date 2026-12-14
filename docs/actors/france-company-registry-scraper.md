@@ -18,8 +18,9 @@ French company registry API (Sirene): look up a name or SIREN, or search 26M com
 | **You give** | French company names or SIREN numbers |
 | **We do** | Read the French State's official Sirene registry |
 | **You get** | One row per company: legal name, status, legal form, head-office address and SIRET, activity (NAF) code, officers (role, birth year-month, nationality), employee band, size, creation date, VAT number, and **up to 10 years of accounts** (revenue, net income, EBITDA, EBIT, margins, debt, liquidity and equity ratios) with revenue growth |
-| **It costs** | $2.50 per 1,000 companies (since 21 Nov 2026; was $4) + $0.001 per run. A lookup that fails, or that comes back with a name-collision doubt, is never charged. No supplier fee |
+| **It costs** | $2.50 per 1,000 companies + $0.001 per run. A lookup that fails, or that comes back with a name-collision doubt, is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need an API key or sign in |
+| **What others don't do** | One run combines the official Sirene register with officers, 10 years of accounts and ratios, a VAT and VIES check and BODACC notices, from official sources with no key. |
 
 ## Input fields
 

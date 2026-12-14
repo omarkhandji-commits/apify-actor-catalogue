@@ -18,8 +18,9 @@ Scrape HelloFresh recipes in 18 countries by keyword: ingredients with quantitie
 | **You give** | Keywords, weeks or recipe and menu links, and countries (18 HelloFresh countries) |
 | **We do** | Read HelloFresh recipes |
 | **You get** | One row per recipe: ingredients with quantities, calories and full nutrition, allergens, utensils, step-by-step instructions, prep and total time, difficulty, cuisine, tags, rating and photo |
-| **It costs** | $2 per 1,000 recipes + $0.001 per run. Searches that fail and recipes your filters drop are never charged. No supplier fee |
+| **It costs** | $2 per 1,000 recipes + $0.001 per run. Searches that fail and recipes your filters drop are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Order meal kits or sign in to HelloFresh |
+| **What others don't do** | Recipes from 18 countries with full nutrition, allergens, utensils and step-by-step instructions. |
 
 ## Input fields
 

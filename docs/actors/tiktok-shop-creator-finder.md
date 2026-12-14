@@ -18,8 +18,9 @@ Find TikTok Shop creators worth an affiliate invite: shop activity, engagement, 
 | **You give** | A niche or a list of TikTok usernames |
 | **We do** | Find creators actually running TikTok Shop content and measure them |
 | **You get** | One row per creator: exact followers, following, total likes and video count, bio, bio link, e-mails written in the bio, Instagram / YouTube / Facebook / X links shown in the bio, avatar, business account and category, account creation date, engagement, average likes, category fit, shop activity signals and a public business contact where one exists, every field with its source, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.005 per qualified creator (since 21 Nov 2026; was $0.03) + $0.002 per shop activity signal, + $0.001 per run. Apify also bills the supplier Actor `clockworks/tiktok-scraper` that this robot runs for you, at its own price (about $3.70 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $0.005 per qualified creator + $0.002 per shop activity signal, + $0.001 per run. Apify also bills the supplier Actor `clockworks/tiktok-scraper` that this robot runs for you, at its own price (about $3.70 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to TikTok or send invitations |
+| **What others don't do** | Scores each creator on whether they are worth an affiliate invite (shop activity, engagement, category fit) and gives their public contact with the page it came from. Monitor mode returns only new creators. |
 
 ## Input fields
 

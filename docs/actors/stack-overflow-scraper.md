@@ -1,13 +1,13 @@
 ---
 title: "Stack Overflow Scraper - Questions, Answers, Vote Count"
-description: "Stack Overflow scraper for every Stack Exchange site: search by text or tag, fetch questions by id, sort by date, votes or activity, add the answers. Up to 2,500 per search. Official Stack Exchange API, so it never breaks. $2 per 1,000 questions."
+description: "Stack Overflow scraper for every Stack Exchange site: search by text or tag, fetch questions by id, sort by date, votes or activity, add the answers. Up to 2,500 per search. Official Stack Exchange API, no page layout to break. $2 per 1,000 questions."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Stack Overflow Scraper - Questions, Answers, Vote Count
 
-Stack Overflow scraper for every Stack Exchange site: search by text or tag, fetch questions by id, sort by date, votes or activity, add the answers. Up to 2,500 per search. Official Stack Exchange API, so it never breaks. $2 per 1,000 questions.
+Stack Overflow scraper for every Stack Exchange site: search by text or tag, fetch questions by id, sort by date, votes or activity, add the answers. Up to 2,500 per search. Official Stack Exchange API, no page layout to break. $2 per 1,000 questions.
 
 **Run it on Apify:** [https://apify.com/om_kh/stack-overflow-scraper](https://apify.com/om_kh/stack-overflow-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Stack Overflow scraper for every Stack Exchange site: search by text or tag, fet
 | **You give** | Keywords, tags or question IDs, on Stack Overflow or any Stack Exchange site |
 | **We do** | Read the official Stack Exchange API |
 | **You get** | One row per question: title, link, score, answer count, answered flag, views, tags, author and reputation, date; option: the answers |
-| **It costs** | $2 per 1,000 questions + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee |
+| **It costs** | $2 per 1,000 questions + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, vote or post |
+| **What others don't do** | Every Stack Exchange site, with the answers included, through the official API. |
 
 ## Input fields
 

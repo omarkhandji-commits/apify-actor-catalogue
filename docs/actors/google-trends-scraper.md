@@ -18,8 +18,9 @@ Google Trends data scraper that does not time out: 100% of runs succeeded in the
 | **You give** | Keywords (up to 5 compared), a country, dates and a source (Search, YouTube, News, Images, Shopping); or a country for Trending now |
 | **We do** | Read Google Trends |
 | **You get** | Interest over time, average, peak and change, rising and breakout queries, interest by country, region, city and metro; or every Trending now search with volume, growth and category |
-| **It costs** | $2 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run. The first 3 results of every run are free; a keyword Google cannot return is never charged. No supplier fee |
+| **It costs** | $2 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run. The first 3 results of every run are free; a keyword Google cannot return is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Give search volumes for keywords: Google Trends values are relative (0 to 100) |
+| **What others don't do** | Breakout queries, interest by country, region, city and metro, YouTube and News, Trending now, and up to 1,000 keywords in one run. |
 
 ## Input fields
 

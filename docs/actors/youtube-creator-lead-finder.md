@@ -18,8 +18,9 @@ Find YouTube creators by niche or keyword: subscribers, median recent views, lan
 | **You give** | A niche or a list of YouTube channels |
 | **We do** | Measure each creator and keep only the ones worth contacting |
 | **You get** | One row per creator: exact subscribers, country, engagement rate, median recent views, posting cadence, last video, social links and a public business contact with its source link, plus a score with its reasons |
-| **It costs** | $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Apify also bills the supplier Actor `streamers/youtube-channel-scraper` that this robot runs for you, at its own price (about $1.30 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Apify also bills the supplier Actor `streamers/youtube-channel-scraper` that this robot runs for you, at its own price (about $1.30 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read emails hidden behind YouTube's "View email address" button, or send messages |
+| **What others don't do** | Gives each creator a score, median recent views, posting cadence, language and a public business contact with the page where it was found. Monitor mode returns only new creators. |
 
 ## Input fields
 

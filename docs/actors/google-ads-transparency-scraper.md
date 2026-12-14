@@ -18,8 +18,9 @@ Google Ads Transparency scraper for any domain, advertiser name or ID: ad headli
 | **You give** | Domains, advertiser names or advertiser IDs, with optional country, platform, format and date filters |
 | **We do** | Read Google's Ads Transparency Center |
 | **You get** | One row per ad: headline, description, format, first and last shown dates, days running, image or video, every country it ran in, and for EU ads the impressions, platforms and targeting |
-| **It costs** | $1.40 per 1,000 ads, no start fee, no monitoring fee. The first 10 ads of every run are free. Inputs that fail are never charged. No supplier fee |
+| **It costs** | $1.40 per 1,000 ads, no start fee, no monitoring fee. The first 10 ads of every run are free. Inputs that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Solve CAPTCHAs, or give impressions and targeting outside the EU (Google does not publish them) |
+| **What others don't do** | Gives days running, first and last shown date, and EU impressions and targeting for each ad, with filters by country, platform, format and dates. |
 
 ## Input fields
 

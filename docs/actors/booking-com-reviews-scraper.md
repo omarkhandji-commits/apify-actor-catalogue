@@ -1,13 +1,13 @@
 ---
 title: "Booking.com Reviews Scraper - Score, Text, Guest Name"
-description: "Booking.com reviews scraper for any hotel or stay. Give a hotel page URL and get its guest reviews back: score, review text, guest name and stay date for each, plus a fake-review velocity signal that flags sudden, suspicious spikes in review volume for that property. $0.001 per review."
+description: "Booking.com reviews scraper for any hotel or stay. Give a hotel page URL, get guest reviews: score, text, guest name, stay date, plus topic, severity, needs-a-reply flag and a surge alert for suspicious review spikes. Monitor mode: new reviews only. $0.001 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Booking.com Reviews Scraper - Score, Text, Guest Name
 
-Booking.com reviews scraper for any hotel or stay. Give a hotel page URL and get its guest reviews back: score, review text, guest name and stay date for each, plus a fake-review velocity signal that flags sudden, suspicious spikes in review volume for that property. $0.001 per review.
+Booking.com reviews scraper for any hotel or stay. Give a hotel page URL, get guest reviews: score, text, guest name, stay date, plus topic, severity, needs-a-reply flag and a surge alert for suspicious review spikes. Monitor mode: new reviews only. $0.001 per review.
 
 **Run it on Apify:** [https://apify.com/om_kh/booking-com-reviews-scraper](https://apify.com/om_kh/booking-com-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Booking.com reviews scraper for any hotel or stay. Give a hotel page URL and get
 | **You give** | Booking.com hotel or stay links |
 | **We do** | Read each property's most recent guest reviews |
 | **You get** | One row per review: score, title, liked and disliked text, traveler type and country, room, nights, stay and review dates, language, the property's reply and its score per criterion (`hotelRatingScores_Staff`, `_Cleanliness`, `_Location`...), plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $3). Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `voyager/booking-reviews-scraper` that this robot runs for you, at its own price (about $2 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $1 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `voyager/booking-reviews-scraper` that this robot runs for you, at its own price (about $2 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Booking.com or give room prices |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

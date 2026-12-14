@@ -18,8 +18,9 @@ TED Europa tenders scraper: EU public tenders from TED, the official EU journal:
 | **You give** | Keywords, countries, CPV codes and dates |
 | **We do** | Read TED, the official journal of EU public procurement, through its official API |
 | **You get** | One row per notice: open calls with deadline, estimated value, buyer email, documents and submission links; contract awards with the winning companies, their emails and the contract value |
-| **It costs** | $1.50 per 1,000 notices + $0.001 per run. The first 20 notices of every run are free; a query TED rejects is never charged. No supplier fee |
+| **It costs** | $1.50 per 1,000 notices + $0.001 per run. The first 20 notices of every run are free; a query TED rejects is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Cover tenders below the EU thresholds (those are on each country's own portal), or return more than 15,000 notices per query |
+| **What others don't do** | EU tenders with awards and winners next to open calls, with optional AI summary. |
 
 ## Input fields
 

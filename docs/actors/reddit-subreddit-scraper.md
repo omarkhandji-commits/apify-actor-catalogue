@@ -1,13 +1,13 @@
 ---
 title: "Reddit Subreddit Posts Scraper - Upvotes, Comments, Media"
-description: "Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Export to JSON, CSV or Excel, or use the API. Our fee $0.75 per 1,000 posts + supplier."
+description: "Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Buying-intent flags with a lead score. Our fee $0.75 per 1,000 posts + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Subreddit Posts Scraper - Upvotes, Comments, Media
 
-Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Export to JSON, CSV or Excel, or use the API. Our fee $0.75 per 1,000 posts + supplier.
+Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Buying-intent flags with a lead score. Our fee $0.75 per 1,000 posts + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-subreddit-scraper](https://apify.com/om_kh/reddit-subreddit-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Get the newest posts of any subreddit: title, text, link, author and flair, upvo
 | **You give** | Subreddit names or links |
 | **We do** | Read the newest posts of each subreddit, and optionally their comments |
 | **You get** | One row per post: title, text, link, author and flair, upvotes, upvote ratio, comments, awards, images and video, with a spike signal for sudden activity, plus sentiment, topic and our free lead score (asks for a tool, complains, talks price), plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.75 per 1,000 posts, no start fee (lowered on 21 November 2026 from $10). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Reddit API key, sign in, or post for you |
+| **What others don't do** | Every post gets buying signals explained in plain words (asking for a tool, leaving a competitor, complaining, talking money) with the words that triggered them, plus a spike alert for sudden activity and a backup source. Monitor mode returns only new posts. |
 
 ## Input fields
 

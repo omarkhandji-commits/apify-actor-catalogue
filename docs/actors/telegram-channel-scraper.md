@@ -18,8 +18,9 @@ Telegram channel posts scraper: scrape public Telegram channels: post text, date
 | **You give** | Public Telegram channel names or links |
 | **We do** | Read each channel's public web preview |
 | **You get** | One row per post: text, date, views, reactions, photos, video flag, links and forwards, with the channel's title and subscriber count |
-| **It costs** | $0.40 per 1,000 posts + $0.001 per run. The last 1,000 posts of 10 channels = **$4**. No supplier fee |
+| **It costs** | $0.40 per 1,000 posts + $0.001 per run. The last 1,000 posts of 10 channels = **$4**. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private channels, groups or member lists, or need a phone number |
+| **What others don't do** | Searches a channel by keyword and returns the channel profile with subscribers, with date and last-N-days filters. |
 
 ## Input fields
 

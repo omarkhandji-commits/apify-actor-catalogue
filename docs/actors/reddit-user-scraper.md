@@ -1,13 +1,13 @@
 ---
 title: "Reddit User Scraper API - Posts, Comments, Upvotes, Flair"
-description: "Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or profile URLs. Export JSON, CSV, Excel or API. No login or Reddit key. Our fee $0.75 per 1,000 posts + supplier."
+description: "Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or URLs. Buying-intent flags with a lead score. No login. Our fee $0.75 per 1,000 posts + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit User Scraper API - Posts, Comments, Upvotes, Flair
 
-Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or profile URLs. Export JSON, CSV, Excel or API. No login or Reddit key. Our fee $0.75 per 1,000 posts + supplier.
+Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or URLs. Buying-intent flags with a lead score. No login. Our fee $0.75 per 1,000 posts + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-user-scraper](https://apify.com/om_kh/reddit-user-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ra
 | **You give** | Reddit usernames or profile links |
 | **We do** | Read each user's posts, and optionally their comments |
 | **You get** | One row per post: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus sentiment, topic and our free lead score (asks for a tool, complains, talks price), plus every field the supplier returns (`source_data`) |
-| **It costs** | Our fee is $0.75 per 1,000 posts; the optional scheduled monitoring adds $0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). |
+| **It costs** | Our fee is $0.75 per 1,000 posts; the optional scheduled monitoring adds $0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Reddit API key, sign in, or read private content |
+| **What others don't do** | Every post gets buying signals explained in plain words (asking for a tool, leaving a competitor, complaining, talking money) with the words that triggered them, plus a backup source. Monitor mode returns only new posts. |
 
 ## Input fields
 

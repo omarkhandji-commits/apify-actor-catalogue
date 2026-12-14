@@ -1,13 +1,13 @@
 ---
 title: "Google Search Results Scraper"
-description: "Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. For SEO rank checks, keyword research and competitor analysis. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included."
+description: "Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. Rank tracker: your position, movement since last check, best position ever. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Search Results Scraper
 
-Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. For SEO rank checks, keyword research and competitor analysis. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included.
+Scrape Google search results for any keyword: position, title, URL, domain and snippet, and where your own site ranks. No login or Google API key needed. Rank tracker: your position, movement since last check, best position ever. $7 per 1,000 keywords ($1 from 31 Dec). All supplier fields included.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-search-results-scraper](https://apify.com/om_kh/google-search-results-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Scrape Google search results for any keyword: position, title, URL, domain and s
 | **You give** | Keywords, and optionally your own website |
 | **We do** | Search Google for each keyword and record every ranking result |
 | **You get** | One row per result: position, title, link, domain and snippet, plus where your site ranks and what moved since your last run, plus every field the supplier returns (`source_data`) |
-| **It costs** | **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run. Optional scheduled monitoring: +$0.02 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/google-search-scraper` that this robot runs for you, at its own price (about $4.50 per 1,000 results). The first 3 keywords of every run are free of this robot's fee. |
+| **It costs** | **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run. Optional scheduled monitoring: +$0.02 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/google-search-scraper` that this robot runs for you, at its own price (about $4.50 per 1,000 results). The first 3 keywords of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key, or give search volumes |
+| **What others don't do** | Tells you where YOUR domains rank for each keyword, how they moved since the last check and whether it is their best position so far, with one billable row per keyword. Monitor mode returns only the changes. |
 
 ## Input fields
 
@@ -29,7 +30,7 @@ Scrape Google search results for any keyword: position, title, URL, domain and s
 | `trackedDomains` | array | Optional. |
 | `countryCode` | string | Google country to search from, e.g. "us", "ca", "fr". Default: `"us"`. |
 | `languageCode` | string | Search language, e.g. "en", "fr". Default: `"en"`. |
-| `currentResults` | array | Bring your own organicResults (e.g. from a prior Google Search Results Scraper run) instead of Vigia fetching them. |
+| `currentResults` | array | Bring your own organicResults (e.g. from a prior Google Search Results Scraper run) instead of fetching them. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run's own rank-change events may charge. |

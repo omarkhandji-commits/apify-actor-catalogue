@@ -18,8 +18,9 @@ Ashby jobs scraper API: jobs from any Ashby board, or search 2,500+ Ashby compan
 | **You give** | Ashby company handles or board links, up to 100 per run, or nothing: search all Ashby companies by keyword |
 | **We do** | Read each company's official public Ashby job feed; filters run before billing |
 | **You get** | One row per open job: title, location, posted date, apply link, contract type, work arrangement, city and country, salary when written, job function, seniority; department and full description |
-| **It costs** | $1.50 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.05**. The first 3 jobs of every run are free. No supplier fee |
+| **It costs** | $1.50 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.05**. The first 3 jobs of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login |
+| **What others don't do** | Searches 2,500+ Ashby companies by keyword in one run, with filters applied before billing, salary, skills, seniority and remote status. |
 
 ## Input fields
 

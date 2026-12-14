@@ -18,8 +18,9 @@ Website screenshot generator API: full-page or viewport PNG, JPEG or PDF of any 
 | **You give** | Up to 1,000 web page links, a device and a format |
 | **We do** | Open each page in a real Chrome browser and capture it |
 | **You get** | One row per page: a public link to the PNG, JPEG or PDF file, the final URL, HTTP status, page title and load time |
-| **It costs** | $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB). The first 5 screenshots of every run are free. No supplier fee |
+| **It costs** | $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB). The first 5 screenshots of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to sites. Very long pages are cut at 12,000 pixels |
+| **What others don't do** | Hides cookie banners, blocks ads and loads lazy images before the shot, and pages it refuses to capture are free. |
 
 ## Input fields
 

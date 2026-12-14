@@ -1,13 +1,13 @@
 ---
 title: "Coles Scraper - Australia Prices, Specials, Barcodes"
-description: "Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit price, availability, aisle. Search, aisles, specials page, links, per-store prices, barcode, ingredients, nutrition. No login. $1 per 1,000 products ($3 from Dec 10), no start fee."
+description: "Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit price, availability, aisle. Search, aisles, specials page, links, per-store prices, barcode, ingredients, nutrition. No login. $3 per 1,000 products, no start fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Coles Scraper - Australia Prices, Specials, Barcodes
 
-Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit price, availability, aisle. Search, aisles, specials page, links, per-store prices, barcode, ingredients, nutrition. No login. $1 per 1,000 products ($3 from Dec 10), no start fee.
+Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit price, availability, aisle. Search, aisles, specials page, links, per-store prices, barcode, ingredients, nutrition. No login. $3 per 1,000 products, no start fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/coles-australia-scraper](https://apify.com/om_kh/coles-australia-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit pri
 | **You give** | Searches, aisles, Coles links, product IDs, or the whole specials page |
 | **We do** | Read Coles (Australia) for the store you choose |
 | **You get** | One row per product: shelf price, was-price, special, unit price, availability and aisle; option: barcode (EAN), ingredients, allergens and nutrition |
-| **It costs** | $1 per 1,000 products, $3 per 1,000 with details, no start fee. From 10 December 2026: $3 per 1,000 with or without details. The first 10 products of every run are free; a page that still fails after retries is never charged. No supplier fee |
+| **It costs** | $3 per 1,000 products, with or without details (since 10 December 2026; before that $1 without details), no start fee. The first 10 products of every run are free; a page that still fails after retries is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Search by barcode, or return more than 4,800 products per search or aisle (use sub-aisles or the whole-catalogue option) |
+| **What others don't do** | Reads shelf price, was-price, unit price and specials, with per-store prices, barcode, ingredients and nutrition. |
 
 ## Input fields
 

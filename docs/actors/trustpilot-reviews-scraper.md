@@ -1,13 +1,13 @@
 ---
 title: "Trustpilot Reviews Scraper"
-description: "Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. JSON, CSV or Excel, or call it as an API. No login needed. For competitor and reputation research. $0.00025 per review."
+description: "Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. Topic, severity and reply flags, surge alert, new-only monitor mode. $0.00025 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Trustpilot Reviews Scraper
 
-Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. JSON, CSV or Excel, or call it as an API. No login needed. For competitor and reputation research. $0.00025 per review.
+Trustpilot company reviews scraper: bulk-download reviews for any company: rating, title, text, reviewer, country and date, plus the company's review count and average score. Topic, severity and reply flags, surge alert, new-only monitor mode. $0.00025 per review.
 
 **Run it on Apify:** [https://apify.com/om_kh/trustpilot-reviews-scraper](https://apify.com/om_kh/trustpilot-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Trustpilot company reviews scraper: bulk-download reviews for any company: ratin
 | **You give** | Company names or Trustpilot links |
 | **We do** | Read the company's Trustpilot reviews |
 | **You get** | One row per review: rating, title, text, date, verified flag, reviewer country, company reply, plus the company's TrustScore, review count and reply rate, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/trustpilot-reviews-scraper` that this robot runs for you, at its own price (about $0.25 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $0.25 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/trustpilot-reviews-scraper` that this robot runs for you, at its own price (about $0.25 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Trustpilot or reply to reviews |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

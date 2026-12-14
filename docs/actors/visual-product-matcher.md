@@ -1,13 +1,13 @@
 ---
 title: "AliExpress (速卖通) Image Search - Find Products by Photo"
-description: "AliExpress product finder by photo: upload a product image, get matching AliExpress listings with title, price, seller and product link. Each match comes with its source URL. One bad image never kills the batch, zero matches are never billed. Our fee $0.003 per match + supplier."
+description: "AliExpress product finder by photo: upload a product image, get matching AliExpress listings with title, price, seller and product link. Visually similar, deduplicated, with source URL. One bad image never kills the batch; zero matches never billed. Our fee $0.003 per match + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # AliExpress (速卖通) Image Search - Find Products by Photo
 
-AliExpress product finder by photo: upload a product image, get matching AliExpress listings with title, price, seller and product link. Each match comes with its source URL. One bad image never kills the batch, zero matches are never billed. Our fee $0.003 per match + supplier.
+AliExpress product finder by photo: upload a product image, get matching AliExpress listings with title, price, seller and product link. Visually similar, deduplicated, with source URL. One bad image never kills the batch; zero matches never billed. Our fee $0.003 per match + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/visual-product-matcher](https://apify.com/om_kh/visual-product-matcher) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ AliExpress product finder by photo: upload a product image, get matching AliExpr
 | **You give** | Links to product photos |
 | **We do** | Search AliExpress by image and keep the matching listings |
 | **You get** | One row per match: product title, link, price, currency, seller and why it matched, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.003 per match (since 21 Nov 2026; was $0.015) + $0.002 per image + $0.001 per run. Apify also bills the supplier Actor `freecamp008/aliexpress-search-by-image-actor` that this robot runs for you, at its own price (about $1.50 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $0.003 per match + $0.002 per image + $0.001 per run. Apify also bills the supplier Actor `freecamp008/aliexpress-search-by-image-actor` that this robot runs for you, at its own price (about $1.50 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to AliExpress, open product pages for variants or reviews, or place orders |
+| **What others don't do** | One bad image never stops the batch and zero matches are never billed. Matches are de-duplicated, each is labelled `match_basis: visually_similar` (the source gives no numeric similarity score), and each carries its source link. Monitor mode returns only new matches. |
 
 ## Input fields
 

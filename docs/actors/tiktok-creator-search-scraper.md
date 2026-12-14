@@ -18,8 +18,9 @@ TikTok influencer search: find creators by niche or username: followers, median 
 | **You give** | A niche (`skincare routine`) or creators' usernames |
 | **We do** | Find creators and measure their recent videos |
 | **You get** | One row per creator: followers, median views of recent videos, engagement rate, how often they post, last video date, average views, likes, comments and shares per video, the hashtags they use most, their 5 latest videos found, their photo, and a score with its reasons, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1.60 per 1,000 qualified creators (since 21 Nov 2026; was $4) + $0.002 per verified business contact. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.30 per 1,000 results). The first 3 creators of every run are free of this robot's fee |
+| **It costs** | $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.30 per 1,000 results). The first 3 creators of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to TikTok or send messages to creators |
+| **What others don't do** | Gives each creator a score with the reasons behind it, plus median views, engagement rate and posting cadence, so you rank creators without opening profiles. Monitor mode returns only new creators. |
 
 ## Input fields
 
@@ -51,7 +52,7 @@ A row as shown in the Actor's README:
   "followers": 163000000,
   "follower_band": "mega",
   "following": "(hidden here)",
-  "likes_total": -1594967296,
+  "likes_total": 2700000000,
   "videos_count": 1357,
   "verified": true,
   "median_recent_views": 87500000,
@@ -63,7 +64,10 @@ A row as shown in the Actor's README:
   "qualification_score": 65,
   "score_reasons": [
     "median recent views 87,500,000 (30 pts)",
-    "engagement rate 5.14% (20 pts)"
+    "engagement rate 5.14% (20 pts)",
+    "posting cadence 385d (0 pts)",
+    "active within window (15 pts)",
+    "no public business contact found (0 pts)"
   ]
 }
 ```

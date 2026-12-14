@@ -1,13 +1,13 @@
 ---
 title: "Facebook Page Posts Scraper - Likes, Comments, Date"
-description: "Scrape posts from any public Facebook page: post text, URL, publish date, reactions, comments and shares. Paste page URLs, export to JSON, CSV or Excel, or call it as an API. No login. Built for social listening, competitor research and reporting. $10/1K posts, $2.33/1K from 16 Dec."
+description: "Scrape posts from any public Facebook page: text, URL, date, reactions, comments and shares, plus engagement per post and its rate against the page's followers. Paste page URLs, JSON, CSV or Excel, or API. No login. Social listening and competitor research. $10/1K posts, $2.33/1K from 16 Dec."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Page Posts Scraper - Likes, Comments, Date
 
-Scrape posts from any public Facebook page: post text, URL, publish date, reactions, comments and shares. Paste page URLs, export to JSON, CSV or Excel, or call it as an API. No login. Built for social listening, competitor research and reporting. $10/1K posts, $2.33/1K from 16 Dec.
+Scrape posts from any public Facebook page: text, URL, date, reactions, comments and shares, plus engagement per post and its rate against the page's followers. Paste page URLs, JSON, CSV or Excel, or API. No login. Social listening and competitor research. $10/1K posts, $2.33/1K from 16 Dec.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-page-posts-scraper](https://apify.com/om_kh/facebook-page-posts-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ Scrape posts from any public Facebook page: post text, URL, publish date, reacti
 |---|---|
 | **You give** | Public Facebook page links |
 | **We do** | Read the page's posts |
-| **You get** | One row per post: text, link, date, reactions by type, comments, shares, video length, page followers and engagement rate, plus every field the supplier returns (`source_data`) |
-| **It costs** | $10 per 1,000 posts today, $2.33 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `memo23/facebook-page-posts-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **You get** | One row per post: text, link, date, reactions by type, comments, shares, video length, page followers and engagement rate, plus every field the supplier returns (`source_data`). **Added by us:** engagement per post (reactions + comments + shares) and its rate against the page's followers |
+| **It costs** | $10 per 1,000 posts today, $2.33 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `memo23/facebook-page-posts-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook or read private profiles and groups |
 
 ## Input fields

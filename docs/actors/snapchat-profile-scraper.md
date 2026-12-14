@@ -18,8 +18,9 @@ Scrape public Snapchat profiles: name, subscribers, bio, website, bio emails, ve
 | **You give** | Snapchat usernames |
 | **We do** | Read each public profile |
 | **You get** | One row per profile: display name, subscribers, bio, website, emails written in the bio, verified badge, story, highlights, lenses, related accounts and Spotlight views; option: every Spotlight video with its link, views, shares, comments and boosts, plus its likes, top comments (up to 25) and transcript |
-| **It costs** | $1.50 per 1,000 profiles, + $0.001 per Spotlight video if you ask for them, + $0.001 per run. A username that does not exist is never charged. No supplier fee |
+| **It costs** | $1.50 per 1,000 profiles, + $0.001 per Spotlight video if you ask for them, + $0.001 per run. A username that does not exist is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private personal accounts or sign in to Snapchat |
+| **What others don't do** | Reads public profiles with Spotlight views, story snaps and highlights, and can list every Spotlight video with views, date and hashtags. |
 
 ## Input fields
 

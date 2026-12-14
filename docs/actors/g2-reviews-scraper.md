@@ -1,13 +1,13 @@
 ---
 title: "G2 Software Reviews Scraper - Ratings, Pros, Cons"
-description: "Bulk-download G2 reviews for any software product: rating, title, pros, cons, reviewer role and date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login needed. For competitive research, win-loss analysis and voice-of-customer work. Our fee $1 per 1,000 reviews + supplier."
+description: "Bulk-download G2 reviews for any software product: rating, title, review text, ease-of-use and support scores, country and date. Topic, severity and needs-a-reply flag per review, surge alert, new-reviews-only monitor mode. No login. Our fee $1 per 1,000 reviews + supplier."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # G2 Software Reviews Scraper - Ratings, Pros, Cons
 
-Bulk-download G2 reviews for any software product: rating, title, pros, cons, reviewer role and date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login needed. For competitive research, win-loss analysis and voice-of-customer work. Our fee $1 per 1,000 reviews + supplier.
+Bulk-download G2 reviews for any software product: rating, title, review text, ease-of-use and support scores, country and date. Topic, severity and needs-a-reply flag per review, surge alert, new-reviews-only monitor mode. No login. Our fee $1 per 1,000 reviews + supplier.
 
 **Run it on Apify:** [https://apify.com/om_kh/g2-reviews-scraper](https://apify.com/om_kh/g2-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Bulk-download G2 reviews for any software product: rating, title, pros, cons, re
 | **You give** | G2 software product links |
 | **We do** | Read the product's reviews |
 | **You get** | One row per review: star rating, NPS, title, text, date, company size, industry and the sub-scores (ease of use, support...), plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/g2-scraper` that this robot runs for you, at its own price (about $5.75 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $1 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/g2-scraper` that this robot runs for you, at its own price (about $5.75 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to G2 or write reviews |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

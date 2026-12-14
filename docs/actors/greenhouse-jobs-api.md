@@ -18,8 +18,9 @@ Greenhouse jobs scraper and API: jobs from any board, or search 4,000+ Greenhous
 | **You give** | Greenhouse company handles or board links, up to 100 per run, or nothing: search all Greenhouse companies by keyword |
 | **We do** | Read each company's official public Greenhouse job feed; filters run before billing |
 | **You get** | One row per open job: title, location, posted date, apply link, contract type, work arrangement, city and country, salary when written, job function, seniority; department and full description |
-| **It costs** | $1.50 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.05**. The first 3 jobs of every run are free. No supplier fee |
+| **It costs** | $1.50 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.05**. The first 3 jobs of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login |
+| **What others don't do** | Searches 4,000+ Greenhouse companies by keyword in one run, with filters applied before billing, salary, skills, seniority and remote status. |
 
 ## Input fields
 

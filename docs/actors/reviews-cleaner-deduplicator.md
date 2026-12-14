@@ -18,8 +18,9 @@ Clean review exports from any source into one schema: rating, title, text, autho
 | **You give** | Your own review exports (from any site), one or two of them |
 | **We do** | Put them into one format, remove duplicates, score fake-looking reviews, and with two exports keep only the new ones |
 | **You get** | One row per review: rating, title, text, author, date, ID, topic, severity and the signals behind the fake score |
-| **It costs** | $0.02 per review row delivered + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee |
+| **It costs** | $0.02 per review row delivered + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Collect reviews from websites: you bring the data |
+| **What others don't do** | Cleans reviews from any source into one schema, removes duplicates, scores fake-looking rows and compares two exports to isolate new reviews. |
 
 ## Input fields
 

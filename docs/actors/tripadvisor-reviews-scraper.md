@@ -1,13 +1,13 @@
 ---
 title: "Tripadvisor Reviews Scraper"
-description: "Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. JSON, CSV, Excel or API. No login. For hospitality benchmarking. $0.00025 per review."
+description: "Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. Topic, severity and reply flags, surge alert, new-only monitor mode. $0.00025 per review."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Tripadvisor Reviews Scraper
 
-Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. JSON, CSV, Excel or API. No login. For hospitality benchmarking. $0.00025 per review.
+Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant or attraction: rating, sub-ratings, title, text, trip type, visit date, owner reply, photos and reviewer profile. Topic, severity and reply flags, surge alert, new-only monitor mode. $0.00025 per review.
 
 **Run it on Apify:** [https://apify.com/om_kh/tripadvisor-reviews-scraper](https://apify.com/om_kh/tripadvisor-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,8 +18,9 @@ Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant
 | **You give** | TripAdvisor links of hotels, restaurants or attractions |
 | **We do** | Read the place's most recent reviews |
 | **You get** | One row per review: rating, title, text, trip type, travel date, helpful votes, photos, traveler location and the owner's reply, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $2). Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `kaix/tripadvisor-reviews-scraper` that this robot runs for you, at its own price (about $0.05 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $0.25 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `kaix/tripadvisor-reviews-scraper` that this robot runs for you, at its own price (about $0.05 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to TripAdvisor or reply to reviews |
+| **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 
 ## Input fields
 

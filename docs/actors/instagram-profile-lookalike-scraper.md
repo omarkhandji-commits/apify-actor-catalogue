@@ -18,8 +18,9 @@ Instagram lookalike finder for influencer discovery and competitor audience mapp
 | **You give** | One Instagram profile |
 | **We do** | Find accounts similar to it and measure each one |
 | **You get** | One row per similar account: followers, following, posts, business flag, verified badge, category, bio, e-mails and social links written in the bio, every bio link, profile photo, website, engagement rate, median recent likes and last post date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.007 per profile + $0.0008 per recent post + $0.001 per run. Apify also bills the supplier Actor `apify/instagram-scraper` that this robot runs for you, at its own price (about $2.70 per 1,000 results). An item that returns an error is never charged |
+| **It costs** | $0.007 per profile + $0.0008 per recent post + $0.001 per run. Apify also bills the supplier Actor `apify/instagram-scraper` that this robot runs for you, at its own price (about $2.70 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Instagram or read private accounts |
+| **What others don't do** | Each similar account comes with followers, engagement rate, bio contact and verification level, not just a username. Monitor mode returns only new lookalikes. |
 
 ## Input fields
 

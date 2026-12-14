@@ -18,8 +18,9 @@ Bilibili video scraper: bilibili (B站) scraper by keyword (with date window), v
 | **You give** | Keywords, video links, creator UIDs, or nothing for the popular-now board |
 | **We do** | Read Bilibili (哔哩哔哩) without a login |
 | **You get** | Videos (views, likes, coins, favorites, shares, comments, danmaku count, tags, top comments), creators (followers, videos, likes) and danmaku bullet comments |
-| **It costs** | $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run. The first 10 videos or creators of every run are free. No supplier fee |
+| **It costs** | $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run. The first 10 videos or creators of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Bilibili or download videos |
+| **What others don't do** | Videos by keyword with a date window, by link, by creator or from the popular board, with danmaku and top comments, and the creator's followers and verified title on the same run. |
 
 ## Input fields
 

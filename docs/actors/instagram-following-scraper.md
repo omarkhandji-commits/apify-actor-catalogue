@@ -18,8 +18,9 @@ List every account an Instagram profile follows, or Instagram's own related-acco
 | **You give** | One Instagram username |
 | **We do** | List who that account follows, or Instagram's own suggested similar accounts |
 | **You get** | One row per account (up to 50 per run). Option: followers, engagement and bio contact for up to 25 of them, plus every field the supplier returns (`source_data`) |
-| **It costs** | **$0.00005 per account listed and $0.00115 per enriched profile** (since 25 November 2026; before that $0.002 and $0.004). Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.50 per 1,000). The first 3 results of every run are free of this robot's fee |
+| **It costs** | **$0.00005 per account listed and $0.00115 per enriched profile** (since 25 November 2026; before that $0.002 and $0.004). Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.50 per 1,000). The first 3 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Instagram or read private accounts |
+| **What others don't do** | Combines two sources and enriches each account with followers, engagement rate, bio and public contact. Monitor mode returns only accounts that are new since your last run. |
 
 ## Input fields
 

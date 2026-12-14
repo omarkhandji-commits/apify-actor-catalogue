@@ -18,8 +18,9 @@ Scrape Medium articles from writers, publications (custom domains too) and tags:
 | **You give** | Medium writers, publications or tags |
 | **We do** | Read their articles, including publications on their own domain |
 | **You get** | One row per article: title, link, author, dates, tags, cover image, full text, word count and reading time |
-| **It costs** | $2 per 1,000 articles + $0.001 per run. Feeds that fail and articles your filters drop are never charged. No supplier fee |
+| **It costs** | $2 per 1,000 articles + $0.001 per run. Feeds that fail and articles your filters drop are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Medium |
+| **What others don't do** | Full article text with word count and reading time, from writers, publications (including custom domains) and tags, with an only-new mode for schedules. |
 
 ## Input fields
 

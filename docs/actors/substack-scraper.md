@@ -18,8 +18,9 @@ Substack posts scraper: newsletters and posts with subscribers, paid prices, aut
 | **You give** | Newsletters, categories or topics |
 | **We do** | Read Substack newsletters and their posts, and search posts across all of Substack |
 | **You get** | Newsletters (subscribers, paid prices, author, socials) and posts (title, date, likes, comments, restacks, word count, free or paid); option: full text, HTML and comments |
-| **It costs** | $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run. The first 20 results of every run are free. No supplier fee |
+| **It costs** | $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run. The first 20 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read paid posts or comment text that need a subscription |
+| **What others don't do** | Gives paid subscription prices, subscriber counts and full text, and searches posts by topic across Substack. |
 
 ## Input fields
 

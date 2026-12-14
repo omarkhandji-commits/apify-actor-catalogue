@@ -18,8 +18,9 @@ Google Play scraper: app details (exact installs, rating histogram, developer em
 | **You give** | App IDs, Google Play links or keywords, with a country and language |
 | **We do** | Read each app's Google Play page, and its reviews if you ask |
 | **You get** | One row per app: exact installs, rating and star histogram, ratings and reviews counts, developer email, website and address, price, ads, in-app purchases, dates, description and screenshots; one row per review with your filters |
-| **It costs** | $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee. An app that does not exist in the chosen country is never charged. No supplier fee |
+| **It costs** | $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee. An app that does not exist in the chosen country is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Return more than 30 apps per keyword (use several keywords), or sign in to Google |
+| **What others don't do** | App details with exact install counts, the rating histogram and developer email, plus reviews filtered by rating, date, language, device, version and keyword. |
 
 ## Input fields
 

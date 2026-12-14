@@ -18,8 +18,9 @@ Company careers page scraper: paste company websites, get every open job with re
 | **You give** | Company websites (`stripe.com`), up to 100 per run, or tick **Search all companies** with a keyword and/or a city |
 | **We do** | Find which hiring system sits behind each careers page and read that system's official public feed |
 | **You get** | One row per open job: title, company, location, department, posted date, salary when published (with `has_salary` and a readable `salary_text` such as "USD 248,000-310,000 per year"), apply link, full description, plus facts read from the text (years of experience, skills, remote or office, visa) |
-| **It costs** | **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans). A company with 35 open roles costs about $0.09. The first 3 jobs of every run are free |
+| **It costs** | **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans). A company with 35 open roles costs about $0.09. The first 3 jobs of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday is capped at 200 roles per company |
+| **What others don't do** | Finds the applicant tracking system behind any company website by itself (122 systems), so you paste a site, not a board. |
 
 ## Input fields
 

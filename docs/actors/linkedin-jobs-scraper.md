@@ -18,8 +18,9 @@ LinkedIn job search scraper by keywords and location, with LinkedIn's filters (d
 | **You give** | Keywords and a location, or your own LinkedIn job search links, with LinkedIn's filters |
 | **We do** | Search LinkedIn's public job pages and open every job |
 | **You get** | One row per job (up to 1,000 per search): title, company, location, date, applicants, full description, seniority, employment type, industries, apply type, recruiter when shown, and the salary turned into numbers |
-| **It costs** | $0.35 per 1,000 jobs, no start fee, no monitoring fee. The first 10 jobs of every run are free. Errors are never charged. No supplier fee |
+| **It costs** | $0.35 per 1,000 jobs, no start fee, no monitoring fee. The first 10 jobs of every run are free. Errors are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to LinkedIn, or give the external apply link (LinkedIn shows it only to signed-in members) |
+| **What others don't do** | Salary from the posting as numbers, applicants, apply type, recruiter and seniority, with LinkedIn's own filters. |
 
 ## Input fields
 

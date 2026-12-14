@@ -18,8 +18,9 @@ Threads replies scraper API: every reply under any public Threads post - text, a
 | **You give** | Links to public Threads posts |
 | **We do** | Read every reply Threads shows without an account, top or most recent first |
 | **You get** | One row per reply: text, author, verified badge, likes, reply and repost counts, date, links, mentions, images and videos |
-| **It costs** | $2 per 1,000 replies, + $0.001 per run. The first 20 replies of every run are free. No supplier fee |
+| **It costs** | $2 per 1,000 replies, + $0.001 per run. The first 20 replies of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private profiles. On very large posts Threads stops serving replies at some point, and you pay only for what was delivered |
+| **What others don't do** | Concentrates on the replies under one post, up to 10,000, with optional sub-replies. |
 
 ## Input fields
 

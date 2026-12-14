@@ -1,13 +1,13 @@
 ---
 title: "Etsy Scraper"
-description: "Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Export to JSON, CSV or Excel, or use the API, n8n or Make. No login. For pricing research and product ideas. $7 per 1,000 listings, $1.75 from 16 Dec 2026."
+description: "Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Monitor mode tracks a shop: new listings, price changes, restocks, lowest price seen. No login. $7 per 1,000 listings, $1.75 from 16 Dec 2026."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Etsy Scraper
 
-Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Export to JSON, CSV or Excel, or use the API, n8n or Make. No login. For pricing research and product ideas. $7 per 1,000 listings, $1.75 from 16 Dec 2026.
+Scrape Etsy shops and listings: title, price range, currency, stock, rating, review count, variants, category, description, images and shop. Monitor mode tracks a shop: new listings, price changes, restocks, lowest price seen. No login. $7 per 1,000 listings, $1.75 from 16 Dec 2026.
 
 **Run it on Apify:** [https://apify.com/om_kh/etsy-listings-scraper](https://apify.com/om_kh/etsy-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -15,11 +15,12 @@ Scrape Etsy shops and listings: title, price range, currency, stock, rating, rev
 
 | | |
 |---|---|
-| **You give** | Etsy shop or listing links |
+| **You give** | Etsy shop names (the name in the shop's web address, up to 5 per run) |
 | **We do** | Read each listing, and compare with your last run |
 | **You get** | One row per listing: title, price range, currency, stock, rating, review count, variants, category, description, images and shop, plus every field the supplier returns (`source_data`) |
-| **It costs** | $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.35 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `cirkit/etsy-shop-product-scraper` that this robot runs for you, at its own price (about $3.50 per 1,000 results). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.35 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `cirkit/etsy-shop-product-scraper` that this robot runs for you, at its own price (about $3.50 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Etsy or buy anything |
+| **What others don't do** | Tracks changes, not only snapshots: new listings, price rises and cuts with the percentage, back-in-stock and out-of-stock, and whether the price is the lowest ever seen. Monitor mode returns only what changed since your last run. |
 
 ## Input fields
 

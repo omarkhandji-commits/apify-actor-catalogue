@@ -18,8 +18,9 @@ Scrape Civitai AI image models by keyword, creator or tag: checkpoints, LoRAs, e
 | **You give** | Keywords, creators, tags, or model ids and links |
 | **We do** | Read Civitai's AI image models |
 | **You get** | One row per model (or per image, or per creator, in the Images and Creators modes): type, creator, tags, downloads, likes, comments, tips, base model, trigger words, file size, format, SHA256 hash and safety scans, every file, download link, licence, preview and sample images |
-| **It costs** | **$0.35 per 1,000 models** + $0.001 per run. Searches that fail are never charged. No supplier fee |
+| **It costs** | **$0.35 per 1,000 models** + $0.001 per run. Searches that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Download the model files for you or sign in to Civitai |
+| **What others don't do** | Gives the trigger words, base model, licence and download link of each checkpoint, LoRA or embedding, next to downloads, likes and tips. |
 
 ## Input fields
 

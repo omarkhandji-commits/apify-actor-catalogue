@@ -18,7 +18,7 @@ YouTube comments scraper with replies, for videos and playlists: up to 50,000 co
 | **You give** | YouTube video links, or a channel or playlist link (its latest videos) |
 | **We do** | Read the video's comments, and their replies if you want |
 | **You get** | One row per comment (up to 50,000 per video): text, author, likes, reply count, date and a direct link |
-| **It costs** | **$0.40 per 1,000 comments** + $0.001 per run. The first 10 results of every run are free. A video with comments turned off costs nothing. No supplier fee |
+| **It costs** | **$0.40 per 1,000 comments** + $0.001 per run. The first 10 results of every run are free. A video with comments turned off costs nothing. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a YouTube API key or sign in. Old comments have approximate dates (YouTube shows "3 weeks ago") |
 
 ## Input fields

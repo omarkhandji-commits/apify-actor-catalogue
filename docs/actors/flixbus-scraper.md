@@ -18,8 +18,9 @@ Scrape FlixBus and FlixTrain rides for any city pairs and dates: price, seats le
 | **You give** | City pairs (`Berlin -> Munich`) or FlixBus search links, and a date, a range of up to 90 days or flexible dates |
 | **We do** | Read FlixBus and FlixTrain rides |
 | **You get** | One row per trip: price with and without the booking fee, seats left, departure and arrival time and station, duration, transfers, operator, amenities and a booking link |
-| **It costs** | $1 per 1,000 trips + $0.001 per run. Searches that fail are never charged. No supplier fee |
+| **It costs** | $1 per 1,000 trips + $0.001 per run. Searches that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Book tickets |
+| **What others don't do** | Shows seats left, transfers and amenities for each ride, over a range of dates, with direct-only and max-price filters. |
 
 ## Input fields
 

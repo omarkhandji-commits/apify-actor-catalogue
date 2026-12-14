@@ -1,13 +1,13 @@
 ---
 title: "Quora Search Scraper - Questions, Answers, Views by Keyword"
-description: "Quora search scraper: scrape Quora for any keyword: question, URL, answer text, author, views, shares, comments and date. Export to JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO topics. $2.50/1K questions and answers, $0.50/1K from 16 Dec."
+description: "Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $2.50/1K questions and answers, $0.50/1K from 16 Dec."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Quora Search Scraper - Questions, Answers, Views by Keyword
 
-Quora search scraper: scrape Quora for any keyword: question, URL, answer text, author, views, shares, comments and date. Export to JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO topics. $2.50/1K questions and answers, $0.50/1K from 16 Dec.
+Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $2.50/1K questions and answers, $0.50/1K from 16 Dec.
 
 **Run it on Apify:** [https://apify.com/om_kh/quora-scraper](https://apify.com/om_kh/quora-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ Quora search scraper: scrape Quora for any keyword: question, URL, answer text, 
 |---|---|
 | **You give** | Keywords |
 | **We do** | Search Quora for questions and answers |
-| **You get** | One row per question or answer: title, text, author, views, shares, comments, date and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.18 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/quora-scraper` that this robot runs for you, at its own price (about $0.80 per 1,000 results + $0.005 per run start). The first 10 results of every run are free of this robot's fee. |
+| **You get** | One row per question or answer: title, text, author, views, shares, comments, date and link, plus every field the supplier returns (`source_data`). **Added by us:** a questions mode that flags questions nobody has answered yet (`unanswered`) and puts them first, most followed first |
+| **It costs** | $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.18 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/quora-scraper` that this robot runs for you, at its own price (about $0.80 per 1,000 results + $0.005 per run start). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Quora or post answers |
 
 ## Input fields
@@ -26,6 +26,8 @@ Quora search scraper: scrape Quora for any keyword: question, URL, answer text, 
 | Field | Type | What it does |
 |---|---|---|
 | `keywords` | array | Brand, product or topic phrases to monitor across Quora search. |
+| `contentType` | string | Which Quora results to read for each keyword: answers (default, with views, upvotes and comments) or questions (with their answer count, so unanswered ones can be found). Default: `"answers"`. |
+| `unansweredOnly` | boolean | With the result type set to questions, keep only the questions that have no answer yet. Default: `false`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |

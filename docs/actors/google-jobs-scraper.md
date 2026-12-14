@@ -18,8 +18,9 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 | **You give** | A job title or keyword and a city, for example `software engineer` in `New York, NY` |
 | **We do** | Search Google Jobs, which gathers LinkedIn, Indeed, Glassdoor, ZipRecruiter and company sites, and open every posting |
 | **You get** | One row per job: title, company, location, posted date, job type, salary split into min / max / period when published, description and every "Apply on" link. In our test: salary as numbers on 16 of 30 jobs, posted date on 23 of 30 |
-| **It costs** | $4 per 1,000 jobs on the free plan, $8 per 1,000 from 20 December 2026; paid plans $3.40 to $2.20 ($6.80 to $4.40 from that date), no start fee. Free plan: 5 jobs free on every run. A search Google cannot answer costs nothing |
+| **It costs** | $4 per 1,000 jobs on the free plan, $8 per 1,000 from 20 December 2026; paid plans $3.40 to $2.20 ($6.80 to $4.40 from that date), no start fee. Free plan: 5 jobs free on every run. A search Google cannot answer costs nothing. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Return more than a few hundred jobs per search (split by city for more), work in every country (see the country list under Tips and limits), or invent a salary the employer did not publish |
+| **What others don't do** | Salary as numbers and yearly pay, every apply link, and an only-new-jobs mode that returns just the jobs you have not seen. |
 
 ## Input fields
 

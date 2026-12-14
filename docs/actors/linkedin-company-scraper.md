@@ -18,8 +18,9 @@ LinkedIn company info scraper: name, tagline, industry, size, exact employee cou
 | **You give** | Company names or LinkedIn company links |
 | **We do** | Read each company's public LinkedIn page |
 | **You get** | One row per company: name, industry, size, employee count, followers, headquarters, founded year, specialties, website, description, every office, similar and affiliated pages, cover image and latest post, plus every field the supplier returns (`source_data`) |
-| **It costs** | $3 per 1,000 companies + $0.001 per run. A company that cannot be found is not charged. No supplier fee |
+| **It costs** | $3 per 1,000 companies + $0.001 per run. A company that cannot be found is not charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to LinkedIn or list employees |
+| **What others don't do** | Gives the exact employee count, headquarters, specialties and latest post of a company page, from a link or just a name. |
 
 ## Input fields
 
@@ -42,7 +43,7 @@ A row as shown in the Actor's README:
   "platform": "linkedin",
   "username": "(hidden here)",
   "followers": 1784465,
-  "posts_count": 16694,
+  "posts_count": null,
   "latest_post_id": "7519107159457038336",
   "bio": "Stripe builds programmable financial services. Millions of companies—from the world’s largest enterprises to the most ambitious startups—...",
   "website": "https://stripe.com",
