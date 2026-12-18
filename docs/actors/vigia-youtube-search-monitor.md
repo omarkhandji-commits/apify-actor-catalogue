@@ -1,15 +1,29 @@
 ---
 title: "YouTube Search Scraper API - Videos, Views, $0.50/1K"
-description: "YouTube search scraper API: up to 1,000 videos per keyword with exact views, duration, channel, handle, verified badge, 4K/CC/live badges and date, plus Shorts and live streams. Filters: upload date, length, HD, 4K, subtitles. No API key. $0.50 per 1,000 videos."
+description: "Find YouTube videos by keyword and compare channels, durations and view counts. Keep each video link for a topic brief or a repeat search. $0.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Search Scraper API - Videos, Views, $0.50/1K
 
-YouTube search scraper API: up to 1,000 videos per keyword with exact views, duration, channel, handle, verified badge, 4K/CC/live badges and date, plus Shorts and live streams. Filters: upload date, length, HD, 4K, subtitles. No API key. $0.50 per 1,000 videos.
+Find YouTube videos by keyword and compare channels, durations and view counts. Keep each video link for a topic brief or a repeat search. $0.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-youtube-search-monitor](https://apify.com/om_kh/vigia-youtube-search-monitor) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare videos covering the same search topic](https://apify.com/om_kh/vigia-youtube-search-monitor/examples/vigia-youtube-search-monitor-quickstart)**
+
+Search for AI agents tutorials. Separate short clips from longer tutorials before comparing views and opening examples for your brief.
+
+**Fields to compare**
+
+`title` · `author` · `viewCount` · `duration` · `url`
+
+**Can I read the position as a permanent ranking?**
+
+No. Search results change. Save the query, retrieval date and video link with each export.
 
 ## In short
 

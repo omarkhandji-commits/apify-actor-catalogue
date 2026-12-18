@@ -1,15 +1,29 @@
 ---
 title: "Instagram Lookalike Scraper - Similar Accounts & Followers"
-description: "Find Instagram profiles similar to a creator you already work with. Start with one public account and compare followers, bios and profile links. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply."
+description: "Find Instagram accounts related to a public seed profile. Compare category, follower count and available engagement data, then review the profile links for fit. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram Lookalike Scraper - Similar Accounts & Followers
 
-Find Instagram profiles similar to a creator you already work with. Start with one public account and compare followers, bios and profile links. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply.
+Find Instagram accounts related to a public seed profile. Compare category, follower count and available engagement data, then review the profile links for fit. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-profile-lookalike-scraper](https://apify.com/om_kh/instagram-profile-lookalike-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Find similar Instagram creators from one seed](https://apify.com/om_kh/instagram-profile-lookalike-scraper/examples/find-similar-instagram-profiles)**
+
+Start with natgeo and one level of discovery. Remove the seed and duplicate profile URLs before checking potential collaborators.
+
+**Fields to compare**
+
+`username` · `followers` · `category` · `engagement_rate` · `profile_url`
+
+**Does a recommendation prove audience overlap?**
+
+No. Related profiles are candidates. Open their recent content to check the subject and audience before adding them to a shortlist.
 
 ## In short
 

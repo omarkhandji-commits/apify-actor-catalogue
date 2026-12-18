@@ -1,15 +1,29 @@
 ---
 title: "Business Email Finder API - Verify, Score, Confidence"
-description: "Find business emails on company websites and see the source page, mail server check and confidence score for each lead. Review the evidence before adding leads to your CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run."
+description: "Check business email evidence on company websites. Review source pages, mail server checks and confidence before accepting contacts into a CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Business Email Finder API - Verify, Score, Confidence
 
-Find business emails on company websites and see the source page, mail server check and confidence score for each lead. Review the evidence before adding leads to your CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run.
+Check business email evidence on company websites. Review source pages, mail server checks and confidence before accepting contacts into a CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-lead-quality-api](https://apify.com/om_kh/vigia-lead-quality-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Verify public company contacts before CRM import](https://apify.com/om_kh/vigia-lead-quality-api/examples/vigia-lead-quality-api-quickstart)**
+
+Start with the sample website. Review the evidence for each address and keep company-level contacts supported by a source page.
+
+**Fields to compare**
+
+`website` · `business_contacts` · `confidence` · `evidence`
+
+**Does a mail server check guarantee delivery?**
+
+No. It checks the mail setup for the domain. Confirm the evidence and whether you have permission to use each contact.
 
 ## In short
 

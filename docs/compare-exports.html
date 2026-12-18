@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare two Apify JSON exports | Find new and changed records</title>
+<meta name="description" content="Compare two Apify dataset exports by ad URL, product URL, place ID or another unique field. Find new, missing and changed rows in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f5;color:#122f33;font:16px/1.55 system-ui,sans-serif}main,header{width:min(100% - 36px,1024px);margin:auto}header{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #c7d2d0;gap:16px;flex-wrap:wrap}a{color:#00665d;text-underline-offset:3px}main{padding:36px 0 72px}h1{font-size:clamp(32px,5.4vw,53px);line-height:1.06;letter-spacing:-.045em;margin:0 0 16px}h2{font-size:23px;line-height:1.15;letter-spacing:-.02em}p{max-width:72ch}.box{background:white;border:1px solid #d4ddda;border-radius:16px;padding:clamp(15px,3vw,28px);margin:24px 0}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}label{display:block;font-weight:650}input,select,button{font:inherit;max-width:100%;border:1px solid #879c99;border-radius:8px;background:#fff;color:inherit;padding:10px 14px}input,select{margin-top:7px;width:100%}select{min-height:47px}input::file-selector-button{border:0;border-radius:4px;background:#e4efeb;padding:6px 11px;color:#064844;margin-right:10px}button,input::file-selector-button{cursor:pointer}button{font-weight:650}button:hover{background:#edf5f3}button.primary{background:#006456;color:white;border-color:#006456}button.primary:hover{background:#004f45}button:disabled{opacity:.58;cursor:default}button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ac5b00;outline-offset:3px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:20px}.note{font-size:14px;color:#425f61}#status{margin:18px 0 0;font-weight:600}.table{overflow:auto;max-height:470px}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:12px;border-bottom:1px solid #dbe3e0;vertical-align:top;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#edf4f0}td:nth-child(2){min-width:145px}#summary{background:#e1f1e9;padding:12px 16px;border-radius:8px}ul{padding-left:22px}li{margin:10px 0}code{background:#e3ece8;padding:1px 4px} [hidden]{display:none!important}@media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}.row>button{flex:1 1 170px}header{font-size:14px}main{padding-top:24px}}
+</style></head>
+<body><header><strong>om_kh / Data tools</strong><a href="examples-by-need.html">Browse 25 Apify examples</a></header>
+<main>
+<h1>What changed since your last export?</h1>
+<p>Compare two JSON files using one unique field. Find new ads, changed prices or listings missing from a later search. Your files stay in this tab.</p>
+<section class="box" aria-label="Select two JSON arrays">
+<div class="pair">
+<label>Earlier export<input type="file" id="older" accept=".json,application/json"></label>
+<label>Later export<input type="file" id="newer" accept=".json,application/json"></label>
+</div>
+<p class="note">Choose a JSON array of objects from each run, up to 10 MB per file. Use the same search area and settings for both.</p>
+<div class="pair">
+<label>Match records by<select id="key" disabled><option>Load both files first</option></select></label>
+<label>Compare<select id="field" disabled><option>All fields</option></select></label>
+</div>
+<div class="row"><button class="primary" id="go" disabled>Compare exports</button><button id="sample">Try sample ads</button><button id="clear">Clear</button></div>
+<p role="status" aria-live="polite" id="status">No files loaded. The sample uses fictional ads.</p></section>
+<section id="report" hidden class="box"><h2>Comparison</h2><p id="summary"></p>
+<div class="table" tabindex="0" role="region" aria-label="Changed records"><table><thead><tr><th>Change</th><th id="keyLabel">Key</th><th>Field</th><th>Earlier</th><th>Later</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note">Preview shows up to 100 differences. Missing means absent from this export. It does not prove an ad ended or a business closed.</p>
+<button id="download">Download differences as JSON</button></section>
+<h2>Get your first two exports</h2>
+<ul><li><a href="https://apify.com/om_kh/linkedin-ad-library-scraper/examples/linkedin-ad-library-scraper-crm">Track one LinkedIn advertiser</a> — match on <code>adUrl</code> to find new creative.</li>
+<li><a href="https://apify.com/om_kh/amazon-price-stock-tracker/examples/vigia-price-stock-delta-quickstart">Check a Shopify product</a> — use <code>source_url</code> and compare <code>price</code> for one variant per URL.</li>
+<li><a href="https://apify.com/om_kh/google-maps-business-scraper">Compare a Google Maps directory</a> — match on <code>placeId</code> to review website changes.</li></ul>
+<p class="note">The comparison runs locally at no cost. Running an Actor on Apify may incur charges. Review each guide and any separate supplier fees before starting.</p>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let pair=[],differences=[],version=0;
+const columns=rows=>new Set(rows.flatMap(Object.keys));
+function resetResults(){
+ el('report').hidden=true;el('results').replaceChildren();differences=[];
+}
+function resetInput(){
+ pair=[];resetResults();el('key').replaceChildren(new Option('Load both files first',''));el('field').replaceChildren(new Option('All fields',''));
+ for(const id of ['key','field','go'])el(id).disabled=true;
+}
+function load(arrays){
+ if(!arrays.every(r=>Array.isArray(r)&&r.length<=50000&&r.every(x=>x&&typeof x==='object'&&!Array.isArray(x))))throw Error('Use JSON arrays of up to 50,000 objects each.');
+ const [a,b]=arrays.map(columns), keys=[...new Set([...a,...b])].filter(Boolean);
+ if(!keys.length)throw Error('Both files are empty. Choose at least one export with data.');
+ const common=keys.filter(k=>(!a.size||a.has(k))&&(!b.size||b.has(k)));
+ if(!common.length)throw Error('No matching field names. Check that both exports use the same schema.');
+ pair=arrays;
+ el('key').replaceChildren(...common.map(k=>new Option(k,k)));
+ el('key').value=['adUrl','placeId','source_url','channel_url','profile_url','product_url','video_url','id','url'].find(k=>common.includes(k))||common[0];
+ el('field').replaceChildren(new Option('All fields',''),...keys.map(k=>new Option(k,k)));
+ for(const id of ['key','field','go'])el(id).disabled=false;
+ el('status').textContent=arrays[0].length+' earlier and '+arrays[1].length+' later records. Check the match field.';
+}
+async function files(){
+ const n=++version;resetInput();
+ const inputs=[el('older').files[0],el('newer').files[0]];
+ if(!inputs.every(Boolean)){el('status').textContent='Choose the other export.';return;}
+ if(inputs.some(f=>f.size>10000000)){el('status').textContent='A file exceeds 10 MB. Export a smaller selection.';return;}
+ try{
+  const rows=await Promise.all(inputs.map(async f=>JSON.parse(await f.text())));
+  if(n===version)load(rows);
+ }catch(e){if(n===version)el('status').textContent=e instanceof SyntaxError?'Invalid JSON. Export a JSON array and try again.':e.message;}
+}
+function index(rows,key){
+ const m=new Map();
+ for(const r of rows){
+  const id=r[key];
+  if(!Object.hasOwn(r,key)||!['string','number'].includes(typeof id)||!String(id).trim())throw Error('Missing or invalid match value. Select a unique text or number field.');
+  if(m.has(String(id)))throw Error('Duplicate match value. Choose a field unique to each record.');
+  m.set(String(id),r);
+ }
+ return m;
+}
+function canonical(x){
+ return JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+}
+function compare(){
+ resetResults();
+ const key=el('key').value,field=el('field').value;
+ if(field===key){el('status').textContent='Choose a comparison field different from the match field.';return;}
+ try{
+  const [a,b]=pair.map(r=>index(r,key));
+  let added=0,missing=0,changed=0;
+  for(const id of new Set([...a.keys(),...b.keys()])){
+   const before=a.get(id),after=b.get(id);
+   if(!before||!after){
+    if(before)missing++;else added++;
+    differences.push({change:before?'Missing':'New',key:id,field:'Record',before,after});
+    continue;
+   }
+   let dirty=false;
+   for(const k of field?[field]:new Set([...Object.keys(before),...Object.keys(after)])){
+    if(k===key)continue;
+    const l=Object.hasOwn(before,k)?before[k]:undefined,r=Object.hasOwn(after,k)?after[k]:undefined;
+    if(canonical(l)===canonical(r))continue;
+    dirty=true;differences.push({change:'Changed',key:id,field:k,before:l,after:r});
+   }
+   if(dirty)changed++;
+  }
+  el('summary').textContent=added+' new · '+missing+' missing · '+changed+' changed · '+(a.size-missing-changed)+' unchanged';
+  el('keyLabel').textContent=key;
+  const format=x=>x===undefined?'—':(typeof x==='string'?x:JSON.stringify(x)).slice(0,180);
+  for(const row of differences.slice(0,100)){
+   const tr=document.createElement('tr');
+   for(const value of [row.change,row.key,row.field,row.before,row.after]){
+    const td=document.createElement('td');td.textContent=format(value);tr.append(td);
+   }
+   el('results').append(tr);
+  }
+  el('report').hidden=false;el('download').disabled=!differences.length;
+  el('status').textContent='Comparison complete. '+el('summary').textContent;
+ }catch(e){resetResults();el('status').textContent=e.message;}
+}
+el('go').onclick=compare;
+for(const id of ['older','newer'])el(id).onchange=files;
+for(const id of ['field','key'])el(id).onchange=()=>{resetResults();el('status').textContent='Ready to compare with these settings.';};
+el('clear').onclick=()=>{version++;el('older').value=el('newer').value='';resetInput();el('status').textContent='Files cleared.';};
+el('sample').onclick=()=>{
+ el('clear').click();
+ load([[{adUrl:'ad-101',headline:'May catalogue'},{adUrl:'ad-102',headline:'Request a demo'}],[{adUrl:'ad-102',headline:'Watch a demo'},{adUrl:'ad-103',headline:'June catalogue'}]]);
+ compare();el('status').textContent='Fictional sample. Compare ad-102 and review the two unmatched records.';
+};
+el('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(differences,null,2)],{type:'application/json'}));a.download='differences.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+};
+</script></body></html>

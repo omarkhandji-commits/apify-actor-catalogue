@@ -1,15 +1,29 @@
 ---
 title: "Reddit Keyword Search Scraper - Posts, Comments, Upvotes"
-description: "Reddit keyword search scraper: search all of Reddit for any keyword or brand: post title, body, link, subreddit, author and flair, upvotes, upvote ratio, comments, awards, media and date, plus optional comments. Buying-intent flags with lead score. Our fee $0.75 per 1,000 posts + supplier."
+description: "Search Reddit for brand mentions and product requests. Compare posts and optional comments by community, sentiment and buying intent, with links for context. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Keyword Search Scraper - Posts, Comments, Upvotes
 
-Reddit keyword search scraper: search all of Reddit for any keyword or brand: post title, body, link, subreddit, author and flair, upvotes, upvote ratio, comments, awards, media and date, plus optional comments. Buying-intent flags with lead score. Our fee $0.75 per 1,000 posts + supplier.
+Search Reddit for brand mentions and product requests. Compare posts and optional comments by community, sentiment and buying intent, with links for context. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-posts-comments-scraper](https://apify.com/om_kh/reddit-posts-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Separate product requests from Reddit mentions](https://apify.com/om_kh/reddit-posts-comments-scraper/examples/vigia-reddit-brand-monitor-quickstart)**
+
+Replace Starbucks with a brand or category. Group results by subreddit and open the original threads before reporting recurring requests.
+
+**Fields to compare**
+
+`subreddit` · `kind` · `sentiment_label` · `buying_intent` · `url`
+
+**Can I count every positive mention as demand?**
+
+No. Look for a concrete request or stated problem. A sentiment label is a review aid and does not establish purchase intent.
 
 ## In short
 

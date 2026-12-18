@@ -1,15 +1,29 @@
 ---
 title: "1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader"
-description: "Scrape 1688 wholesale products by keyword or URL: real MOQ price tiers, supplier details and a factory-or-trader verdict, each backed by its source URL. Duplicates removed. Our fee $0.0028 per product + supplier. All supplier fields included."
+description: "Compare 1688 wholesale listings by minimum order, currency and supplier type. Review price tiers and open source links before requesting a quote. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # 1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader
 
-Scrape 1688 wholesale products by keyword or URL: real MOQ price tiers, supplier details and a factory-or-trader verdict, each backed by its source URL. Duplicates removed. Our fee $0.0028 per product + supplier. All supplier fields included.
+Compare 1688 wholesale listings by minimum order, currency and supplier type. Review price tiers and open source links before requesting a quote. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees.
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-wholesale-supplier-scraper](https://apify.com/om_kh/1688-wholesale-supplier-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare minimum orders for wholesale phone cases](https://apify.com/om_kh/1688-wholesale-supplier-scraper/examples/1688-wholesale-supplier-scraper-phone-case)**
+
+Search for phone cases. Check the minimum order against your target quantity before comparing prices in the same currency.
+
+**Fields to compare**
+
+`title` · `min_order_qty` · `currency` · `supplier_type` · `product_url`
+
+**Does the lowest tier include shipping and customs?**
+
+A listed quantity price is only one part of the cost. Check the tier, delivery, duties and seller terms before comparing quotes.
 
 ## In short
 

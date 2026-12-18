@@ -1,15 +1,29 @@
 ---
 title: "New Business Leads - New Google Maps Listings by City"
-description: "New business leads from Google Maps: give a city and category, get the businesses newly listed since your last check, with name, address and rating. For local sales and lead generation. $10 per 1,000 new businesses, $3 from 16 Dec 2026. Remembers seen listings by place ID."
+description: "Track local businesses newly seen in repeated Google Maps searches. Compare addresses, reviews and listing links by city and category before importing. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # New Business Leads - New Google Maps Listings by City
 
-New business leads from Google Maps: give a city and category, get the businesses newly listed since your last check, with name, address and rating. For local sales and lead generation. $10 per 1,000 new businesses, $3 from 16 Dec 2026. Remembers seen listings by place ID.
+Track local businesses newly seen in repeated Google Maps searches. Compare addresses, reviews and listing links by city and category before importing. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-new-business-scraper](https://apify.com/om_kh/google-maps-new-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Find businesses newly seen in your city search](https://apify.com/om_kh/google-maps-new-business-scraper/examples/vigia-maps-new-business-monitor-quickstart)**
+
+Run the Austin coffee shop search once to establish coverage. Repeat the same area and category to review newly seen place IDs.
+
+**Fields to compare**
+
+`business_name` · `category` · `address` · `review_count` · `google_maps_url`
+
+**Is a newly seen business a confirmed grand opening?**
+
+No. A business may have been missing from a previous search. Check the listing before assigning an opening date.
 
 ## In short
 
@@ -18,7 +32,7 @@ New business leads from Google Maps: give a city and category, get the businesse
 | **You give** | A city and a business category |
 | **We do** | Search Google Maps and compare with your previous check |
 | **You get** | One row per business newly listed since your last check: name, category, address, phone, website, rating, review count, coordinates and link |
-| **It costs** | $10 per 1,000 new businesses today, $3 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.08 per check today, $0.01 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `compass/crawler-google-places` that this robot runs for you, at its own price (about $4 per 1,000 places read on the free plan, $3 on Bronze, read on 2026-11-27; every place read counts, new or not). The first 10 results of every run are free of this robot's fee. |
+| **It costs** | $3 per 1,000 new businesses + $0.001 per run. Optional scheduled monitoring: +$0.01 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/crawler-google-places` that this robot runs for you, at its own price (about $4 per 1,000 places read on the free plan, $3 on Bronze, read on 2026-11-27; every place read counts, new or not). The first 10 results of every run are free of this robot's fee. |
 | **What others don't do** | Remembers every Google Maps listing it has already shown you (matched by Google place ID) and returns only the ones that are new since your last check. The first monitored run is a free baseline. |
 | **It does not** | Prove a business just opened: "new" means it was not in the results at your previous check |
 

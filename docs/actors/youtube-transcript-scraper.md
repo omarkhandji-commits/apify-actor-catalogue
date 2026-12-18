@@ -1,15 +1,29 @@
 ---
 title: "YouTube Subtitle Scraper - Captions, SRT, Timestamps"
-description: "YouTube subtitle scraper and downloader for videos and whole channels: every caption line with start time and duration, the full text, ready-made SRT and VTT files, plus views, likes, upload date and channel subscribers. Any language. $2.50 per 1,000 videos, failed videos never charged."
+description: "Download available YouTube subtitles with timestamps, full text, SRT and VTT. Check caption language and word count before importing a track into an editor. $2.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Subtitle Scraper - Captions, SRT, Timestamps
 
-YouTube subtitle scraper and downloader for videos and whole channels: every caption line with start time and duration, the full text, ready-made SRT and VTT files, plus views, likes, upload date and channel subscribers. Any language. $2.50 per 1,000 videos, failed videos never charged.
+Download available YouTube subtitles with timestamps, full text, SRT and VTT. Check caption language and word count before importing a track into an editor. $2.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-transcript-scraper](https://apify.com/om_kh/youtube-transcript-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Prepare a timed transcript for a video edit](https://apify.com/om_kh/youtube-transcript-scraper/examples/youtube-subtitles-single-video)**
+
+Replace the example link with a video you can use. Check the language first, then choose SRT for an editor or VTT for a web player.
+
+**Fields to compare**
+
+`title` · `language` · `duration_seconds` · `word_count` · `video_url`
+
+**Can I get dialogue from a video without captions?**
+
+This tool retrieves available subtitle tracks. A video with no accessible captions may have no transcript. Check the result before editing.
 
 ## In short
 

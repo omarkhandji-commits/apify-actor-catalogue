@@ -1,15 +1,29 @@
 ---
 title: "YouTube Playlist & Channel Videos Scraper - Exact Views"
-description: "Export YouTube playlists or channel videos, Shorts and live streams with exact views, likes and publication dates. Track new uploads without re-exporting older videos. No YouTube API key needed. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run."
+description: "Export YouTube videos, Shorts, live streams or playlists with views, likes and publication dates. Track new uploads and compare performance across releases. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Playlist & Channel Videos Scraper - Exact Views
 
-Export YouTube playlists or channel videos, Shorts and live streams with exact views, likes and publication dates. Track new uploads without re-exporting older videos. No YouTube API key needed. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run.
+Export YouTube videos, Shorts, live streams or playlists with views, likes and publication dates. Track new uploads and compare performance across releases. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-videos-scraper](https://apify.com/om_kh/youtube-channel-videos-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Export a channel's uploads for a content audit](https://apify.com/om_kh/youtube-channel-videos-scraper/examples/vigia-youtube-video-watch-quickstart)**
+
+Open the MKBHD example. Sort by publication date and compare videos of similar age. Save the video URLs to match a later export.
+
+**Fields to compare**
+
+`title` · `view_count` · `like_count` · `published_at` · `url`
+
+**How do I compare a playlist with channel uploads?**
+
+Use the playlist URL for a curated set or the channel for uploads. Match rows by video URL so the same release is counted once.
 
 ## In short
 

@@ -1,15 +1,29 @@
 ---
 title: "Google News Scraper - Headlines, Source, Date, API"
-description: "Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $3 per 1,000 articles."
+description: "Search Google News by topic, location or date. Compare publisher domains, publication times and original links to prepare a source list for a briefing. $3 per 1,000 articles."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google News Scraper - Headlines, Source, Date, API
 
-Google News API: articles for any keyword, topic section, city or Google News link, in any country and language. Up to 5,000 per search, custom dates, the publisher's own link, picture and summary. No API key. $3 per 1,000 articles.
+Search Google News by topic, location or date. Compare publisher domains, publication times and original links to prepare a source list for a briefing. $3 per 1,000 articles.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-news-scraper](https://apify.com/om_kh/google-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Build a publisher list for a news briefing](https://apify.com/om_kh/google-news-scraper/examples/google-news-single-topic-search)**
+
+Replace artificial intelligence with your topic. Group stories by publisher and inspect the original links before counting independent coverage.
+
+**Fields to compare**
+
+`title` · `sourceDomain` · `sourceUrl` · `published_at`
+
+**How can I avoid counting syndicated stories twice?**
+
+Compare the publisher URLs and headlines. Multiple articles can repeat one announcement, so check the source before treating each as independent reporting.
 
 ## In short
 

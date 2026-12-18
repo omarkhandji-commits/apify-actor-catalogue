@@ -1,15 +1,29 @@
 ---
 title: "Google Maps Business Scraper API - Name, Rating, Phone"
-description: "Build a local business list from Google Maps by category and city, with phone numbers, websites, ratings and review counts where available. Track closures and reopenings. $0.92 per 1,000 places + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check."
+description: "Find businesses by category and city on Google Maps. Review website coverage, phone numbers, ratings and review counts, then use place IDs to match exports. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Business Scraper API - Name, Rating, Phone
 
-Build a local business list from Google Maps by category and city, with phone numbers, websites, ratings and review counts where available. Track closures and reopenings. $0.92 per 1,000 places + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check.
+Find businesses by category and city on Google Maps. Review website coverage, phone numbers, ratings and review counts, then use place IDs to match exports. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-business-scraper](https://apify.com/om_kh/google-maps-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Build a local coffee shop directory](https://apify.com/om_kh/google-maps-business-scraper/examples/vigia-local-business-monitor-quickstart)**
+
+Start with coffee shops in Austin. Deduplicate by place ID, then review listings without a website and verify them on Maps.
+
+**Fields to compare**
+
+`title` · `address` · `website` · `phone` · `placeId`
+
+**Does an empty website field prove the business has no site?**
+
+No. A website may be missing from the listing. Verify before using the directory for market research.
 
 ## In short
 

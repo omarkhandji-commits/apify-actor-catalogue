@@ -1,15 +1,29 @@
 ---
 title: "X Twitter User Profile Scraper - Posts, Followers, Views"
-description: "X Twitter user profile scraper: any account's profile (followers, bio, verified) and recent posts with likes, reposts, replies, views, plus the profile's engagement rate, posts per week and last post date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29/1K posts + supplier."
+description: "Review an X account and its recent posts. Compare replies, reposts and views by publication date and keep the original links for an editorial review. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # X Twitter User Profile Scraper - Posts, Followers, Views
 
-X Twitter user profile scraper: any account's profile (followers, bio, verified) and recent posts with likes, reposts, replies, views, plus the profile's engagement rate, posts per week and last post date. Paste handles; JSON, CSV, Excel or API. Our fee $0.29/1K posts + supplier.
+Review an X account and its recent posts. Compare replies, reposts and views by publication date and keep the original links for an editorial review. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-profile-scraper](https://apify.com/om_kh/twitter-x-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare X posts by account and date](https://apify.com/om_kh/twitter-x-profile-scraper/examples/vigia-x-profile-monitor-quickstart)**
+
+Start with the Nike handle. Separate account rows from posts and compare replies and reposts for posts of similar age.
+
+**Fields to compare**
+
+`resultType` · `published_at` · `retweetCount` · `replyCount` · `url`
+
+**What should I do with a missing view count?**
+
+Keep it blank. A missing value does not establish that nobody saw the post.
 
 ## In short
 

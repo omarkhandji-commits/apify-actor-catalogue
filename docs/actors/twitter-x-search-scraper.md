@@ -1,15 +1,29 @@
 ---
 title: "Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies"
-description: "Twitter keyword scraper and monitor: X search results for any keyword: post text, URL, author, likes, reposts, replies and date, plus a buying signal (looking for a tool, leaving a competitor, complaint) with the reason. No login or X API key. $1/1K posts, $0.32/1K from 16 Dec 2026."
+description: "Search X posts by keyword. Review buying signals and the reason for each match, then open the original post to separate requests for tools from discussion. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies
 
-Twitter keyword scraper and monitor: X search results for any keyword: post text, URL, author, likes, reposts, replies and date, plus a buying signal (looking for a tool, leaving a competitor, complaint) with the reason. No login or X API key. $1/1K posts, $0.32/1K from 16 Dec 2026.
+Search X posts by keyword. Review buying signals and the reason for each match, then open the original post to separate requests for tools from discussion. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-search-scraper](https://apify.com/om_kh/twitter-x-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Spot requests for alternatives on X](https://apify.com/om_kh/twitter-x-search-scraper/examples/vigia-x-keyword-monitor-quickstart)**
+
+Replace OpenAI with your product or category. Sort by signal score and review the original conversation before counting an opportunity.
+
+**Fields to compare**
+
+`text` · `buying_signal_type` · `buying_signal_score` · `buying_signal_reason` · `url`
+
+**Is a high score a confirmed buyer?**
+
+No. A complaint can be a request for support. Review the linked post and count only explicit requests for a product or alternative.
 
 ## In short
 
@@ -18,7 +32,7 @@ Twitter keyword scraper and monitor: X search results for any keyword: post text
 | **You give** | Keywords, hashtags or X search queries |
 | **We do** | Search X (Twitter), then clean and check every post |
 | **You get** | One row per post: text, link, author, likes, reposts, replies and date, as JSON, CSV or Excel, plus every field the supplier returns (`source_data`). **Added by us:** a buying signal on every post (looking for a tool, leaving a competitor, complaining) with a short plain-English reason |
-| **It costs** | $1 per 1,000 posts today, $0.32 per 1,000 from 16 December 2026. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.25 per 1,000), so about **$1.25 per 1,000 in total today ($0.57 from 16 December 2026)**. The first 10 results of every run are free of this robot's fee |
+| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.25 per 1,000), so about **$0.57 per 1,000 in total**. The first 10 results of every run are free of this robot's fee |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields
@@ -52,7 +66,14 @@ A row as shown in the Actor's README:
   "favouriteCount": 0,
   "author_userId": "(hidden here)",
   "author_screenName": "(hidden here)",
-  "author_profileImageUrl": "(hidden here)"
+  "author_profileImageUrl": "(hidden here)",
+  "buying_signal": false,
+  "buying_signal_type": null,
+  "buying_signal_score": 0,
+  "buying_signal_reason": null,
+  "looking_for_tool": false,
+  "leaving_competitor": false,
+  "complaint": false
 }
 ```
 

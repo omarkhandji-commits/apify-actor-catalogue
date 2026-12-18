@@ -1,6 +1,10 @@
 # om_kh Apify Actor Catalogue
 
-Ready-to-run [Apify](https://apify.com) Actors for pulling and monitoring data that normally lives behind a browser: job boards, review sites, Google Maps, social platforms, YouTube, ad libraries, and e-commerce marketplaces. Every Actor is pay-per-result — you're billed for what actually changed or got delivered, not for the run.
+[Compare two JSON exports in your browser](compare-exports.html) · See new records and changed fields without uploading data.
+
+**[Browse 25 practical examples](examples-by-need.md)** · Choose a question, check the fields and open a prefilled example on Apify.
+
+Ready-to-run [Apify](https://apify.com) Actors for pulling and monitoring data that normally lives behind a browser: job boards, review sites, Google Maps, social platforms, YouTube, ad libraries, and e-commerce marketplaces. Check each guide for result prices, start fees, optional checks and any separate supplier costs.
 
 **Start an Actor from your browser, an HTTP request, or an AI agent (MCP).** No infrastructure to run — Apify hosts everything, you just call it.
 
@@ -18,7 +22,7 @@ Ready-to-run [Apify](https://apify.com) Actors for pulling and monitoring data t
 
 | What do you need to do? | What you get |
 | --- | --- |
-| [Find YouTube influencers by niche](https://apify.com/om_kh/youtube-creator-lead-finder) | Filter by median recent views and posting activity before you check public contact details. |
+| [Find YouTube influencers by niche](https://apify.com/om_kh/youtube-creator-lead-finder) | Check a subscriber range and compare median recent views. [Try 10,000 to 100,000 subscribers](https://apify.com/om_kh/youtube-creator-lead-finder/examples/find-youtube-creators-by-niche). |
 | [Export a YouTube playlist](https://apify.com/om_kh/youtube-channel-videos-scraper) | Turn a playlist or channel into a table of videos, dates, views and likes. |
 | [Find similar Instagram creators](https://apify.com/om_kh/instagram-profile-lookalike-scraper) | Start with a public profile and compare related accounts by followers and bio links. |
 | [Track a campaign hashtag](https://apify.com/om_kh/instagram-hashtag-scraper) | Collect public Instagram posts and carousel image links. Monitor new posts on the next run. |
@@ -66,10 +70,10 @@ Five ready-made remote MCP servers, listed in the official MCP Registry (`io.git
 - [Coles Scraper - Australia](https://apify.com/om_kh/coles-australia-scraper) — Coles supermarket prices, was-prices and specials from any search, aisle or link, with per-store prices, brand and dietary filters, sort by unit price, and optional barcode, ingredients and nutrition ($0.003 per product with those details). $0.001 per product, no start fee.
 - [11st Korea Product Scraper](https://apify.com/om_kh/11st-korea-product-scraper) — products from **11st (11번가)**, a top South Korean marketplace, for any search in Korean or English: price in won, list price, discount, brand, seller, **sales count**, rating, delivery and lowest-price flags; 7 sort orders, price filter, ads flagged. $0.004 per product.
 - [AliExpress Scraper](https://apify.com/om_kh/aliexpress-search-scraper) — AliExpress products for any keyword with the **seller's real price** (the new-shopper teaser kept apart), list price, discount, rating, **units sold**, Choice flag, delivery estimate and badges; filters on price, rating and units sold, up to 3,000 per search. $0.0015 per product.
-- [Truth Social Scraper](https://apify.com/om_kh/truth-social-scraper) — every post of public Truth Social accounts (or single posts), with replies-only, media-only and only-new-since-last-run filters, with text, date, replies, ReTruths, likes, media, hashtags and mentions, plus followers. $0.003 per post.
-- [LinkedIn Ad Library Scraper](https://apify.com/om_kh/linkedin-ad-library-scraper) — ads from LinkedIn's public Ad Library by keyword, advertiser, company page, pasted search link or country: full ad text, landing page, media, run dates, **impressions by country** and targeting. $0.002 per ad ($2 per 1,000).
+- [Truth Social Scraper](https://apify.com/om_kh/truth-social-scraper) — Track public Truth Social posts by account. Separate original posts from ReTruths and compare dates, replies and shared links for a research timeline. $3 per 1,000 posts + $0.001 per run.
+- [LinkedIn Ad Library Scraper](https://apify.com/om_kh/linkedin-ad-library-scraper) — compare exact advertiser matches in Germany with dates and impression data where available. [Open the HubSpot example](https://apify.com/om_kh/linkedin-ad-library-scraper/examples/linkedin-ad-library-scraper-crm).
 - [YouTube Email Scraper](https://apify.com/om_kh/youtube-channel-email-scraper) — public business emails of YouTube creators from the bio, their website and link page, their latest video descriptions, Steam game pages or podcast feeds, MX-checked. 36 of 59 channels in a dated test. $0.004 per email found.
-- [SEEK & JobStreet Jobs Scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — jobs from SEEK (AU, NZ), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH) with parsed salary and company profile. $0.001 per job.
+- [SEEK & JobStreet Jobs Scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run.
 - [Polymarket & Kalshi API](https://apify.com/om_kh/kalshi-polymarket-scraper) — live prediction-market odds from both exchanges in one table, with Yes and No prices, resolved outcome, resolution source and event and token IDs. $0.001 per market, $0.003 from 19 December 2026.
 - [Website Screenshot API](https://apify.com/om_kh/website-screenshot-api) — full-page, viewport or element screenshots of up to 1,000 URLs as **PNG, JPEG or PDF** in a real Chrome browser: desktop, laptop, retina, iPad, iPhone or custom size, dark mode, cookie banners hidden (never accepted), ads blocked, lazy images loaded; **error pages are never charged**. $0.0025 per screenshot, $0.004 per full page or PDF.
 - [Bilibili Scraper](https://apify.com/om_kh/bilibili-scraper) — Bilibili (哔哩哔哩) videos by keyword (with a publish-date window), link or the popular board with **views, likes, coins, favorites, shares**, danmaku and comment counts, tags, the creator's followers and verified title, top comments with replies, **creators (UP主)** by UID or keyword, **every upload of a creator** (up to 5,000), **danmaku** bullet comments, an optional sentiment tag and an only-new-videos mode for monitoring. No login. $0.004 per video, 5x cheaper than the most-used Bilibili Actor.

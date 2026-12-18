@@ -1,15 +1,29 @@
 ---
 title: "Amazon Price & Stock Scraper - Price, Stock, Drops"
-description: "Track Amazon ASINs and Shopify products for price drops and restocks across your watchlist. Get the price, availability and product link. Scheduled runs build your own price history. $0.50 per 1,000 products + supplier fees. Optional monitoring adds $0.005 per check."
+description: "Track Shopify products and Amazon ASINs for stock changes and price drops. Compare availability with past checks and keep the product URL for verification. $0.50 per 1,000 products + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Price & Stock Scraper - Price, Stock, Drops
 
-Track Amazon ASINs and Shopify products for price drops and restocks across your watchlist. Get the price, availability and product link. Scheduled runs build your own price history. $0.50 per 1,000 products + supplier fees. Optional monitoring adds $0.005 per check.
+Track Shopify products and Amazon ASINs for stock changes and price drops. Compare availability with past checks and keep the product URL for verification. $0.50 per 1,000 products + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-price-stock-tracker](https://apify.com/om_kh/amazon-price-stock-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Check a Shopify product for a restock](https://apify.com/om_kh/amazon-price-stock-tracker/examples/vigia-price-stock-delta-quickstart)**
+
+Open the Allbirds example. Keep the product URL fixed, save a baseline and check the same item again before acting on a change.
+
+**Fields to compare**
+
+`name` · `price` · `in_stock` · `change_type` · `source_url`
+
+**Can I see prices from before my first check?**
+
+The tracker builds a history from your observations. A first price is a baseline. Compare the same variant and currency when reviewing later changes.
 
 ## In short
 

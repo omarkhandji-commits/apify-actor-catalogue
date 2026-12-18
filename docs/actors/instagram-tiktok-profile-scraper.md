@@ -1,15 +1,29 @@
 ---
 title: "Instagram & TikTok Profile Scraper - Followers, Bio"
-description: "Get profile stats for Instagram, TikTok and YouTube accounts in one table: username, followers, following, posts count, engagement and bio. Run it on a schedule to track follower growth. No login. $6/1K profiles, $2.16/1K from 16 Dec."
+description: "Build one table of Instagram, TikTok and YouTube profiles. Compare follower counts, biographies and public links over time by the platform and username. $2.16 per 1,000 profiles + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram & TikTok Profile Scraper - Followers, Bio
 
-Get profile stats for Instagram, TikTok and YouTube accounts in one table: username, followers, following, posts count, engagement and bio. Run it on a schedule to track follower growth. No login. $6/1K profiles, $2.16/1K from 16 Dec.
+Build one table of Instagram, TikTok and YouTube profiles. Compare follower counts, biographies and public links over time by the platform and username. $2.16 per 1,000 profiles + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-tiktok-profile-scraper](https://apify.com/om_kh/instagram-tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare public profiles across social networks](https://apify.com/om_kh/instagram-tiktok-profile-scraper/examples/vigia-social-growth-delta-quickstart)**
+
+Start with Nike on Instagram. Add another supported account and save a second export later to compare the same profile over time.
+
+**Fields to compare**
+
+`platform` · `username` · `followers` · `biography` · `url`
+
+**Can I add follower counts to get unique reach?**
+
+No. Followers can overlap between platforms. Keep the platform and username together and compare each account against its own baseline.
 
 ## In short
 
@@ -18,7 +32,7 @@ Get profile stats for Instagram, TikTok and YouTube accounts in one table: usern
 | **You give** | Instagram and TikTok usernames |
 | **We do** | Read each public profile, and compare with your last run |
 | **You get** | One row per profile: username, name, followers, following, posts, bio, website, verified and business flags, plus every field the supplier returns (`source_data`) |
-| **It costs** | $6 per 1,000 profiles today, $2.16 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.16 per 1,000 profiles + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private accounts. Follower history builds up only if you run it on a schedule |
 | **What others don't do** | Instagram, TikTok and YouTube profiles in one table with one schema. Monitor mode tracks follower changes, new posts and all-time highs between runs. |
 

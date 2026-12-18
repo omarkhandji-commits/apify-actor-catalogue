@@ -1,15 +1,31 @@
 ---
 title: "LinkedIn Ads Library Scraper - Impressions, Targeting"
-description: "LinkedIn Ads Library scraper by keyword, advertiser, company page, pasted search link, country or date: full ad text, headline, CTA, landing page, images, video, run dates, impressions by country and targeting. No login. $2 per 1,000 ads, no start fee."
+description: "Track one advertiser in the LinkedIn Ad Library. Compare ads, calls to action and delivery dates. Open each ad and check reported impressions where available. $2 per 1,000 ads, no start fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # LinkedIn Ads Library Scraper - Impressions, Targeting
 
-LinkedIn Ads Library scraper by keyword, advertiser, company page, pasted search link, country or date: full ad text, headline, CTA, landing page, images, video, run dates, impressions by country and targeting. No login. $2 per 1,000 ads, no start fee.
+Track one advertiser in the LinkedIn Ad Library. Compare ads, calls to action and delivery dates. Open each ad and check reported impressions where available. $2 per 1,000 ads, no start fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-ad-library-scraper](https://apify.com/om_kh/linkedin-ad-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare HubSpot ads in Germany](https://apify.com/om_kh/linkedin-ad-library-scraper/examples/linkedin-ad-library-scraper-crm)**
+
+Use HubSpot as the exact advertiser in Germany, with the last 30 days and a five-ad limit. Compare ad links between weekly exports to spot creative you have not seen before.
+
+**Fields to compare**
+
+`advertiser` · `format` · `callToAction` · `adUrl` · `totalImpressions`
+
+On 18 Dec 2026, the Germany example returned three ads with text, dates, targeting locations, impression data and links. One was a video ad starting 8 Dec. A wider search can include partners.
+
+**Why use an exact advertiser match?**
+
+A broad HubSpot search can include partners. Exact matching keeps the selected advertiser. Delivery data varies by region. Spend and clicks are unavailable.
 
 ## In short
 

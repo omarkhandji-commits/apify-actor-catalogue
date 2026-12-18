@@ -1,15 +1,29 @@
 ---
 title: "JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU"
-description: "Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run."
+description: "Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU
 
-Job listings from SEEK (Australia, New Zealand), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH): title, company, parsed salary, work type, full description, company details, recruiter e-mail and phone. Salary, remote and radius filters. $1 per 1,000 jobs, + $0.001 per run.
+Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/seek-jobstreet-jobs-scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Compare data analyst job listings across markets](https://apify.com/om_kh/seek-jobstreet-jobs-scraper/examples/seek-jobstreet-jobs-scraper-data-analyst)**
+
+Start with data analyst roles in Australia and Singapore. Separate markets and salary periods before comparing advertised ranges.
+
+**Fields to compare**
+
+`title` · `company` · `country` · `salaryMin` · `salaryMax` · `salaryPeriod` · `url`
+
+**Should I combine all salary figures in one average?**
+
+No. Check currency and pay period first. Leave undisclosed amounts blank and keep the job link for verification.
 
 ## In short
 

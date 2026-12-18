@@ -1,15 +1,29 @@
 ---
 title: "Instagram Hashtag Media Scraper - Images, Likes, Captions"
-description: "Track Instagram hashtag campaigns and collect public posts with links to every carousel image. Compare captions, authors, likes and comments. Monitor new posts without repeating old ones. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Compare Instagram campaign posts by hashtag. Review captions, likes, comments, publication dates and images. Keep the original post link for your report. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram Hashtag Media Scraper - Images, Likes, Captions
 
-Track Instagram hashtag campaigns and collect public posts with links to every carousel image. Compare captions, authors, likes and comments. Monitor new posts without repeating old ones. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Compare Instagram campaign posts by hashtag. Review captions, likes, comments, publication dates and images. Keep the original post link for your report. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-hashtag-scraper](https://apify.com/om_kh/instagram-hashtag-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Review posts from a hashtag campaign](https://apify.com/om_kh/instagram-hashtag-scraper/examples/monitor-brand-hashtag-for-new-posts)**
+
+Replace #nike with your campaign tag. Keep one row per post URL and review the captions before comparing interactions.
+
+**Fields to compare**
+
+`published_at` · `text` · `likesCount` · `commentsCount` · `url`
+
+**Do hashtag matches prove a paid partnership?**
+
+No. A public tag can be used by anyone. Check the content and any available partnership label before attributing a post to your campaign.
 
 ## In short
 

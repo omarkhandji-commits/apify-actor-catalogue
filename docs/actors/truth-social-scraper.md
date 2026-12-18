@@ -1,15 +1,29 @@
 ---
 title: "Truth Social Scraper API - Posts, Likes, ReTruths"
-description: "Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $3 per 1,000 posts."
+description: "Track public Truth Social posts by account. Separate original posts from ReTruths and compare dates, replies and shared links for a research timeline. $3 per 1,000 posts + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Truth Social Scraper API - Posts, Likes, ReTruths
 
-Truth Social scraper API: public accounts and posts with text, date, replies, ReTruths, likes, media, links, polls, hashtags and mentions. Followers and verified badge, filters by date, replies, media and only new since last run. No login. $3 per 1,000 posts.
+Track public Truth Social posts by account. Separate original posts from ReTruths and compare dates, replies and shared links for a research timeline. $3 per 1,000 posts + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/truth-social-scraper](https://apify.com/om_kh/truth-social-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Separate original posts from ReTruths](https://apify.com/om_kh/truth-social-scraper/examples/truth-social-scraper-realdonaldtrump)**
+
+Start with the example account and sort by date. Separate redistributed content before counting original statements.
+
+**Fields to compare**
+
+`accountHandle` · `createdAt` · `isRetruth` · `replies` · `url`
+
+**How do I verify a quote before citing it?**
+
+Follow the original post URL and check the account, date and surrounding context. A ReTruth can repeat another account's words.
 
 ## In short
 

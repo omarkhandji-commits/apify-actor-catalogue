@@ -1,15 +1,31 @@
 ---
 title: "YouTube Creator Lead Finder - Views, Niche, Email"
-description: "Find YouTube influencers by niche and filter channels by median views, language and recent activity. Compare posting frequency and see the source of each public contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply."
+description: "Find YouTube creators by niche and subscriber range. Compare median recent views and posting activity, then check the source of any public business contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Creator Lead Finder - Views, Niche, Email
 
-Find YouTube influencers by niche and filter channels by median views, language and recent activity. Compare posting frequency and see the source of each public contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply.
+Find YouTube creators by niche and subscriber range. Compare median recent views and posting activity, then check the source of any public business contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-creator-lead-finder](https://apify.com/om_kh/youtube-creator-lead-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Find mid-sized YouTube channels for an app launch](https://apify.com/om_kh/youtube-creator-lead-finder/examples/find-youtube-creators-by-niche)**
+
+Search for productivity apps, request 10,000 to 100,000 subscribers and check up to five channels. Compare median views before considering a partnership.
+
+**Fields to compare**
+
+`subscriber_count` · `median_recent_views` · `engagement_rate` · `channel_url`
+
+The subscriber limits are inclusive. Both the standard run and API request check them before charging the creator fee. Supplier costs for discovery can still apply. Leave the language field empty unless you want to exclude channels without a declared language.
+
+**Will five candidates give me five contacts?**
+
+No. The limit counts candidates checked. A channel outside the range or with an unknown subscriber count cannot pass the subscriber filter. A matching channel may have no public contact.
 
 ## In short
 
@@ -28,13 +44,13 @@ Find YouTube influencers by niche and filter channels by median views, language 
 |---|---|---|
 | `keywords` | array | Niches to search for creators in, e.g. 'home coffee roasting'. Default: `["productivity apps"]`. |
 | `channelUrls` | array | Channels you already have. Default: `["https://www.youtube.com/@mkbhd"]`. |
-| `minSubscribers` | integer | Skip channels below this subscriber count. |
-| `maxSubscribers` | integer | Skip channels above this subscriber count. |
+| `minSubscribers` | integer | Include channels with at least this many subscribers. |
+| `maxSubscribers` | integer | Include channels up to and including this subscriber count. |
 | `minMedianRecentViews` | integer | Skip channels whose recent videos median below this view count. Default: `0`. |
-| `languages` | array | Keep only channels in these languages, e.g. en, fr, es. |
+| `languages` | array | Match declared languages by ISO code, e.g. en, fr, es. |
 | `activeWithinDays` | integer | Exclude channels with no video published in this many days. Default: `90`. |
 | `requireContact` | boolean | Off (default): deliver every qualified channel, contact or not -- 'contact-verified' is billed only when one is actually found. Default: `false`. |
-| `maxResults` | integer | Stop after this many qualified creators. Default: `100`. |
+| `maxResults` | integer | Maximum channels to check before filters. Default: `100`. |
 | `monitorEnabled` | boolean | On later runs with the same Monitor ID, deliver only creators not seen before. Default: `false`. |
 | `monitorId` | string | Groups runs into one monitored target. |
 | `maxTotalChargeUsd` | number | Hard ceiling on what this run can bill you. |

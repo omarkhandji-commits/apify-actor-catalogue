@@ -1,15 +1,29 @@
 ---
 title: "Google Business Profile Q&A Scraper - Questions, Answers"
-description: "Find unanswered customer questions on Google Maps across your Google Business Profiles. See when each question was asked and whether the owner replied. Monitor new questions only. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Find unanswered questions in available Google Business Profile data. Check the location, date and answer status before assigning a follow-up to a local team. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Business Profile Q&A Scraper - Questions, Answers
 
-Find unanswered customer questions on Google Maps across your Google Business Profiles. See when each question was asked and whether the owner replied. Monitor new questions only. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Find unanswered questions in available Google Business Profile data. Check the location, date and answer status before assigning a follow-up to a local team. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-business-profile-qa-scraper](https://apify.com/om_kh/google-business-profile-qa-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Review unanswered questions by location](https://apify.com/om_kh/google-business-profile-qa-scraper/examples/vigia-gbp-qa-monitor-quickstart)**
+
+Replace the example place with a location you manage. Check the dates and review unanswered items by place ID before assigning them.
+
+**Fields to compare**
+
+`place_id` · `question_text` · `answered` · `askDate`
+
+**Does an empty result mean every question is answered?**
+
+No. Google may expose limited or historical Q&A data. Check source coverage first. This tool does not post answers.
 
 ## In short
 

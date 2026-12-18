@@ -1,15 +1,29 @@
 ---
 title: "TikTok Influencer Search - Find Creators by Niche"
-description: "TikTok influencer search: find creators by niche or username: followers, median views, engagement rate, posting cadence and a score with reasons. $1.60 per 1,000 creators, first 3 free. Last video included, for influencer marketing and outreach lists. No login. All supplier fields included."
+description: "Find TikTok creators by niche. Compare median recent views, follower bands, engagement and posting frequency, then review the reasons behind each score. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # TikTok Influencer Search - Find Creators by Niche
 
-TikTok influencer search: find creators by niche or username: followers, median views, engagement rate, posting cadence and a score with reasons. $1.60 per 1,000 creators, first 3 free. Last video included, for influencer marketing and outreach lists. No login. All supplier fields included.
+Find TikTok creators by niche. Compare median recent views, follower bands, engagement and posting frequency, then review the reasons behind each score. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-creator-search-scraper](https://apify.com/om_kh/tiktok-creator-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Shortlist cooking creators using recent views](https://apify.com/om_kh/tiktok-creator-search-scraper/examples/tiktok-creator-search-task)**
+
+Start with cooking and open profiles with consistent recent views. Check the last few videos before choosing a creator for a recipe brief.
+
+**Fields to compare**
+
+`nickname` · `follower_band` · `median_recent_views` · `posting_cadence_days` · `profile_url`
+
+**Why look at median views instead of the best video?**
+
+A single viral upload can skew the average. The median helps compare typical recent performance when enough videos are available.
 
 ## In short
 

@@ -1,15 +1,29 @@
 ---
 title: "Amazon Review Details Scraper - Ratings, Text, Verified"
-description: "Amazon review details scraper: bulk-download product reviews with rating, title, text, author, verified-purchase flag and date, with a flag for unusual review spikes. Topic, severity and reply flags per review; monitor mode: new reviews only. Our fee $0.45 per 1,000 reviews + supplier."
+description: "Find recurring complaints in Amazon product reviews. Group reviews by topic and severity, then check ratings and verified purchase flags before responding. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Review Details Scraper - Ratings, Text, Verified
 
-Amazon review details scraper: bulk-download product reviews with rating, title, text, author, verified-purchase flag and date, with a flag for unusual review spikes. Topic, severity and reply flags per review; monitor mode: new reviews only. Our fee $0.45 per 1,000 reviews + supplier.
+Find recurring complaints in Amazon product reviews. Group reviews by topic and severity, then check ratings and verified purchase flags before responding. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-reviews-scraper](https://apify.com/om_kh/amazon-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Triage product complaints on Amazon](https://apify.com/om_kh/amazon-reviews-scraper/examples/vigia-amazon-review-intelligence-quickstart)**
+
+Start with the sample ASIN. Sort by severity and read the original wording before grouping repeated complaints for your product team.
+
+**Fields to compare**
+
+`asin` · `topic` · `severity` · `verified` · `text`
+
+**Does a common topic measure the defect rate?**
+
+No. The available reviews are a sample. Use them to identify issues to investigate and keep the ASIN with every excerpt.
 
 ## In short
 

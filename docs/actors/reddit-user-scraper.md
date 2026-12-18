@@ -1,15 +1,29 @@
 ---
 title: "Reddit User Scraper API - Posts, Comments, Upvotes, Flair"
-description: "Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or URLs. Buying-intent flags with a lead score. No login. Our fee $0.75 per 1,000 posts + supplier."
+description: "Review a public Reddit account's posts and optional comments by community, date and discussion link. Separate original threads from replies for a content audit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit User Scraper API - Posts, Comments, Upvotes, Flair
 
-Scrape any Reddit user's posts: title, text, link, subreddit, upvotes, upvote ratio, comments, awards, flair, media, NSFW flag and date, plus optional comments. Paste usernames or URLs. Buying-intent flags with a lead score. No login. Our fee $0.75 per 1,000 posts + supplier.
+Review a public Reddit account's posts and optional comments by community, date and discussion link. Separate original threads from replies for a content audit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-user-scraper](https://apify.com/om_kh/reddit-user-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Review public contributions across subreddits](https://apify.com/om_kh/reddit-user-scraper/examples/vigia-reddit-user-monitor-quickstart)**
+
+Use the example profile or a public account you manage. Group entries by community and review the linked context of each contribution.
+
+**Fields to compare**
+
+`kind` · `subreddit` · `published_at` · `score` · `url`
+
+**Can I compare a comment directly with an original post?**
+
+Separate posts from comments first. Scores mean different things across communities, and content that is no longer public can be missing.
 
 ## In short
 
