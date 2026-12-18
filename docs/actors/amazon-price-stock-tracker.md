@@ -1,13 +1,13 @@
 ---
 title: "Amazon Price & Stock Scraper - Price, Stock, Drops"
-description: "Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Monitor mode tracks drops, restocks and the lowest price ever seen. Amazon and Shopify. $0.50 per 1,000 products."
+description: "Track Amazon ASINs and Shopify products for price drops and restocks across your watchlist. Get the price, availability and product link. Scheduled runs build your own price history. $0.50 per 1,000 products + supplier fees. Optional monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Price & Stock Scraper - Price, Stock, Drops
 
-Get the current price and stock status for a list of Amazon ASINs or Shopify products: price, availability, store and product URL. Monitor mode tracks drops, restocks and the lowest price ever seen. Amazon and Shopify. $0.50 per 1,000 products.
+Track Amazon ASINs and Shopify products for price drops and restocks across your watchlist. Get the price, availability and product link. Scheduled runs build your own price history. $0.50 per 1,000 products + supplier fees. Optional monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-price-stock-tracker](https://apify.com/om_kh/amazon-price-stock-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

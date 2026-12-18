@@ -17,7 +17,7 @@ Tracking a specific account, or searching a platform for a keyword or hashtag, a
 | Actor | Platform | Tracks | Pricing |
 |---|---|---|---|
 | [Instagram Profile Scraper](https://apify.com/om_kh/instagram-profile-scraper) | Instagram | Account | $6 per 1,000 posts today, $1 per 1,000 from 16 December 2026 + $0.001 per run |
-| [Instagram Hashtag Monitor](https://apify.com/om_kh/instagram-hashtag-scraper) | Instagram | Hashtag | $6 per 1,000 posts today, $1 per 1,000 from 16 December 2026 + $0.001 per run |
+| [Instagram Hashtag Monitor](https://apify.com/om_kh/instagram-hashtag-scraper) | Instagram | Hashtag | $1 per 1,000 posts + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check |
 | [TikTok Profile Scraper](https://apify.com/om_kh/tiktok-profile-scraper) | TikTok | Account | $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run |
 | [TikTok Keyword Search & Monitor](https://apify.com/om_kh/tiktok-search-scraper) | TikTok | Keyword | $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run |
 | [TikTok Hashtag Posts Scraper](https://apify.com/om_kh/vigia-tiktok-hashtag-monitor) | TikTok | Hashtag/campaign | $5 per 1,000 videos today, $0.25 per 1,000 from 16 December 2026 + $0.001 per run |

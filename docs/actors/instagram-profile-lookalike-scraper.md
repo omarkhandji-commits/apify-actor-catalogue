@@ -1,13 +1,13 @@
 ---
 title: "Instagram Lookalike Scraper - Similar Accounts & Followers"
-description: "Instagram lookalike finder for influencer discovery and competitor audience mapping. Give one seed profile and get similar accounts back, with followers, engagement rate, bio contact and verification level for each match. Our fee $0.007 per profile + supplier. All supplier fields included."
+description: "Find Instagram profiles similar to a creator you already work with. Start with one public account and compare followers, bios and profile links. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram Lookalike Scraper - Similar Accounts & Followers
 
-Instagram lookalike finder for influencer discovery and competitor audience mapping. Give one seed profile and get similar accounts back, with followers, engagement rate, bio contact and verification level for each match. Our fee $0.007 per profile + supplier. All supplier fields included.
+Find Instagram profiles similar to a creator you already work with. Start with one public account and compare followers, bios and profile links. $0.007 per profile + $0.0008 per recent post + $0.001 per run. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-profile-lookalike-scraper](https://apify.com/om_kh/instagram-profile-lookalike-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

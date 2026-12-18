@@ -1,13 +1,13 @@
 ---
 title: "YouTube Playlist & Channel Videos Scraper - Exact Views"
-description: "YouTube playlist and channel videos scraper: up to 5,000 videos, 2,000 Shorts and 1,000 live streams per channel with exact views, likes, comment counts, dates, description, hashtags and thumbnail + channel stats. $1.50/1K videos. Monitor mode: new videos only. No API key."
+description: "Export YouTube playlists or channel videos, Shorts and live streams with exact views, likes and publication dates. Track new uploads without re-exporting older videos. No YouTube API key needed. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Playlist & Channel Videos Scraper - Exact Views
 
-YouTube playlist and channel videos scraper: up to 5,000 videos, 2,000 Shorts and 1,000 live streams per channel with exact views, likes, comment counts, dates, description, hashtags and thumbnail + channel stats. $1.50/1K videos. Monitor mode: new videos only. No API key.
+Export YouTube playlists or channel videos, Shorts and live streams with exact views, likes and publication dates. Track new uploads without re-exporting older videos. No YouTube API key needed. First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-videos-scraper](https://apify.com/om_kh/youtube-channel-videos-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

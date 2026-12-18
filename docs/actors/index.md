@@ -41,10 +41,10 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [G2 Software Reviews Scraper - Ratings, Pros, Cons](g2-reviews-scraper.md) — $1 per 1,000 reviews + $0.001 per run
 - [Glassdoor Reviews Scraper](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee
 - [Google Ads Transparency Scraper](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
-- [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $7.50 per 1,000 unanswered questions today, $0.50 per 1,000 from 16 December 2026, + $0.001 per run
+- [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check
 - [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run
 - [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $4 per 1,000 jobs on the free plan, $8 per 1,000 from 20 December 2026; paid plans $3.40 to $2.20 ($6.80 to $4.40 from that date), no start fee
-- [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $9 per 1,000 places today, $0.92 per 1,000 from 16 December 2026 + $0.001 per run
+- [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $0.92 per 1,000 places + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee
 - [Google News Scraper - Headlines, Source, Date, API](google-news-scraper.md) — **$3 per 1,000 articles**, no start fee
 - [Google Play Scraper](google-play-store-scraper.md) — $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee
@@ -57,7 +57,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Indeed Jobs Scraper API - Descriptions, Post Dates](indeed-jobs-scraper.md) — **$0.30 per 1,000 jobs today, $0.25 per 1,000 from 16 December 2026** + $0.001 per run
 - [Instagram & TikTok Profile Scraper - Followers, Bio](instagram-tiktok-profile-scraper.md) — $6 per 1,000 profiles today, $2.16 per 1,000 from 16 December 2026 + $0.001 per run
 - [Instagram Following & Related Profiles Scraper - Full List](instagram-following-scraper.md) — **$0.00005 per account listed and $0.00115 per enriched profile** (since 25 November 2026; before that $0.002 and $0.004)
-- [Instagram Hashtag Media Scraper - Images, Likes, Captions](instagram-hashtag-scraper.md) — $6 per 1,000 posts today, $1 per 1,000 from 16 December 2026 + $0.001 per run
+- [Instagram Hashtag Media Scraper - Images, Likes, Captions](instagram-hashtag-scraper.md) — $1 per 1,000 posts + $0.001 per run + supplier fees. Optional monitoring adds $0.005 per check
 - [Instagram Lookalike Scraper - Similar Accounts & Followers](instagram-profile-lookalike-scraper.md) — $0.007 per profile + $0.0008 per recent post + $0.001 per run
 - [Instagram Profile Posts Scraper - Reels, Captions, Views](instagram-profile-scraper.md) — $6 per 1,000 posts today, $1 per 1,000 from 16 December 2026 + $0.001 per run
 - [JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU](seek-jobstreet-jobs-scraper.md) — $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run

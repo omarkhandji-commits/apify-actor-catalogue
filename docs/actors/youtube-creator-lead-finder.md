@@ -1,13 +1,13 @@
 ---
 title: "YouTube Creator Lead Finder - Views, Niche, Email"
-description: "Find YouTube creators by niche or keyword: subscribers, median recent views, language, posting cadence and public business contact, each backed by its source URL. Export to JSON, CSV or Excel, or call it as an API. No login needed. Our fee $4 per 1,000 creators + supplier."
+description: "Find YouTube influencers by niche and filter channels by median views, language and recent activity. Compare posting frequency and see the source of each public contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Creator Lead Finder - Views, Niche, Email
 
-Find YouTube creators by niche or keyword: subscribers, median recent views, language, posting cadence and public business contact, each backed by its source URL. Export to JSON, CSV or Excel, or call it as an API. No login needed. Our fee $4 per 1,000 creators + supplier.
+Find YouTube influencers by niche and filter channels by median views, language and recent activity. Compare posting frequency and see the source of each public contact. $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-creator-lead-finder](https://apify.com/om_kh/youtube-creator-lead-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -19,7 +19,7 @@ Find YouTube creators by niche or keyword: subscribers, median recent views, lan
 | **We do** | Measure each creator and keep only the ones worth contacting |
 | **You get** | One row per creator: exact subscribers, country, engagement rate, median recent views, posting cadence, last video, social links and a public business contact with its source link, plus a score with its reasons |
 | **It costs** | $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Apify also bills the supplier Actor `streamers/youtube-channel-scraper` that this robot runs for you, at its own price (about $1.30 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
-| **It does not** | Read emails hidden behind YouTube's "View email address" button, or send messages |
+| **It does not** | Read emails hidden behind YouTube's "View email address" button, or send messages. It also does not squeeze a very long list into one run: when under about 7 minutes of run time remain, it stops starting new channels (see the FAQ) |
 | **What others don't do** | Gives each creator a score, median recent views, posting cadence, language and a public business contact with the page where it was found. Monitor mode returns only new creators. |
 
 ## Input fields

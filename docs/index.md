@@ -14,6 +14,19 @@ Ready-to-run [Apify](https://apify.com) Actors for pulling and monitoring data t
 
 **[Every Actor, one page each](actors/index.md)** — inputs, a real output row, the price and Python / cURL / MCP code for all 102 Actors.
 
+## Choose a task
+
+| What do you need to do? | What you get |
+| --- | --- |
+| [Find YouTube influencers by niche](https://apify.com/om_kh/youtube-creator-lead-finder) | Filter by median recent views and posting activity before you check public contact details. |
+| [Export a YouTube playlist](https://apify.com/om_kh/youtube-channel-videos-scraper) | Turn a playlist or channel into a table of videos, dates, views and likes. |
+| [Find similar Instagram creators](https://apify.com/om_kh/instagram-profile-lookalike-scraper) | Start with a public profile and compare related accounts by followers and bio links. |
+| [Track a campaign hashtag](https://apify.com/om_kh/instagram-hashtag-scraper) | Collect public Instagram posts and carousel image links. Monitor new posts on the next run. |
+| [Build a local business list](https://apify.com/om_kh/google-maps-business-scraper) | Choose a city and business category. Compare ratings, websites and published phone numbers. |
+| [Find unanswered Google Maps questions](https://apify.com/om_kh/google-business-profile-qa-scraper) | See which locations still need a reply and when each question was asked. |
+| [Check a business email list](https://apify.com/om_kh/vigia-lead-quality-api) | Review the source page, mail server check and confidence score for each lead. |
+| [Monitor prices and stock](https://apify.com/om_kh/amazon-price-stock-tracker) | Track Amazon ASINs and Shopify products for price drops and restocks across scheduled checks. |
+
 ## What problems this solves
 
 | Family | Problem it solves | Start here |
