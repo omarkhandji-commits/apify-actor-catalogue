@@ -1,0 +1,107 @@
+{
+  "amazon-reviews-scraper": {
+    "title": "Amazon reviews by star rating",
+    "method": "Start with one ASIN. Separate one and two star reviews, then group repeated complaints by theme. Keep the verified flag beside the text.",
+    "limit": "Count ratings without written feedback separately. A verified purchase does not make a claim accurate."
+  },
+  "instagram-hashtag-scraper": {
+    "title": "Instagram hashtag engagement",
+    "method": "Choose one hashtag. Compare comments per post for the same week, then reopen the posts behind each spike.",
+    "limit": "Exclude hidden like counts from the average. A blank like count could otherwise turn a popular post into a false zero."
+  },
+  "reddit-posts-comments-scraper": {
+    "title": "Reddit product requests",
+    "method": "Search for a product phrase. Split original posts from replies and mark the ones that actually ask for a solution.",
+    "limit": "A high score can reflect criticism. Read the conversation before treating it as demand."
+  },
+  "reddit-user-scraper": {
+    "title": "Reddit posts versus replies",
+    "method": "Use a public profile you are authorized to review. Split its activity by kind and compare score distributions within each group.",
+    "limit": "A link post can have no body. Keep it in the post count and leave it out of text analysis."
+  },
+  "truth-social-scraper": {
+    "title": "Truth Social response trends",
+    "method": "Choose one public account and one week. Separate original posts and replies before comparing interaction counts.",
+    "limit": "A shared post can lack original text. Inspect those rows separately before counting topics."
+  },
+  "twitter-x-profile-scraper": {
+    "title": "X profile reply analysis",
+    "method": "Start with one public handle and compare posts of similar age. Open the posts with the most replies to inspect the conversation.",
+    "limit": "A reply count is not a sentiment score. Leave posts with a missing count unranked."
+  },
+  "amazon-price-stock-tracker": {
+    "title": "Amazon price and availability",
+    "method": "Save a snapshot of one product variation. Compare the next snapshot for the same pack size, currency and seller before recording a price move.",
+    "limit": "An unavailable offer can have no price. It is not a free product."
+  },
+  "facebook-ads-library-scraper": {
+    "title": "Facebook ad destination audit",
+    "method": "Look up a page. Pair each creative with its landing page and flag active ads that point to an expired offer.",
+    "limit": "Ad activity does not reveal spend or conversion. Manually check any destination before reporting a problem."
+  },
+  "google-news-scraper": {
+    "title": "Google News media coverage",
+    "method": "Use one brand query and a consistent market. Group headlines by destination URL before counting distinct stories.",
+    "limit": "A publication date is not the date of the underlying event. Check the original publisher."
+  },
+  "tiktok-creator-search-scraper": {
+    "title": "TikTok creator shortlists",
+    "method": "Pick one topic and compare creators by median recent views. Check the engagement rate against a similar audience size.",
+    "limit": "Recent performance can be skewed by a small sample. Inspect the profile before selecting a creator."
+  },
+  "vigia-youtube-search-monitor": {
+    "title": "YouTube search monitoring",
+    "method": "Save a topic search today. Match the next export by video URL and separate new appearances from view growth.",
+    "limit": "A new appearance in search can be an older upload. Verify the publication date before calling it new."
+  },
+  "google-business-profile-qa-scraper": {
+    "title": "Google Business unanswered questions",
+    "method": "Choose one location. Group questions by place ID, then send unresolved topics to the store manager for review.",
+    "limit": "A missing answer state is different from an explicit unanswered flag. Check the current listing first."
+  },
+  "google-maps-business-scraper": {
+    "title": "Google Maps business directories",
+    "method": "Use a business category and city. Verify the street and store name before merging two branches into a directory.",
+    "limit": "Two branches can share a phone number. Check the address and place ID before deleting either record."
+  },
+  "google-maps-new-business-scraper": {
+    "title": "Newly discovered businesses",
+    "method": "Run the same area and category search twice. Match by Maps link and check unfamiliar addresses against the previous list.",
+    "limit": "First observed in a search does not mean newly opened. Confirm the opening date independently."
+  },
+  "instagram-profile-scraper": {
+    "title": "Instagram post format analysis",
+    "method": "Choose a profile and a fixed time window. Group by format and compare the median comment count on posts of similar age.",
+    "limit": "A reel and a photo can have different exposure. Comment count alone cannot establish reach."
+  },
+  "linkedin-ad-library-scraper": {
+    "title": "LinkedIn ad messaging timeline",
+    "method": "Search one advertiser. Group near-identical copy and use start dates to see which messages appeared first.",
+    "limit": "Start date alone cannot show how long an ad ran or whether it performed well."
+  },
+  "seek-jobstreet-jobs-scraper": {
+    "title": "SEEK and JobStreet vacancies",
+    "method": "Search the same role in two cities. Compare company, role and location before adding a vacancy to your tracker.",
+    "limit": "Similar titles can refer to different openings. Verify the original application before merging rows."
+  },
+  "tiktok-profile-scraper": {
+    "title": "TikTok profile video performance",
+    "method": "Use one profile and compare comments per thousand views among videos of similar age. Inspect the top results by URL.",
+    "limit": "Leave out zero or missing views when dividing. The ratio measures interaction, not sales."
+  },
+  "youtube-channel-videos-scraper": {
+    "title": "YouTube channel video spreadsheet",
+    "method": "Choose a channel. Keep one row per video URL and sort the titles by views within one upload period.",
+    "limit": "Shorts and long videos have different viewing patterns. Compare each format separately."
+  },
+  "youtube-transcript-scraper": {
+    "title": "YouTube subtitle quality checks",
+    "method": "Use one video you can review. Check the language and word count, then compare the opening sentence with the audio before editing.",
+    "limit": "Captions may be unavailable or auto-generated. A nonempty transcript does not guarantee accuracy."
+  },
+  "instagram-tiktok-profile-scraper": {
+    "title": "Instagram and TikTok profile comparison",
+    "method": "Enter one public handle on each platform. Keep the platform and username together as the record key.",
+    "limit": "Matching handles can belong to different creators. Check both accounts before combining their results."
+  }
+}

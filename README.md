@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+**[Choose a scraper by task](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/choose-a-scraper.html)** · Try three fictional rows before a run. [Compare the cost per usable row](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/choose-a-scraper.html#cost) using your own bills.
+
 **[Check five jobs and their application links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-jobs-scraper.html)** · **[Compare five hotels for one stay](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-hotels-scraper.html)**
 
 [Sort your own JSON export](https://omarkhandji-commits.github.io/apify-actor-catalogue/read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Key results show readable dates and grouped counts. CSV exports keep dates and counts in their original format. Your file stays in the browser. Each of the 102 demos shows three fictional results for comparison. Open a demo and save its CSV without starting an Actor.

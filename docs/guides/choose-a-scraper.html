@@ -1,0 +1,237 @@
+---
+layout: null
+title: "Choose a scraper by task and compare cost per usable result"
+description: "Try 21 fictional CSV samples, check missing fields and compare actual cost per usable row. Includes Amazon reviews, YouTube videos and Google Maps."
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;color:#142e37;background:#f6f8f4}main,nav,footer{max-width:1050px;margin:auto;padding:24px}
+nav,footer,.row{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}nav a:first-child{font-weight:750;margin-right:auto}
+a{color:#00645b;text-underline-offset:4px}a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #d67516;outline-offset:4px}
+header{background:#103a40;color:white;padding:32px 40px;border-radius:22px}header p{max-width:670px}header a{color:#aff4d6}h1,h2{line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(2rem,5vw,3.5rem);margin:.3em 0;max-width:740px}
+small,summary span{font-weight:750;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}small{color:#aff4d6}
+section{margin-top:28px}article,.sheet,details{background:white;border:1px solid #d6e1de;border-radius:16px}details{margin:10px 0;overflow-wrap:anywhere;scroll-margin-top:12px}
+summary{padding:18px 24px;font-weight:680;cursor:pointer}summary span{color:#00645b;display:inline-block;min-width:142px}
+.body,.sheet{padding:0 24px 20px}.body p{max-width:780px;margin:0 0 14px}.body p.warn{border-left:3px solid #d29738;padding-left:14px}
+code{background:#ecf5f1;display:inline-block;padding:2px 6px;margin:2px 0;border-radius:5px;font-size:.9em}
+input,select,button,.cta{font:inherit;background:white;color:#142e37;padding:10px 13px;border:1px solid #749391;border-radius:9px;min-height:46px;max-width:100%}
+input,select{display:block;width:100%;margin-top:5px}label{font-size:.95rem;font-weight:650;min-width:0}
+button,summary{cursor:pointer}.cta{background:#00645b;color:white;text-decoration:none;font-weight:650}
+[hidden]{display:none!important}.search{align-items:end}.search label{flex:2 1 230px}.search label+label{flex:1 1 140px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}fieldset{border:1px solid #bed3cc;min-width:0;padding:16px;border-radius:12px}legend{font-weight:700}fieldset label{display:block;margin-bottom:12px}
+output{display:block;background:#e8f6ef;padding:12px;font-weight:700;border-radius:10px}#answer{margin-top:18px}
+@media(max-width:650px){nav,main,footer{padding:14px}header,summary,.sheet{padding:18px}.body{padding:0 18px 18px}summary span{min-width:0;margin-right:12px}.grid{grid-template-columns:1fr}nav,footer{font-size:.92rem}}
+</style>
+</head>
+<body>
+<nav><a href="../">om_kh / Data tools</a><a href="../result-guide.html">All 102 Actors</a><a href="./">Guides</a></nav>
+<main>
+<header><small>Buyer’s field guide &nbsp; / &nbsp; 21 workflows</small>
+<h1>What do you need from your export?</h1>
+<p>Pick a task. Check three fictional rows and download the sample CSV for free. Running an Actor on Apify is separate and may incur charges.</p>
+<a href="#cost">Compare two runs by cost per usable row ↓</a></header>
+<section aria-label="Find a task">
+<div class="row search" hidden id="controls"><label>Search by task or field<input type="search" id="q" placeholder="Try reviews, location or views"></label>
+<label>Category<select id="group"><option value="">All categories</option><option>Advertising</option><option>Local</option><option>Research</option><option>Shopping</option><option>Social</option><option>Video</option></select></label><button id="clear" type="button">Clear</button></div>
+<p role="status" id="status">21 workflows</p>
+<details id="facebook-ads-library-scraper" data-group="Advertising">
+<summary><span>Advertising</span> Facebook ad destination audit</summary>
+<div class="body"><p>Look up a page. Pair each creative with its landing page and flag active ads that point to an expired offer.</p><p><code>creative</code> <code>landing_url</code> <code>is_active</code></p>
+<p class="warn">Ad activity does not reveal spend or conversion. Manually check any destination before reporting a problem.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#facebook-ads-library-scraper">Try 3 sample rows</a>
+<a href="../actors/facebook-ads-library-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/facebook-ads-library-scraper">Open on Apify ↗</a></div></div></details>
+<details id="linkedin-ad-library-scraper" data-group="Advertising">
+<summary><span>Advertising</span> LinkedIn ad messaging timeline</summary>
+<div class="body"><p>Search one advertiser. Group near-identical copy and use start dates to see which messages appeared first.</p><p><code>advertiser</code> <code>text</code> <code>startDate</code></p>
+<p class="warn">Start date alone cannot show how long an ad ran or whether it performed well.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#linkedin-ad-library-scraper">Try 3 sample rows</a>
+<a href="../actors/linkedin-ad-library-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/linkedin-ad-library-scraper">Open on Apify ↗</a></div></div></details>
+<details id="google-business-profile-qa-scraper" data-group="Local">
+<summary><span>Local</span> Google Business unanswered questions</summary>
+<div class="body"><p>Choose one location. Group questions by place ID, then send unresolved topics to the store manager for review.</p><p><code>place_id</code> <code>question_text</code> <code>answered</code></p>
+<p class="warn">A missing answer state is different from an explicit unanswered flag. Check the current listing first.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#google-business-profile-qa-scraper">Try 3 sample rows</a>
+<a href="../actors/google-business-profile-qa-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/google-business-profile-qa-scraper">Open on Apify ↗</a></div></div></details>
+<details id="google-maps-business-scraper" data-group="Local">
+<summary><span>Local</span> Google Maps business directories</summary>
+<div class="body"><p>Use a business category and city. Verify the street and store name before merging two branches into a directory.</p><p><code>title</code> <code>address</code> <code>rating</code></p>
+<p class="warn">Two branches can share a phone number. Check the address and place ID before deleting either record.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#google-maps-business-scraper">Try 3 sample rows</a>
+<a href="../actors/google-maps-business-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/google-maps-business-scraper">Open on Apify ↗</a></div></div></details>
+<details id="google-maps-new-business-scraper" data-group="Local">
+<summary><span>Local</span> Newly discovered businesses</summary>
+<div class="body"><p>Run the same area and category search twice. Match by Maps link and check unfamiliar addresses against the previous list.</p><p><code>business_name</code> <code>address</code> <code>google_maps_url</code></p>
+<p class="warn">First observed in a search does not mean newly opened. Confirm the opening date independently.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#google-maps-new-business-scraper">Try 3 sample rows</a>
+<a href="../actors/google-maps-new-business-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/google-maps-new-business-scraper">Open on Apify ↗</a></div></div></details>
+<details id="google-news-scraper" data-group="Research">
+<summary><span>Research</span> Google News media coverage</summary>
+<div class="body"><p>Use one brand query and a consistent market. Group headlines by destination URL before counting distinct stories.</p><p><code>title</code> <code>url</code> <code>published_at</code></p>
+<p class="warn">A publication date is not the date of the underlying event. Check the original publisher.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#google-news-scraper">Try 3 sample rows</a>
+<a href="../actors/google-news-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/google-news-scraper">Open on Apify ↗</a></div></div></details>
+<details id="reddit-user-scraper" data-group="Research">
+<summary><span>Research</span> Reddit posts versus replies</summary>
+<div class="body"><p>Use a public profile you are authorized to review. Split its activity by kind and compare score distributions within each group.</p><p><code>kind</code> <code>text</code> <code>score</code></p>
+<p class="warn">A link post can have no body. Keep it in the post count and leave it out of text analysis.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#reddit-user-scraper">Try 3 sample rows</a>
+<a href="../actors/reddit-user-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/reddit-user-scraper">Open on Apify ↗</a></div></div></details>
+<details id="reddit-posts-comments-scraper" data-group="Research">
+<summary><span>Research</span> Reddit product requests</summary>
+<div class="body"><p>Search for a product phrase. Split original posts from replies and mark the ones that actually ask for a solution.</p><p><code>text</code> <code>subreddit</code> <code>score</code></p>
+<p class="warn">A high score can reflect criticism. Read the conversation before treating it as demand.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#reddit-posts-comments-scraper">Try 3 sample rows</a>
+<a href="../actors/reddit-posts-comments-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/reddit-posts-comments-scraper">Open on Apify ↗</a></div></div></details>
+<details id="seek-jobstreet-jobs-scraper" data-group="Research">
+<summary><span>Research</span> SEEK and JobStreet vacancies</summary>
+<div class="body"><p>Search the same role in two cities. Compare company, role and location before adding a vacancy to your tracker.</p><p><code>title</code> <code>company</code> <code>location</code></p>
+<p class="warn">Similar titles can refer to different openings. Verify the original application before merging rows.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#seek-jobstreet-jobs-scraper">Try 3 sample rows</a>
+<a href="../actors/seek-jobstreet-jobs-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/seek-jobstreet-jobs-scraper">Open on Apify ↗</a></div></div></details>
+<details id="amazon-price-stock-tracker" data-group="Shopping">
+<summary><span>Shopping</span> Amazon price and availability</summary>
+<div class="body"><p>Save a snapshot of one product variation. Compare the next snapshot for the same pack size, currency and seller before recording a price move.</p><p><code>name</code> <code>price</code> <code>in_stock</code></p>
+<p class="warn">An unavailable offer can have no price. It is not a free product.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#amazon-price-stock-tracker">Try 3 sample rows</a>
+<a href="../actors/amazon-price-stock-tracker.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/amazon-price-stock-tracker">Open on Apify ↗</a></div></div></details>
+<details id="amazon-reviews-scraper" data-group="Shopping">
+<summary><span>Shopping</span> Amazon reviews by star rating</summary>
+<div class="body"><p>Start with one ASIN. Separate one and two star reviews, then group repeated complaints by theme. Keep the verified flag beside the text.</p><p><code>asin</code> <code>rating</code> <code>text</code> <code>verified</code></p>
+<p class="warn">Count ratings without written feedback separately. A verified purchase does not make a claim accurate.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#amazon-reviews-scraper">Try 3 sample rows</a>
+<a href="../actors/amazon-reviews-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/amazon-reviews-scraper">Open on Apify ↗</a></div></div></details>
+<details id="instagram-tiktok-profile-scraper" data-group="Social">
+<summary><span>Social</span> Instagram and TikTok profile comparison</summary>
+<div class="body"><p>Enter one public handle on each platform. Keep the platform and username together as the record key.</p><p><code>platform</code> <code>username</code> <code>followers</code></p>
+<p class="warn">Matching handles can belong to different creators. Check both accounts before combining their results.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#instagram-tiktok-profile-scraper">Try 3 sample rows</a>
+<a href="../actors/instagram-tiktok-profile-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/instagram-tiktok-profile-scraper">Open on Apify ↗</a></div></div></details>
+<details id="instagram-hashtag-scraper" data-group="Social">
+<summary><span>Social</span> Instagram hashtag engagement</summary>
+<div class="body"><p>Choose one hashtag. Compare comments per post for the same week, then reopen the posts behind each spike.</p><p><code>text</code> <code>likesCount</code> <code>commentsCount</code></p>
+<p class="warn">Exclude hidden like counts from the average. A blank like count could otherwise turn a popular post into a false zero.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#instagram-hashtag-scraper">Try 3 sample rows</a>
+<a href="../actors/instagram-hashtag-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/instagram-hashtag-scraper">Open on Apify ↗</a></div></div></details>
+<details id="instagram-profile-scraper" data-group="Social">
+<summary><span>Social</span> Instagram post format analysis</summary>
+<div class="body"><p>Choose a profile and a fixed time window. Group by format and compare the median comment count on posts of similar age.</p><p><code>published_at</code> <code>type</code> <code>commentsCount</code></p>
+<p class="warn">A reel and a photo can have different exposure. Comment count alone cannot establish reach.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#instagram-profile-scraper">Try 3 sample rows</a>
+<a href="../actors/instagram-profile-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/instagram-profile-scraper">Open on Apify ↗</a></div></div></details>
+<details id="truth-social-scraper" data-group="Social">
+<summary><span>Social</span> Truth Social response trends</summary>
+<div class="body"><p>Choose one public account and one week. Separate original posts and replies before comparing interaction counts.</p><p><code>text</code> <code>likes</code> <code>replies</code></p>
+<p class="warn">A shared post can lack original text. Inspect those rows separately before counting topics.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#truth-social-scraper">Try 3 sample rows</a>
+<a href="../actors/truth-social-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/truth-social-scraper">Open on Apify ↗</a></div></div></details>
+<details id="twitter-x-profile-scraper" data-group="Social">
+<summary><span>Social</span> X profile reply analysis</summary>
+<div class="body"><p>Start with one public handle and compare posts of similar age. Open the posts with the most replies to inspect the conversation.</p><p><code>text</code> <code>published_at</code> <code>replyCount</code></p>
+<p class="warn">A reply count is not a sentiment score. Leave posts with a missing count unranked.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#twitter-x-profile-scraper">Try 3 sample rows</a>
+<a href="../actors/twitter-x-profile-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/twitter-x-profile-scraper">Open on Apify ↗</a></div></div></details>
+<details id="tiktok-creator-search-scraper" data-group="Video">
+<summary><span>Video</span> TikTok creator shortlists</summary>
+<div class="body"><p>Pick one topic and compare creators by median recent views. Check the engagement rate against a similar audience size.</p><p><code>profile_url</code> <code>median_recent_views</code> <code>engagement_rate</code></p>
+<p class="warn">Recent performance can be skewed by a small sample. Inspect the profile before selecting a creator.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#tiktok-creator-search-scraper">Try 3 sample rows</a>
+<a href="../actors/tiktok-creator-search-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/tiktok-creator-search-scraper">Open on Apify ↗</a></div></div></details>
+<details id="tiktok-profile-scraper" data-group="Video">
+<summary><span>Video</span> TikTok profile video performance</summary>
+<div class="body"><p>Use one profile and compare comments per thousand views among videos of similar age. Inspect the top results by URL.</p><p><code>url</code> <code>views</code> <code>comments</code></p>
+<p class="warn">Leave out zero or missing views when dividing. The ratio measures interaction, not sales.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#tiktok-profile-scraper">Try 3 sample rows</a>
+<a href="../actors/tiktok-profile-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/tiktok-profile-scraper">Open on Apify ↗</a></div></div></details>
+<details id="youtube-channel-videos-scraper" data-group="Video">
+<summary><span>Video</span> YouTube channel video spreadsheet</summary>
+<div class="body"><p>Choose a channel. Keep one row per video URL and sort the titles by views within one upload period.</p><p><code>title</code> <code>view_count</code> <code>url</code></p>
+<p class="warn">Shorts and long videos have different viewing patterns. Compare each format separately.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#youtube-channel-videos-scraper">Try 3 sample rows</a>
+<a href="../actors/youtube-channel-videos-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/youtube-channel-videos-scraper">Open on Apify ↗</a></div></div></details>
+<details id="vigia-youtube-search-monitor" data-group="Video">
+<summary><span>Video</span> YouTube search monitoring</summary>
+<div class="body"><p>Save a topic search today. Match the next export by video URL and separate new appearances from view growth.</p><p><code>title</code> <code>viewCount</code> <code>url</code></p>
+<p class="warn">A new appearance in search can be an older upload. Verify the publication date before calling it new.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#vigia-youtube-search-monitor">Try 3 sample rows</a>
+<a href="../actors/vigia-youtube-search-monitor.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/vigia-youtube-search-monitor">Open on Apify ↗</a></div></div></details>
+<details id="youtube-transcript-scraper" data-group="Video">
+<summary><span>Video</span> YouTube subtitle quality checks</summary>
+<div class="body"><p>Use one video you can review. Check the language and word count, then compare the opening sentence with the audio before editing.</p><p><code>language</code> <code>word_count</code> <code>transcript</code></p>
+<p class="warn">Captions may be unavailable or auto-generated. A nonempty transcript does not guarantee accuracy.</p>
+<div class="row"><a class="cta" href="../read-results.html?demo=1#youtube-transcript-scraper">Try 3 sample rows</a>
+<a href="../actors/youtube-transcript-scraper.html#in-short">Pricing &amp; inputs</a>
+<a href="https://apify.com/om_kh/youtube-transcript-scraper">Open on Apify ↗</a></div></div></details>
+<p>Need another source? <a href="../result-guide.html">Browse all 102 result guides</a>.</p>
+</section>
+<section id="cost" class="sheet">
+<h2>Which export actually costs less to use?</h2>
+<p>Compare the same target, time window and result limit. Enter each final bill in USD including start and supplier charges. Only count unique rows you verified against the source and could actually use.</p>
+<p>Example only. A $0.10 run with 10 usable rows costs more per row than a $0.15 run with 30. Replace these numbers with your own. Calculations stay on this page.</p>
+<div class="grid"><fieldset><legend>Run A</legend><label>Total cost (USD)<input id="ausd" type="number" min="0" step="any" value="0.10"></label><label>Rows returned<input id="atotal" type="number" min="1" step="1" value="30"></label><label>Usable unique rows<input id="aok" type="number" min="0" step="1" value="10"></label><output id="aout"></output></fieldset><fieldset><legend>Run B</legend><label>Total cost (USD)<input id="busd" type="number" min="0" step="any" value="0.15"></label><label>Rows returned<input id="btotal" type="number" min="1" step="1" value="30"></label><label>Usable unique rows<input id="bok" type="number" min="0" step="1" value="30"></label><output id="bout"></output></fieldset></div>
+<output id="answer" aria-live="polite"></output>
+<p>A lower cost does not establish accuracy, speed or coverage. Check missing items and elapsed time before choosing. <a href="../compare-exports.html">Compare changes between two JSON files</a>.</p>
+</section>
+</main>
+<footer><a href="../measurement.html">Anonymous click counts</a><a href="../read-results.html">Review a local export</a><a href="../">Back to catalogue</a></footer>
+<script>
+const el=id=>document.getElementById(id), cards=Array.from(document.querySelectorAll('details'));
+function filter(){
+ const term=el('q').value.toLowerCase().trim(), group=el('group').value;
+ let count=0;
+ for(const d of cards){
+   d.hidden=!!((group && d.dataset.group!==group) || !d.textContent.toLowerCase().includes(term));
+   if(!d.hidden)count++;
+ }
+ el('status').textContent=count?count+(count===1?' workflow':' workflows'):'No match. Clear the filters or try all 102 result guides.';
+}
+el('controls').hidden=false;
+el('q').oninput=el('group').onchange=filter;
+el('clear').onclick=()=>{el('q').value=el('group').value='';filter();el('q').focus()};
+function jump(){
+ const d=el(location.hash.slice(1));
+ if(d?.tagName==='DETAILS'){el('q').value=el('group').value='';filter();d.open=true;d.scrollIntoView()}
+}
+window.addEventListener('hashchange',jump);jump();
+function calculate(){
+ const costs=['a','b'].map(id=>{
+  const [usd,total,ok]=['usd','total','ok'].map(k=>el(id+k).valueAsNumber);
+  const ready=Number.isFinite(usd)&&usd>=0&&Number.isSafeInteger(total)&&total>0&&Number.isSafeInteger(ok)&&ok>=0&&ok<=total;
+  const result=ready&&ok>0&&Number.isFinite(usd/ok)?usd/ok:null;
+  el(id+'out').textContent=!ready?'Check the amount and row counts.':result===null?'No usable cost estimate.':result.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:10})+' per usable row · '+(100*ok/total).toFixed(1)+'% usable';
+  return result;
+ });
+ const [a,b]=costs;
+ el('answer').textContent=costs.includes(null)?'Two valid samples with usable rows are needed.':
+ Math.abs(a-b)<=Number.EPSILON*Math.max(a,b)?'Same cost per usable row.':
+ 'Run '+(a<b?'A':'B')+' costs '+(100*(Math.abs(a-b)/Math.max(a,b))).toFixed(1)+'% less per usable row.';
+}
+document.querySelectorAll('fieldset input').forEach(i=>i.oninput=calculate);calculate();
+</script>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>
+</body>
+</html>

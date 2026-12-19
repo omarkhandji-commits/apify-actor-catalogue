@@ -61,6 +61,15 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 {% endif %}</div>
 <p class="hint">Open your JSON export in the reader to save rows with all key fields or review gaps separately. Errors remain visible.</p>
 </section>
+{% assign check = site.data.buyer_checks[slug] %}
+{% if check %}
+<section class="preview">
+<h2>{{ check.title | escape }}</h2>
+<p>{{ check.method | escape }}</p>
+<p><strong>Before you decide</strong> · {{ check.limit | escape }}</p>
+<div class="actions"><a href="../guides/choose-a-scraper.html#{{ slug }}">Related workflows</a><a href="../guides/choose-a-scraper.html#cost">Compare cost per usable row</a></div>
+</section>
+{% endif %}
 <article>
 {% assign sections = content | split: '<h2 ' %}
 {% for part in sections offset:1 %}<h2 {{ part }}{% endfor %}

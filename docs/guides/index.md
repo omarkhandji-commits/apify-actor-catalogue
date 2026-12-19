@@ -7,6 +7,8 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 
 # Guides
 
+**[Choose a scraper by task](choose-a-scraper.html)** · Try three fictional rows before a run. [Compare the cost per usable row](choose-a-scraper.html#cost) using your own bills.
+
 Short, answer-first guides. Each one shows the input, Python and cURL code, the output fields and the price.
 
 - [How do I get the transcript of a YouTube video with an API?](youtube-transcript-api-python.md) — Get the transcript of any YouTube video as text, timestamped segments, SRT, VTT or RAG chunks from Python, JavaScript or cURL. No YouTube API key.
