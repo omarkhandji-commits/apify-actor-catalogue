@@ -11,6 +11,10 @@ LinkedIn job search scraper by keywords and location, with LinkedIn's filters (d
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-jobs-scraper](https://apify.com/om_kh/linkedin-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## How to check your export
+
+Keep one row per `jobId` when combining searches. Use `jobUrl` to check the current listing and `applyUrl` when supplied. If `detailsError` is present, the job card may still be useful. Verify the location and closing status before applying.
+
 ## In short
 
 | | |

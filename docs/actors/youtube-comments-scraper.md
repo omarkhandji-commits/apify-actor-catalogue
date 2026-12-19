@@ -11,6 +11,10 @@ YouTube comments scraper with replies, for videos and playlists: up to 50,000 co
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-comments-scraper](https://apify.com/om_kh/youtube-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## How to check your export
+
+Count unique `commentId` values for each `videoId`. Match replies to their parent with `replyToCid`. If the parent is absent, keep the reply separate until you have the matching thread. After an interrupted export, merge by ID before counting comments.
+
 ## In short
 
 | | |

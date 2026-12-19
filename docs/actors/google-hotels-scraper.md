@@ -11,6 +11,10 @@ Google Hotels search scraper for any city and dates: nightly and total price, ab
 
 **Run it on Apify:** [https://apify.com/om_kh/google-hotels-scraper](https://apify.com/om_kh/google-hotels-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## How to check your export
+
+Compare the same `entityToken`, `checkInDate`, `checkOutDate`, guest count and `currency`. Use `pricePerNight` for one night and `totalPrice` for the stay when available. Check taxes and the booking link before comparing offers. An empty price is unknown.
+
 ## In short
 
 | | |

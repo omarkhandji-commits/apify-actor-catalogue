@@ -10,7 +10,12 @@ description: "Scrape 11st (11번가), a top South Korean marketplace: price in w
 Scrape 11st (11번가), a top South Korean marketplace: price in won, list price, discount, brand, seller, sales count, rating, delivery, sold-out and lowest-price flags. Search in Korean or English. No login. $0.90 per 1,000 products.
 
 **Run it on Apify:** [https://apify.com/om_kh/11st-korea-product-scraper](https://apify.com/om_kh/11st-korea-product-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
 [Check an existing JSON export](../read-results.html#11st-korea-product-scraper) in your browser. The original file stays unchanged.
+
+## How to check your export
+
+Compare `productId` within each `searchTerm` before counting offers. A missing `sellerName` means the listing did not identify the seller. Keep the product link for a manual check. If a search stops early, retry only the missing term and merge products by ID.
 
 ## In short
 
