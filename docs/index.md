@@ -2,6 +2,8 @@
 
 [Compare two JSON exports in your browser](compare-exports.html) · See new records and changed fields without uploading data.
 
+**[Check the results of all 102 Actors](result-guide.html)** · Choose a task, see the fields and check the limits before you run.
+
 **[Browse 30 practical examples](examples-by-need.md)** · Choose a question, check the fields and open an example or copy its input into Apify.
 
 Ready-to-run [Apify](https://apify.com) Actors for pulling and monitoring data that normally lives behind a browser: job boards, review sites, Google Maps, social platforms, YouTube, ad libraries, and e-commerce marketplaces. Check each guide for result prices, start fees, optional checks and any separate supplier costs.
