@@ -9,6 +9,18 @@ description: "Shortlist creators by topic, subscriber count and recent views. Ch
 
 A productivity app team needs channels with 10,000 to 100,000 subscribers. Start with the topic on YouTube. Compare recent median views and open a handful of videos to confirm the audience. For TikTok, use a separate search and compare creators within that platform.
 
+## Which channel would you review first?
+
+[Compare three fictional channels and download the CSV](../read-results.html?demo=1#youtube-creator-lead-finder). This opens a sample in your browser without starting a paid run.
+
+Suppose a launch needs channels with 10,000 to 100,000 subscribers, at least 8,000 median recent views and four uploads in the last 90 days. Choose **All original rows** to see the upload counts.
+
+- **Example Studio** has 38,200 subscribers, 8,400 median views and 14 uploads.
+- **Sample Desk** has 82,400 subscribers, 5,100 median views and 18 uploads.
+- **Demo Notes** has 17,600 subscribers, 9,600 median views and two uploads.
+
+Start with **Example Studio**. Sample Desk misses the views target. Demo Notes has only two uploads. These are example selection criteria. Use **Save visible columns as CSV** and check recent videos yourself before discussing a campaign. A matching row gives no evidence of willingness to collaborate.
+
 ## What to record
 
 [Compare two JSON exports](../compare-exports.html) in your browser. Use a unique field and keep the same search settings for both runs. Only matched rows can show a field change.

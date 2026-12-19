@@ -9,6 +9,14 @@ description: "Compare creative, formats and ad links by advertiser in LinkedInâ€
 
 A paid media team wants to know which messages a competitor has started testing in Germany. Start with one advertiser and keep the same country each week. Record the search date and compare each ad URL with the previous export.
 
+## Which LinkedIn ads should I check this week?
+
+[Compare three fictional ads and download the CSV](../read-results.html?demo=1#linkedin-ad-library-scraper). This opens a sample in your browser without starting a paid run.
+
+Choose **All original rows** and **Save visible columns as CSV**. The workshop ad asks for registrations. The video asks people to watch. The checklist asks for downloads. The checklist has no impression range. Keep that cell blank when reporting reach.
+
+For your own two exports, match rows by `adUrl`. Mark a new URL as *first seen in this sample*. A five-ad limit can hide an older ad. An impression range cannot tell you the budget, clicks or sales.
+
 ## What to record
 
 [Compare two JSON exports](../compare-exports.html) in your browser. Use a unique field and keep the same search settings for both runs. Only matched rows can show a field change.
