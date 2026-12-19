@@ -55,7 +55,7 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <p>{{ sample.note | escape }}</p>
 <div class="hint">Illustrative values · Fictional example</div>
 <dl>{% for item in sample.cells %}<div><dt>{{ item.label | escape }}</dt><dd>{{ item.value | escape }}</dd></div>{% endfor %}</dl>
-<div class="actions"><a href="../read-results.html?demo=1#{{ slug }}">Try the example</a><a href="../result-guide.html#{{ slug }}">Check export fields</a>
+<div class="actions"><a href="../read-results.html?demo=1#{{ slug }}">Compare 3 examples</a><a href="../result-guide.html#{{ slug }}">Check export fields</a>
 {% if slug == 'google-jobs-scraper' or slug == 'google-hotels-scraper' %}
 <a href="../guides/best-{{ slug }}.html">See the comparison &amp; five-result input</a>
 {% endif %}</div>
@@ -70,5 +70,5 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 {% endif %}
 </main>
 <footer><a href="../compare-exports.html">Compare two exports</a><a href="../authorized-inputs.html">Use your own data</a><a href="../index.html">Catalogue home</a></footer>
-</body>
+<footer style="padding:1rem;text-align:center"><small>Anonymous totals for demo views, sample downloads and clicks to Apify. No tracking cookies. <a href="/apify-actor-catalogue/measurement.html">How counting works</a></small></footer><script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script></body>
 </html>

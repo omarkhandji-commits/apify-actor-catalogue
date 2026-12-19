@@ -73,3 +73,6 @@ Yes, through the Apify API. It also works as an MCP tool: add `om_kh/google-jobs
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Google Jobs scraper gives the most usable data?", "acceptedAnswer": {"@type": "Answer", "text": "On 2026-10-17, for 'software engineer' in New York (30 jobs), the Google Jobs Scraper by om_kh returned 16 jobs with a salary as numbers and 23 with a posted date, at $2.50 per 1,000 jobs on a paid plan. johnvc's scraper returned no structured salary and no posted date, at $4.50 per 1,000 jobs."}}, {"@type": "Question", "name": "Does Google Jobs show salaries?", "acceptedAnswer": {"@type": "Answer", "text": "For some postings Google shows a salary tag. Others write the pay inside the description. In the test, 10 of 30 jobs had a Google salary tag and 6 more had the pay in their text."}}]}
 </script>
+
+<small>Anonymous totals for demo views, sample downloads and clicks to Apify. No tracking cookies. <a href="/apify-actor-catalogue/measurement.html">How counting works</a></small>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>

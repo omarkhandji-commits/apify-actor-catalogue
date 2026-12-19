@@ -2,7 +2,7 @@
 
 **[Check five jobs and their application links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-jobs-scraper.html)** · **[Compare five hotels for one stay](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-hotels-scraper.html)**
 
-[Sort your own JSON export](https://omarkhandji-commits.github.io/apify-actor-catalogue/read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Key results show readable dates and grouped counts. CSV exports keep dates and counts in their original format. Your file stays in the browser.
+[Sort your own JSON export](https://omarkhandji-commits.github.io/apify-actor-catalogue/read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Key results show readable dates and grouped counts. CSV exports keep dates and counts in their original format. Your file stays in the browser. Each of the 102 demos shows three fictional results for comparison. Open a demo and save its CSV without starting an Actor.
 
 **[Try a sample before running any of the 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/result-guide.html)** · Choose an Actor and select **Try example**. The examples use fictional values. Open your own export to check real results.
 
@@ -129,3 +129,5 @@ For programmatic access, see the code examples on each workflow page — minimal
 ## About
 
 Built and maintained by **[om_kh](https://apify.com/om_kh)** on Apify. Questions or bug reports: use the **Issues** tab on the relevant Actor's Apify Store page.
+
+[How counting works](https://omarkhandji-commits.github.io/apify-actor-catalogue/measurement.html) · Daily totals for views and clicks. Uploaded files stay in your browser.

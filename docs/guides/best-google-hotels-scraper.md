@@ -79,3 +79,6 @@ Yes, through the Apify API. It also works as an MCP tool: add `om_kh/google-hote
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Google Hotels scraper is the most reliable?", "acceptedAnswer": {"@type": "Answer", "text": "On 2026-10-17 the most-used Google Hotels Actor on the Apify Store had 67% of its runs succeed over 30 days, with 14,207 failed. All runs of the Google Hotels Scraper by om_kh succeeded, and a test on Paris, New York and Tokyo returned 90 of 90 hotels in 92 seconds with about 20 booking-site offers per hotel."}}, {"@type": "Question", "name": "Can I get prices from every booking site on Google Hotels?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With prices on, each hotel row lists one offer per booking site (Booking.com, Expedia, Agoda, the hotel's own site...), nightly and total, with the cheapest site marked. $0.80 per 1,000 hotels from 5 January 2027 (before: $4)."}}]}
 </script>
+
+<small>Anonymous totals for demo views, sample downloads and clicks to Apify. No tracking cookies. <a href="/apify-actor-catalogue/measurement.html">How counting works</a></small>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>

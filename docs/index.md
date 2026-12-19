@@ -2,7 +2,7 @@
 
 **[Check five jobs and their application links](guides/best-google-jobs-scraper.html)** · **[Compare five hotels for one stay](guides/best-google-hotels-scraper.html)**
 
-[Sort your own JSON export](read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Your file stays in the browser.
+[Sort your own JSON export](read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Your file stays in the browser. Each of the 102 demos shows three fictional results for comparison. Open a demo and save its CSV without starting an Actor.
 
 **[Try a sample before running any of the 102 Actors](result-guide.html)** · Choose an Actor and select **Try example**. The examples use fictional values. Open your own export to check real results.
 
@@ -120,3 +120,6 @@ Every Actor page on Apify has a **Try for free** button and a **Public Task** wi
 ---
 
 Built and maintained by **[om_kh](https://apify.com/om_kh)** on Apify. [Repository home](../README.md).
+
+<small>Anonymous totals for demo views, sample downloads and clicks to Apify. No tracking cookies. <a href="/apify-actor-catalogue/measurement.html">How counting works</a></small>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>

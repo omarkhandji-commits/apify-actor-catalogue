@@ -1,0 +1,12 @@
+---
+title: "How the catalogue counts visits"
+---
+[Catalogue home](index.md)
+
+# How the catalogue counts visits
+
+We count page openings on Actor pages, sample views and CSV downloads, and clicks to Apify on selected catalogue pages. A click tells us a link was used. Only Apify can report a run or revenue.
+
+The counter keeps a daily total for each Actor, page type and action. It sets no cookies and stores no visitor IDs. The browser sends the Actor name, page type and action without a referrer. Cloudflare processes the network request. The counter does not save IP addresses, file names, uploaded rows, search terms or contact details. GitHub hosts this site.
+
+Selecting a local file disables counting for the rest of that reader page session. Your JSON stays in your browser. Global Privacy Control and Do Not Track are respected. You can also block requests to the counter. The catalogue works without it.

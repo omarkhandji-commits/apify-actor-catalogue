@@ -96,3 +96,6 @@ $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 
 ## Before scaling up
 
 Check a few source links and compare the number of usable rows with the amount charged. Missing fields and incomplete results should be reviewed separately.
+
+<small>Anonymous totals for demo views, sample downloads and clicks to Apify. No tracking cookies. <a href="/apify-actor-catalogue/measurement.html">How counting works</a></small>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>
