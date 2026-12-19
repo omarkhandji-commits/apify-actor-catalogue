@@ -11,6 +11,27 @@ Find Instagram accounts related to a public seed profile. Compare category, foll
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-profile-lookalike-scraper](https://apify.com/om_kh/instagram-profile-lookalike-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Shortlist similar public creator accounts
+
+Use profile links and compare audience size and engagement. Similarity is a starting point for manual review.
+
+**Key results**
+
+**Username** (`username`) · **Followers** (`followers`) · **Engagement** (`engagement_rate`) · **URL** (`profile_url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`is_business`, `avg_comments_recent`, `bio`, `evidence`, `external_url`, `external_urls`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `following`, `full_name`, `instagram_id`, `is_private`, `last_post_at`
+- `median_recent_likes`, `posts_count`, `profile_pic_url`, `verified`
+
 ## Try this example
 
 **[Find similar Instagram creators from one seed](https://apify.com/om_kh/instagram-profile-lookalike-scraper/examples/find-similar-instagram-profiles)**

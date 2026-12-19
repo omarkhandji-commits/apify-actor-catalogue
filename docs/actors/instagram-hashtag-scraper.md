@@ -11,6 +11,31 @@ Compare Instagram campaign posts by hashtag. Review captions, likes, comments, p
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-hashtag-scraper](https://apify.com/om_kh/instagram-hashtag-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare posts using the same hashtag
+
+Compare publication date, comments and likes when visible. Hidden likes must not be counted as zero.
+
+**Key results**
+
+**Text** (`text`) · **Likes count** (`likesCount`) · **Comments count** (`commentsCount`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`paidPartnership`, `productType`, `published_at`, `type`, `displayUrl`, `hashtags`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `author`, `inputUrl`, `isPinned`, `ownerFullName`, `ownerId`
+- `score`, `shortCode`, `title`, `dimensionsHeight`, `dimensionsWidth`
+- `musicInfo_audio_id`, `musicInfo_should_mute_audio`, `musicInfo_song_name`, `musicInfo_uses_original_audio`, `videoDuration`
+- `videoPlayCount`, `videoUrl`, `sharesCount`, `musicInfo_artist_name`, `childPosts_count`
+- `childPosts_displayUrl`, `childPosts_id`, `fbLikeCount`, `fbPlayCount`, `locationId`
+- `locationName`
+
 ## Try this example
 
 **[Review posts from a hashtag campaign](https://apify.com/om_kh/instagram-hashtag-scraper/examples/monitor-brand-hashtag-for-new-posts)**

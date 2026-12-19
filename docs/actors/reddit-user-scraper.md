@@ -11,6 +11,35 @@ Review a public Reddit account's posts and optional comments by community, date 
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-user-scraper](https://apify.com/om_kh/reddit-user-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare a user's posts and comments
+
+Separate the content types before comparing scores. A link post may have an empty body.
+
+**Key results**
+
+**Post or comment** (`kind`) · **Text** (`text`) · **Score** (`score`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`author`, `buying_intent`, `lead_score`, `num_comments`, `published_at`, `sentiment_label`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `subreddit`, `title`, `age_hours`, `author_fullname`, `body_length`
+- `comments_per_hour`, `complaint`, `domain`, `gallery_count`, `has_media`
+- `is_deleted_or_removed`, `is_gallery`, `is_high_engagement`, `is_question`, `is_video`
+- `media_type`, `mentions_price`, `old_reddit_url`, `over_18`, `permalink`
+- `query`, `retrieved_at`, `score_per_hour`, `sentiment_confidence`, `sentiment_score`
+- `sentiment_score_normalized`, `served_by`, `subreddit_id`, `title_length`, `upvote_ratio`
+- `word_count`, `total_awards_received`, `comment_to_score_ratio`, `engagement_total`, `outbound_url_host`
+- `url_overridden_by_dest`, `is_self`, `subreddit_name_prefixed`, `flair`, `crosspost_parent_list_count`
+- `crosspost_parent_list_name`, `crosspost_parent_list_title`, `body_html`, `lead_reasons`, `content_category_confidence`
+- `content_category_label`, `content_category_match_type`, `content_category_path`, `preview_images_count`
+
 ## Try this example
 
 **[Review public contributions across subreddits](https://apify.com/om_kh/reddit-user-scraper/examples/vigia-reddit-user-monitor-quickstart)**

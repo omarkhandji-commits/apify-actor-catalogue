@@ -11,6 +11,29 @@ Find TikTok creators by niche. Compare median recent views, follower bands, enga
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-creator-search-scraper](https://apify.com/om_kh/tiktok-creator-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare creators on recent performance
+
+Use median views with audience size and posting cadence. A score cannot predict campaign results.
+
+**Key results**
+
+**URL** (`profile_url`) · **Median views** (`median_recent_views`) · **Engagement** (`engagement_rate`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`follower_band`, `nickname`, `qualification_score`, `posting_cadence_days`, `avatar_url`, `avg_comments_per_video`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `avg_likes_per_video`, `avg_shares_per_video`, `avg_views_per_video`, `evidence`, `followers`
+- `following`, `last_video_at`, `likes_total`, `matched_keywords`, `recent_videos`
+- `score_reasons`, `top_hashtags`, `top_video_url`, `username`, `verified`
+- `videos_count`, `videos_sampled`
+
 ## Try this example
 
 **[Shortlist cooking creators using recent views](https://apify.com/om_kh/tiktok-creator-search-scraper/examples/tiktok-creator-search-task)**

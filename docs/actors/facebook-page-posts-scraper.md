@@ -11,6 +11,33 @@ Compare Facebook page posts by shares, comments and engagement rate. Check publi
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-page-posts-scraper](https://apify.com/om_kh/facebook-page-posts-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Which posts were shared most often?
+
+Check the dates before sorting by engagement. Our Nike sample went up to September 2025, so check recency for your page before relying on a monitoring window.
+
+**Key results**
+
+**Published** (`published_at`) · **Text** (`text`) · **Shares count** (`sharesCount`) · **Engagement (%)** (`engagement_rate_pct`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`commentsCount`, `engagementRate`, `engagement_total`, `engagement_vs_page_median`, `isVideo`, `pageFollowers`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `pageTalkingAbout`, `reactionAngryCount`, `reactions_total`, `score`, `topReactionsCount`
+- `reactionHahaCount`, `reactionLoveCount`, `videoDurationSeconds`, `additionalPhotoCount`, `attachments_id`
+- `attachments_url`, `author`, `facebookId`, `feedbackId`, `isMarketplaceListing`
+- `isSharedFromAnotherPage`, `legacyId`, `media_id`, `media_url`, `pageAdLibrary_id`
+- `pageAdLibrary_is_business_page_active`, `pageCheckins`, `paidPartnership`, `photoCount`, `reactionCareCount`
+- `reactionLikeCount`, `timeSource`, `timestamp`, `topLevelUrl`, `user_profilePic`
+- `user_profileUrl`, `reactionSadCount`, `reactionWowCount`, `liveViewerCount`, `playableUrl`
+- `captionsUrl`
+
 ## Try this example
 
 **[Find the Facebook posts worth reviewing first](https://apify.com/om_kh/facebook-page-posts-scraper/examples/vigia-facebook-posts-monitor-quickstart)**

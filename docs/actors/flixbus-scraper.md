@@ -11,6 +11,29 @@ Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers.
 
 **Run it on Apify:** [https://apify.com/om_kh/flixbus-scraper](https://apify.com/om_kh/flixbus-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare the cheapest and fastest departures
+
+For one route and currency, sort by fare and check transfers and duration. Seats and fares can change before checkout.
+
+**Key results**
+
+**Route** (`route`) · **Departure** (`departure`) · **Minutes** (`durationMinutes`) · **Price** (`price`) · **Currency** (`currency`) · **Transfers** (`transfers`) · **Book** (`bookingUrl`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`arrival`, `fromStation`, `seatsAvailable`, `toStation`, `adults`, `amenities`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `bikeSlotsAvailable`, `bikes`, `capacity`, `cheapestOfTheDay`, `children`
+- `date`, `evidence`, `fromCity`, `legs`, `meansOfTransport`
+- `operators`, `originalPrice`, `priceWithFee`, `provider`, `rideStatus`
+- `toCity`, `transferType`, `tripId`, `type`, `seatsLeftAtPrice`
+
 ## Try this example
 
 **Compare the cheapest fare with the quickest direct trip**

@@ -11,6 +11,28 @@ Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and sa
 
 **Run it on Apify:** [https://apify.com/om_kh/seek-jobstreet-jobs-scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare roles across cities
+
+Check salary period and country before comparing pay. Some jobs list no salary range.
+
+**Key results**
+
+**Title** (`title`) · **Company** (`company`) · **Location** (`location`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`classification`, `country`, `postedAt`, `workType`, `salary`, `salaryMax`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `salaryMin`, `salaryPeriod`, `advertiserId`, `evidence`, `isFeatured`
+- `jobId`, `searchQuery`, `site`, `subClassification`, `teaser`
+- `totalMatches`, `workArrangement`, `companyLogo`, `bulletPoints`
+
 ## Try this example
 
 **[Compare data analyst job listings across markets](https://apify.com/om_kh/seek-jobstreet-jobs-scraper/examples/seek-jobstreet-jobs-scraper-data-analyst)**

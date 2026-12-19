@@ -11,6 +11,32 @@ Track public Truth Social posts by account. Separate original posts from ReTruth
 
 **Run it on Apify:** [https://apify.com/om_kh/truth-social-scraper](https://apify.com/om_kh/truth-social-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare audience response to public posts
+
+Separate original posts and reposts before comparing reactions. A media-only post can have no body text.
+
+**Key results**
+
+**Text** (`text`) · **Likes** (`likes`) · **Replies** (`replies`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`accountHandle`, `createdAt`, `isRetruth`, `retruths`, `mediaUrls`, `linkUrl`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `accountAvatar`, `accountCreatedAt`, `accountFollowers`, `accountFollowing`, `accountId`
+- `accountName`, `accountPostsCount`, `accountVerified`, `accountWebsite`, `contentHtml`
+- `downvotes`, `evidence`, `isPinned`, `isQuote`, `isReply`
+- `isSensitive`, `isSponsored`, `mediaCount`, `postId`, `upvotes`
+- `visibility`, `mediaPreviewUrls`, `mediaTypes`, `language`, `mentions`
+- `quoteId`, `retruthOf`, `videoDurationSeconds`, `linkImage`, `linkProvider`
+- `linkTitle`, `linkDescription`
+
 ## Try this example
 
 **[Separate original posts from ReTruths](https://apify.com/om_kh/truth-social-scraper/examples/truth-social-scraper-realdonaldtrump)**

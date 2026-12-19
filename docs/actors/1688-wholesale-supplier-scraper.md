@@ -11,6 +11,33 @@ Compare 1688 wholesale listings by minimum order, currency and supplier type. Re
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-wholesale-supplier-scraper](https://apify.com/om_kh/1688-wholesale-supplier-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check whether an order fits your budget
+
+Compare the minimum order with your target quantity. Check the listing before relying on a supplier classification or shipping quote.
+
+**Key results**
+
+**Title** (`title`) · **MOQ** (`min_order_qty`) · **URL** (`product_url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`currency`, `category_id`, `category_name`, `category_path`, `city`, `customization_supported`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `delivery_days`, `delivery_hours`, `description_images`, `description_url`, `dropship_enabled`
+- `evidence`, `free_sample`, `images`, `is_cross_border`, `is_out_of_stock`
+- `is_promoted`, `is_wholesale`, `offer_id`, `orders`, `price_max`
+- `price_min`, `price_tiers`, `price_type`, `province`, `repurchase_rate`
+- `return_rate`, `review_count`, `review_positive_rate`, `review_rating`, `search_keyword`
+- `service_labels`, `specs`, `stock`, `supplier`, `supports_mixed_wholesale`
+- `supports_sampling`, `tags`, `unit`, `unit_weight_kg`, `units_sold_recent`
+- `units_sold_text`
+
 ## Try this example
 
 **[Compare minimum orders for wholesale phone cases](https://apify.com/om_kh/1688-wholesale-supplier-scraper/examples/1688-wholesale-supplier-scraper-phone-case)**

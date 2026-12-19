@@ -11,6 +11,32 @@ Download available YouTube subtitles with timestamps, full text, SRT and VTT. Ch
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-transcript-scraper](https://apify.com/om_kh/youtube-transcript-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check subtitle coverage before editing
+
+Open the full export for caption text and timing. Check which tracks exist before choosing a subtitle format.
+
+**Key results**
+
+**Title** (`title`) · **Language** (`language`) · **Word Count** (`word_count`) · **Caption text** (`transcript_text`) · **Video** (`video_url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`channel`, `duration_seconds`, `allow_ratings`, `available_languages`, `caption_track_count`, `channel_handle`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `channel_id`, `channel_subscribers`, `channel_thumbnail_url`, `channel_url`, `channel_username`
+- `character_count`, `comment_count`, `description`, `duration_human`, `fetched_at`
+- `is_auto_generated`, `is_generated`, `is_live`, `is_private`, `is_translatable`
+- `language_name`, `like_count`, `playable_in_embed`, `published_at`, `segment_count`
+- `segments`, `selected_language`, `source`, `text`, `thumbnail`
+- `thumbnail_url`, `transcript`, `translation_languages`, `url`, `video_id`
+- `video_length_seconds`, `view_count`, `views`, `hashtags`, `keywords`
+
 ## Try this example
 
 **[Prepare a timed transcript for a video edit](https://apify.com/om_kh/youtube-transcript-scraper/examples/youtube-subtitles-single-video)**

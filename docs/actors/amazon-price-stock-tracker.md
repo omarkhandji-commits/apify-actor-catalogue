@@ -11,6 +11,20 @@ Track Shopify products and Amazon ASINs for stock changes and price drops. Compa
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-price-stock-tracker](https://apify.com/om_kh/amazon-price-stock-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Spot an Amazon price or stock change
+
+Check the product link, price and stock flag together. Keep the same marketplace and variant across observations.
+
+**Key results**
+
+**Name** (`name`) · **Price** (`price`) · **In stock** (`in_stock`) · **Source url** (`source_url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`change_type`, `source`, `why_it_matters`, `product_id`. Availability depends on the selected mode and source.
+
 ## Try this example
 
 **[Check a Shopify product for a restock](https://apify.com/om_kh/amazon-price-stock-tracker/examples/vigia-price-stock-delta-quickstart)**

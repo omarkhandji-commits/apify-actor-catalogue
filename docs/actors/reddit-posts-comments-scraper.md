@@ -11,6 +11,37 @@ Search Reddit for brand mentions and product requests. Compare posts and optiona
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-posts-comments-scraper](https://apify.com/om_kh/reddit-posts-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check whether a mention is a real product request
+
+Open the original discussion and read the context. A sentiment or intent label is not a sales lead by itself.
+
+**Key results**
+
+**Text** (`text`) · **Subreddit name** (`subreddit`) · **Score** (`score`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`author`, `buying_intent`, `kind`, `lead_score`, `published_at`, `sentiment_label`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `title`, `num_comments`, `age_hours`, `author_fullname`, `body_length`
+- `complaint`, `domain`, `has_media`, `is_deleted_or_removed`, `is_gallery`
+- `is_high_engagement`, `is_question`, `is_self`, `is_video`, `mentions_price`
+- `old_reddit_url`, `over_18`, `permalink`, `retrieved_at`, `score_per_hour`
+- `sentiment_confidence`, `sentiment_score`, `sentiment_score_normalized`, `served_by`, `spoiler`
+- `subreddit_id`, `title_length`, `word_count`, `gallery_count`, `subreddit_name_prefixed`
+- `total_awards_received`, `body_html`, `media_type`, `comments_per_hour`, `lead_reasons`
+- `content_category_confidence`, `content_category_label`, `content_category_match_type`, `content_category_path`, `flair`
+- `comment_to_score_ratio`, `engagement_total`, `url_overridden_by_dest`, `thumbnail`, `upvote_ratio`
+- `post_hint`, `outbound_url_host`, `crosspost_parent_list_name`, `crosspost_parent_list_title`, `gallery_images_url`
+- `media_assets_original_url`, `media_metadata_9l3ste0rw55i1_p_u`, `media_metadata_k9a9zzkuq55i1_e`, `media_metadata_k9a9zzkuq55i1_p_u`, `media_reddit_video_caption_url`
+- `media_reddit_video_hls_url`, `preview_video_preview_url`
+
 ## Try this example
 
 **[Separate product requests from Reddit mentions](https://apify.com/om_kh/reddit-posts-comments-scraper/examples/vigia-reddit-brand-monitor-quickstart)**

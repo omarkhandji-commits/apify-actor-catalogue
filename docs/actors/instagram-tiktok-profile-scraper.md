@@ -11,6 +11,39 @@ Build one table of Instagram, TikTok and YouTube profiles. Compare follower coun
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-tiktok-profile-scraper](https://apify.com/om_kh/instagram-tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare Instagram and TikTok profiles
+
+Keep platform and username together. Follower counts do not establish the same audience across platforms.
+
+**Key results**
+
+**Platform** (`platform`) · **Username** (`username`) · **Followers** (`followers`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`biography`, `externalUrl`, `followsCount`, `fullName`, `isBusinessAccount`, `posts_count`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `profilePicUrlHD`, `verified`, `accountAbout_available`, `accountType`, `bio`
+- `change_type`, `charged`, `contactDetailsChecked`, `dataSource`, `engagement_activeLast30Days`
+- `engagement_avgCaptionLength`, `engagement_avgComments`, `engagement_avgLikes`, `engagement_daysSinceLastPost`, `engagement_engagementPerPost`
+- `engagement_engagementRate`, `engagement_lastPostAt`, `engagement_medianComments`, `engagement_medianLikes`, `engagement_postsAnalysed`
+- `engagement_postsPerWeek`, `engagement_topPost_commentsCount`, `engagement_topPost_likesCount`, `engagement_topPost_shortCode`, `engagement_topPost_timestamp`
+- `engagement_topPost_url`, `engagement_videoSharePct`, `externalUrls_count`, `externalUrls_url`, `fbid`
+- `followersCount`, `highlightReelCount`, `id`, `inputUrl`, `isProfessionalAccount`
+- `latestPosts_count`, `latestPosts_ownerUsername`, `latestPosts_url`, `latest_post_id`, `limitedData`
+- `ok`, `postsCount`, `private`, `profilePicUrl`, `profile_id`
+- `recordType`, `scrapedAt`, `signals_bioLength`, `signals_contactEmailCount`, `signals_contactPhoneCount`
+- `signals_externalLinkCount`, `signals_followerTier`, `signals_followerToFollowingRatio`, `signals_followsPerPost`, `signals_hasBioLink`
+- `signals_hasContactInfo`, `videoStats_daysSinceLastVideo`, `videoStats_recentVideos`, `videoStats_videosWithViews`, `why_it_matters`
+- `engagement_topHashtags_count`, `engagement_topMentions_count`, `externalUrls_title`, `relatedProfiles_count`, `relatedProfiles_id`
+- `relatedProfiles_username`
+
 ## Try this example
 
 **[Compare public profiles across social networks](https://apify.com/om_kh/instagram-tiktok-profile-scraper/examples/vigia-social-growth-delta-quickstart)**

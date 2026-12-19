@@ -11,6 +11,29 @@ Track one advertiser in the LinkedIn Ad Library. Compare ads, calls to action an
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-ad-library-scraper](https://apify.com/om_kh/linkedin-ad-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check which creatives ran for an advertiser
+
+Use an exact advertiser match to reduce partner results. Compare dates and ad links. Geographic and impression data depend on disclosure rules.
+
+**Key results**
+
+**Advertiser** (`advertiser`) · **Text** (`text`) · **Start** (`startDate`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`adUrl`, `callToAction`, `endDate`, `format`, `headline`, `landingUrl`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `targetingLocations`, `totalImpressions`, `adId`, `advertiserLogo`, `advertiserUrl`
+- `creativeType`, `detailsIncluded`, `evidence`, `impressionsByCountry`, `impressionsMax`
+- `impressionsMin`, `paidBy`, `searchQuery`, `targetingLanguages`, `targetingParameters`
+- `videoUrl`, `imageUrls`
+
 ## Try this example
 
 **[Compare HubSpot ads in Germany](https://apify.com/om_kh/linkedin-ad-library-scraper/examples/linkedin-ad-library-scraper-crm)**

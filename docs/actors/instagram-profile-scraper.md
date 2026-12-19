@@ -11,6 +11,36 @@ Compare recent posts and Reels on a public Instagram profile. Review publishing 
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-profile-scraper](https://apify.com/om_kh/instagram-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare reels and regular posts
+
+Group by format before comparing interactions. A missing view count is not proof that a video had no views.
+
+**Key results**
+
+**Published** (`published_at`) · **Row type** (`type`) · **Comments count** (`commentsCount`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`displayUrl`, `isPinned`, `paidPartnership`, `productType`, `text`, `videoDuration`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `videoPlayCount`, `mentions`, `alt`, `author`, `dimensionsHeight`
+- `dimensionsWidth`, `firstComment`, `isCommentsDisabled`, `latestComments_count`, `latestComments_ownerUsername`
+- `latestComments_text`, `ownerFullName`, `ownerId`, `profile_accountType`, `profile_biography`
+- `profile_engagement_activeLast30Days`, `profile_engagement_avgComments`, `profile_engagement_avgLikes`, `profile_engagement_engagementRate`, `profile_engagement_lastPostAt`
+- `profile_engagement_medianLikes`, `profile_engagement_postsPerWeek`, `profile_externalUrl`, `profile_followersCount`, `profile_followsCount`
+- `profile_fullName`, `profile_highlightReelCount`, `profile_isBusinessAccount`, `profile_postsCount`, `profile_private`
+- `profile_profilePicUrlHD`, `profile_signals_followerTier`, `profile_signals_hasContactInfo`, `profile_verified`, `score`
+- `shortCode`, `title`, `coauthorProducers_count`, `coauthorProducers_full_name`, `coauthorProducers_username`
+- `taggedUsers_full_name`, `taggedUsers_username`, `childPosts_count`, `childPosts_ownerUsername`, `childPosts_url`
+- `audioUrl`, `musicInfo_audio_id`, `musicInfo_should_mute_audio`, `musicInfo_song_name`, `musicInfo_uses_original_audio`
+- `originalHeight`, `originalWidth`, `videoUrl`, `taggedUsers_count`
+
 ## Try this example
 
 **[Audit a public Instagram content calendar](https://apify.com/om_kh/instagram-profile-scraper/examples/vigia-instagram-profile-monitor-quickstart)**

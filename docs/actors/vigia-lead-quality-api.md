@@ -11,6 +11,20 @@ Check business email evidence on company websites. Review source pages, mail ser
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-lead-quality-api](https://apify.com/om_kh/vigia-lead-quality-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Review business contacts with supporting evidence
+
+Check the legal name and source behind a contact. A confidence score does not guarantee delivery.
+
+**Key results**
+
+**Legal Name** (`legal_name`) · **Business Contacts** (`business_contacts`) · **Confidence** (`confidence`) · **Website** (`website`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`evidence`, `entity_type`, `schema_version`. Availability depends on the selected mode and source.
+
 ## Try this example
 
 **[Verify public company contacts before CRM import](https://apify.com/om_kh/vigia-lead-quality-api/examples/vigia-lead-quality-api-quickstart)**

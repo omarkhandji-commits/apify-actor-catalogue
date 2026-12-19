@@ -11,6 +11,34 @@ Compare LinkedIn company size ranges, employee counts, industry, websites and re
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-company-scraper](https://apify.com/om_kh/linkedin-company-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Qualify a company before a CRM update
+
+Confirm the domain and look at both size measures. The stated range and profile employee count are different from verified payroll.
+
+**Key results**
+
+**Company name** (`companyName`) · **Website** (`website`) · **Company size** (`companySize`) · **Employee count** (`employeeCount`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`description`, `followerCount`, `foundedYear`, `headquarters`, `industry`, `latestPostDate`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `latestPostLikes`, `latestPostText`, `linkedinUrl`, `address_city`, `address_country`
+- `address_postalCode`, `address_region`, `address_street`, `affiliatedPages_count`, `affiliatedPages_name`
+- `affiliatedPages_url`, `bio`, `change_type`, `city`, `country`
+- `coverImageUrl`, `dataSource`, `followers`, `latestPostId`, `latestPostUrl`
+- `latestPosts_count`, `latestPosts_text`, `latestPosts_url`, `latest_post_id`, `locations_count`
+- `logoUrl`, `officeAddresses`, `organizationType`, `platform`, `postalCode`
+- `profile_id`, `recentPostUrls`, `region`, `searchInput`, `similarPages_count`
+- `similarPages_name`, `similarPages_url`, `street`, `tagline`, `universalName`
+- `username`, `why_it_matters`
+
 ## Try this example
 
 **[Check company size before adding a business to your CRM](https://apify.com/om_kh/linkedin-company-scraper/examples/vigia-linkedin-company-monitor-quickstart)**

@@ -11,6 +11,34 @@ Track local businesses newly seen in repeated Google Maps searches. Compare addr
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-new-business-scraper](https://apify.com/om_kh/google-maps-new-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check newly discovered local businesses
+
+Open the Maps link and compare against your earlier list. First discovery does not establish an opening date.
+
+**Key results**
+
+**Business** (`business_name`) · **Address** (`address`) · **Google Maps** (`google_maps_url`) · **Website** (`website`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`category`, `rating`, `review_count`, `phone`, `categories`, `categoryName`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `cid`, `city`, `claimThisBusiness`, `country`, `countryCode`
+- `fid`, `imageUrl`, `imagesCount`, `isAdvertisement`, `kgmid`
+- `language`, `latitude`, `location_lat`, `location_lng`, `longitude`
+- `permanentlyClosed`, `placeId`, `place_id`, `postalCode`, `rank`
+- `reviewsCount`, `reviewsDistribution_fiveStar`, `reviewsDistribution_fourStar`, `reviewsDistribution_oneStar`, `reviewsDistribution_threeStar`
+- `reviewsDistribution_twoStar`, `scrapedAt`, `searchPageUrl`, `searchString`, `state`
+- `street`, `temporarilyClosed`, `title`, `totalScore`, `url`
+- `additionalInfo_Accessibility_count`, `businessProfileId`, `neighborhood`, `openingHours_count`, `wasOpenAtScrapeTime`
+- `phoneUnformatted`
+
 ## Try this example
 
 **[Find businesses newly seen in your city search](https://apify.com/om_kh/google-maps-new-business-scraper/examples/vigia-maps-new-business-monitor-quickstart)**

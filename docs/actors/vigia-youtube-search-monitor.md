@@ -11,6 +11,29 @@ Find YouTube videos by keyword and compare channels, durations and view counts. 
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-youtube-search-monitor](https://apify.com/om_kh/vigia-youtube-search-monitor) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Build a video shortlist for one topic
+
+Check title, duration and views, then open the original video. Rankings can vary across searches.
+
+**Key results**
+
+**Title** (`title`) · **Views** (`viewCount`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`author`, `duration`, `publishedTimeText`, `thumbnailUrl`, `channelAvatarUrl`, `channelIsVerified`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `durationSeconds`, `extra_channelIsVerified`, `extra_hasCaptions`, `extra_is4K`, `extra_isLive`
+- `hasCaptions`, `is4K`, `isLive`, `published_at`, `scrapedAt`
+- `searchQuery`, `searchRank`, `text`, `type`, `videoId`
+- `channelHandle`, `channelId`, `channelUrl`, `badges`, `extra_badges`
+
 ## Try this example
 
 **[Compare videos covering the same search topic](https://apify.com/om_kh/vigia-youtube-search-monitor/examples/vigia-youtube-search-monitor-quickstart)**

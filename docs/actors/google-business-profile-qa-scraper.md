@@ -11,6 +11,26 @@ Find unanswered questions in available Google Business Profile data. Check the l
 
 **Run it on Apify:** [https://apify.com/om_kh/google-business-profile-qa-scraper](https://apify.com/om_kh/google-business-profile-qa-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Find questions a business could answer
+
+Check the place ID and read the original question. An empty result does not prove there are no questions on the profile.
+
+**Key results**
+
+**Place id** (`place_id`) · **Question text** (`question_text`) · **Answered** (`answered`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`askDate`, `signals`, `why_it_matters`, `actionable`, `answers_count`, `askedBy_name`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `askedBy_url`, `change_type`, `question`, `question_id`, `schema_version`
+
 ## Try this example
 
 **[Review unanswered questions by location](https://apify.com/om_kh/google-business-profile-qa-scraper/examples/vigia-gbp-qa-monitor-quickstart)**

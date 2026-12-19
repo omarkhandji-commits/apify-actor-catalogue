@@ -11,6 +11,31 @@ Find recurring complaints in Amazon product reviews. Group reviews by topic and 
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-reviews-scraper](https://apify.com/om_kh/amazon-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Find complaints behind a product rating
+
+Group ratings by ASIN and review text. A product's overall rating is different from the rating left by an individual reviewer.
+
+**Key results**
+
+**ASIN** (`asin`) · **Rating** (`rating`) · **Text** (`text`) · **Verified** (`verified`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`countRatings`, `countReviews`, `numberOfHelpful`, `productRating`, `productTitle`, `published_at`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `severity`, `topic`, `vine`, `why_it_matters`, `title`
+- `imageUrlList`, `actionable`, `author`, `change_type`, `currentPage`
+- `date`, `domainCode`, `profilePath`, `reviewId`, `reviewSummary_fiveStar_percentage`
+- `reviewSummary_fourStar_percentage`, `reviewSummary_oneStar_percentage`, `reviewSummary_threeStar_percentage`, `reviewSummary_twoStar_percentage`, `review_country`
+- `review_id`, `schema_version`, `sortStrategy`, `statusCode`, `statusMessage`
+- `userName`, `locale_country`, `locale_language`, `signals`, `videoUrlList`
+
 ## Try this example
 
 **[Triage product complaints on Amazon](https://apify.com/om_kh/amazon-reviews-scraper/examples/vigia-amazon-review-intelligence-quickstart)**

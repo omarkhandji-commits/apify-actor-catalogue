@@ -11,6 +11,35 @@ Review TikTok videos from a public profile. Compare views, shares and comments w
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-profile-scraper](https://apify.com/om_kh/tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Identify strong videos on one profile
+
+Compare views and comments on similar publication dates. Older videos have had more time to accumulate views.
+
+**Key results**
+
+**Open source** (`url`) · **Views** (`views`) · **Comments** (`comments`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`author`, `bookmarks`, `channel_bio`, `channel_id`, `channel_name`, `creator_engagement_rate_pct`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `creator_last_video_at`, `creator_videos_per_week`, `published_at`, `score`, `text`
+- `title`, `uploadedAt`, `shares`, `channel_avatar`, `channel_followers`
+- `channel_following`, `channel_likes`, `channel_links`, `channel_verified`, `channel_videos`
+- `creator_videos_analyzed`, `engagement_rate`, `hashtag_count`, `inputSource`, `isPinned`
+- `locationCreated`, `song_id`, `song_isCommerceMusic`, `song_isCopyrighted`, `song_original`
+- `song_title`, `video_cover`, `video_duration`, `video_height`, `video_ratio`
+- `video_url`, `video_width`, `song_duration`, `subtitle_languages`, `subtitle_urls`
+- `collabInfo_collaborators_name`, `collabInfo_collaborators_username`, `collabInfo_shouldDisplayTag`, `mentions`, `collabInfo_collaborators_count`
+- `channel_url`, `hashtags`, `song_cover`, `poi_address`, `poi_cityCode`
+- `poi_cityName`, `poi_latitude`, `poi_longitude`, `poi_poiName`, `poi_regionCode`
+
 ## Try this example
 
 **[Compare a creator's posting rhythm and video performance](https://apify.com/om_kh/tiktok-profile-scraper/examples/vigia-tiktok-profile-monitor-quickstart)**

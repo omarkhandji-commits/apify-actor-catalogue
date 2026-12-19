@@ -11,6 +11,26 @@ Search Google News by topic, location or date. Compare publisher domains, public
 
 **Run it on Apify:** [https://apify.com/om_kh/google-news-scraper](https://apify.com/om_kh/google-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Trace a headline back to the publisher
+
+Use the source domain and publication time to group coverage. Headlines alone cannot establish independent sources.
+
+**Key results**
+
+**Title** (`title`) · **Open source** (`url`) · **Published** (`published_at`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`author`, `country`, `headline`, `language`, `publishedTimestamp`, `queryType`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `resultRank`, `sourceUrl`, `text`, `sourceDomain`
+
 ## Try this example
 
 **[Build a publisher list for a news briefing](https://apify.com/om_kh/google-news-scraper/examples/google-news-single-topic-search)**

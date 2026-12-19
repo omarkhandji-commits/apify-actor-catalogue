@@ -11,6 +11,64 @@ Review an X account and its recent posts. Compare replies, reposts and views by 
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-profile-scraper](https://apify.com/om_kh/twitter-x-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare responses to posts from one account
+
+Keep replies, reposts and original posts distinct. Public counts can change after collection.
+
+**Key results**
+
+**Text** (`text`) · **Published** (`published_at`) · **Replies** (`replyCount`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`profile_engagement_rate_pct`, `profile_last_post_at`, `profile_posts_per_week`, `resultType`, `lang`, `quoteCount`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `retweetCount`, `score`, `viewCount`, `bookmarkCount`, `followers`
+- `following`, `isBlueVerified`, `location`, `statusesCount`, `verifiedType`
+- `author`, `lifetime_posts_per_week`, `profile_posts_analyzed`, `author_contactInfo_links_url`, `author_coverPicture`
+- `author_createdAt`, `author_description`, `author_favouritesCount`, `author_followers`, `author_following`
+- `author_hasGraduatedAccess`, `author_isBlueVerified`, `author_isTranslator`, `author_isVerified`, `author_location`
+- `author_mediaCount`, `author_possiblySensitive`, `author_profileImageShape`, `author_profilePicture`, `author_profilePictureOriginal`
+- `author_protected`, `author_statusesCount`, `author_superFollowEligible`, `author_url`, `author_verified`
+- `author_verifiedType`, `displayTextRange`, `edit_editTweetIds`, `edit_editableUntilMsecs`, `isNoteTweet`
+- `isPinned`, `isQuoteStatus`, `isReply`, `isRetweet`, `isTranslatable`
+- `possiblySensitive`, `type`, `viewState`, `author_id`, `media_displayUrl`
+- `media_url`, `media_count`, `entities_user_mentions_count`, `entities_user_mentions_name`, `author_contactInfo_links_count`
+- `card_bindingValues_card_url`, `card_bindingValues_description`, `card_bindingValues_domain`, `card_bindingValues_title`, `card_name`
+- `conversationId`, `entities_urls_url`, `inReplyToUserId`, `accountBasedInAccurate`, `accountBasedIn_level`
+- `accountBasedIn_observedAt`, `accountBasedIn_value`, `author_profileDescriptionLanguage`, `businessAccountAffiliatesCount`, `connectedVia`
+- `connectedViaAccurate`, `contactInfo_links_count`, `contactInfo_links_url`, `coverPicture`, `creatorSubscriptionsCount`
+- `entities_urls_count`, `favouritesCount`, `hasGraduatedAccess`, `hasHiddenSubscriptionsOnProfile`, `highlightsInfo_canHighlightTweets`
+- `highlightsInfo_highlightedTweets`, `identityVerification_isIdentityVerified`, `identityVerification_verifiedSinceMsec`, `isProfileTranslatable`, `isVerified`
+- `mediaCount`, `noteTweet_id`, `noteTweet_isExpandable`, `noteTweet_noteId`, `profileDescriptionLanguage`
+- `profileImageShape`, `profilePicture`, `profilePictureOriginal`, `profileSortEnabled`, `protected`
+- `quotedTweetId`, `quotedTweetPermalink_displayUrl`, `quotedTweetPermalink_expandedUrl`, `quotedTweetPermalink_url`, `quoted_tweet_author_coverPicture`
+- `quoted_tweet_author_createdAt`, `quoted_tweet_author_description`, `quoted_tweet_author_favouritesCount`, `quoted_tweet_author_followers`, `quoted_tweet_author_following`
+- `quoted_tweet_author_hasGraduatedAccess`, `quoted_tweet_author_id`, `quoted_tweet_author_isBlueVerified`, `quoted_tweet_author_isTranslator`, `quoted_tweet_author_isVerified`
+- `quoted_tweet_author_location`, `quoted_tweet_author_mediaCount`, `quoted_tweet_author_name`, `quoted_tweet_author_possiblySensitive`, `quoted_tweet_author_profilePicture`
+- `quoted_tweet_author_profilePictureOriginal`, `quoted_tweet_author_protected`, `quoted_tweet_author_statusesCount`, `quoted_tweet_author_superFollowEligible`, `quoted_tweet_author_url`
+- `quoted_tweet_author_username`, `quoted_tweet_author_verified`, `quoted_tweet_bookmarkCount`, `quoted_tweet_conversationId`, `quoted_tweet_createdAt`
+- `quoted_tweet_displayTextRange`, `quoted_tweet_edit_editTweetIds`, `quoted_tweet_edit_editableUntilMsecs`, `quoted_tweet_entities_user_mentions_count`, `quoted_tweet_entities_user_mentions_name`
+- `quoted_tweet_inReplyToUserId`, `quoted_tweet_inReplyToUsername`, `quoted_tweet_isNoteTweet`, `quoted_tweet_isPinned`, `quoted_tweet_isQuoteStatus`
+- `quoted_tweet_isReply`, `quoted_tweet_isRetweet`, `quoted_tweet_isTranslatable`, `quoted_tweet_likeCount`, `quoted_tweet_quoteCount`
+- `quoted_tweet_replyCount`, `quoted_tweet_retweetCount`, `quoted_tweet_text`, `quoted_tweet_type`, `quoted_tweet_url`
+- `quoted_tweet_viewCount`, `retweetedAt`, `retweeted_tweet_author_coverPicture`, `retweeted_tweet_author_createdAt`, `retweeted_tweet_author_description`
+- `retweeted_tweet_author_favouritesCount`, `retweeted_tweet_author_followers`, `retweeted_tweet_author_following`, `retweeted_tweet_author_hasGraduatedAccess`, `retweeted_tweet_author_id`
+- `retweeted_tweet_author_isBlueVerified`, `retweeted_tweet_author_isTranslator`, `retweeted_tweet_author_isVerified`, `retweeted_tweet_author_location`, `retweeted_tweet_author_mediaCount`
+- `retweeted_tweet_author_name`, `retweeted_tweet_author_possiblySensitive`, `retweeted_tweet_author_profilePicture`, `retweeted_tweet_author_profilePictureOriginal`, `retweeted_tweet_author_protected`
+- `retweeted_tweet_author_statusesCount`, `retweeted_tweet_author_superFollowEligible`, `retweeted_tweet_author_url`, `retweeted_tweet_author_username`, `retweeted_tweet_author_verified`
+- `retweeted_tweet_createdAt`, `retweeted_tweet_displayTextRange`, `retweeted_tweet_edit_editTweetIds`, `retweeted_tweet_edit_editableUntilMsecs`, `retweeted_tweet_id`
+- `retweeted_tweet_isNoteTweet`, `retweeted_tweet_isPinned`, `retweeted_tweet_isQuoteStatus`, `retweeted_tweet_isReply`, `retweeted_tweet_isRetweet`
+- `retweeted_tweet_isTranslatable`, `retweeted_tweet_media_displayUrl`, `retweeted_tweet_media_url`, `retweeted_tweet_possiblySensitive`, `retweeted_tweet_text`
+- `retweeted_tweet_type`, `retweeted_tweet_url`, `source`, `superFollowEligible`, `title`
+- `usernameChanges_count`, `verificationReason_entities_url`, `verificationReason_text`, `verified`
+
 ## Try this example
 
 **[Compare X posts by account and date](https://apify.com/om_kh/twitter-x-profile-scraper/examples/vigia-x-profile-monitor-quickstart)**

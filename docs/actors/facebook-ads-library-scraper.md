@@ -11,6 +11,33 @@ Search Meta Ad Library for Facebook and Instagram ads. Pair ad text with destina
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-ads-library-scraper](https://apify.com/om_kh/facebook-ads-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check where each ad sends a customer
+
+Read the creative beside its landing page. The full export can also contain the call to action and publisher platforms. Active status does not show campaign profitability.
+
+**Key results**
+
+**Page name** (`page_name`) · **Creative** (`creative`) · **Button text** (`snapshot_cta_text`) · **Landing url** (`landing_url`) · **Platforms** (`publisher_platform`) · **Active?** (`is_active`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`ad_archive_id`, `ad_id`, `contains_digital_created_media`, `contains_sensitive_content`, `has_user_reported`, `page_id`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `page_is_deleted`, `start_date`, `collation_count`, `collation_id`, `categories`
+- `change_type`, `creative_fingerprint`, `end_date`, `gated_type`, `impressions_with_index_impressions_index`
+- `is_aaa_eligible`, `long_running_creative`, `regional_regulation_data_finserv_is_deemed_finserv`, `regional_regulation_data_finserv_is_limited_delivery`, `regional_regulation_data_tw_anti_scam_is_limited_delivery`
+- `runs_seen`, `schema_version`, `snapshot_body_text`, `snapshot_caption`, `snapshot_cards_count`
+- `snapshot_cards_title`, `snapshot_cta_type`, `snapshot_display_format`, `snapshot_is_reshared`, `snapshot_link_url`
+- `snapshot_page_categories`, `snapshot_page_id`, `snapshot_page_is_deleted`, `snapshot_page_like_count`, `snapshot_page_name`
+- `snapshot_page_profile_picture_url`, `snapshot_page_profile_uri`, `snapshot_title`, `why_it_matters`, `snapshot_branded_content_page_id`
+- `snapshot_branded_content_page_is_deleted`, `snapshot_branded_content_page_name`, `snapshot_branded_content_page_profile_uri`, `snapshot_link_description`
+
 ## Try this example
 
 **[Check where a competitor's Facebook ad sends shoppers](https://apify.com/om_kh/facebook-ads-library-scraper/examples/vigia-ads-library-monitor-quickstart)**

@@ -11,6 +11,16 @@ Search X posts by keyword. Review buying signals and the reason for each match, 
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-search-scraper](https://apify.com/om_kh/twitter-x-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Read the original post before qualifying a lead
+
+Use text and URL together. Our short sample did not include a reliable posting date. Check the source before using a time filter.
+
+**Key results**
+
+**Text** (`text`) · **Replies** (`replyCount`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
 ## Try this example
 
 **[Spot requests for alternatives on X](https://apify.com/om_kh/twitter-x-search-scraper/examples/vigia-x-keyword-monitor-quickstart)**

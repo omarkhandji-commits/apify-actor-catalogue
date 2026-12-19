@@ -11,6 +11,46 @@ Find businesses by category and city on Google Maps. Review website coverage, ph
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-business-scraper](https://apify.com/om_kh/google-maps-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Build a directory that can be checked by hand
+
+Match a business name to its address and website. A public phone number does not verify who will answer.
+
+**Key results**
+
+**Title** (`title`) · **Address** (`address`) · **Rating** (`rating`) · **Website** (`website`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`imagesCount`, `permanently_closed`, `phone`, `placeId`, `plusCode`, `reviews_count`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `accessibilityOptions_wheelchairAccessibleEntrance`, `accessibilityOptions_wheelchairAccessibleParking`, `accessibilityOptions_wheelchairAccessibleRestroom`, `addressComponents_count`, `addressDescriptor_areas_count`
+- `addressDescriptor_areas_name`, `addressDescriptor_landmarks_count`, `addressDescriptor_landmarks_name`, `adrFormatAddress`, `amenities_count`
+- `amenities_name`, `area`, `businessStatus`, `businessType`, `categories`
+- `change_type`, `cid`, `city`, `countryCode`, `coverPhotoUrl`
+- `dataId`, `entranceLatitude`, `entranceLongitude`, `featuredReviews_count`, `featuredReviews_text`
+- `formattedAddress`, `googleCategoryId`, `googleMapsLinks_directionsUri`, `googleMapsLinks_photosUri`, `googleMapsLinks_placeUri`
+- `googleMapsLinks_reviewsUri`, `googleMapsLinks_writeAReviewUri`, `googleMapsTypeLabel`, `googleMapsUri`, `hoursStatus`
+- `hours_count`, `hours_fingerprint`, `iconBackgroundColor`, `iconMaskBaseUri`, `imageCategories`
+- `isAdvertisement`, `isClaimed`, `isOpenNow`, `isVerified`, `knowledgeGraphId`
+- `latitude`, `longitude`, `meta_scrapedAt`, `ownerId`, `ownerLink`
+- `ownerName`, `peopleAlsoSearch_Google_Inc`, `peopleAlsoSearch_Google_REVY`, `peopleAlsoSearch_Google_Sydney_One_Darling_Island`, `peopleAlsoSearch_buy_office_pyrmont`
+- `peopleAlsoSearch_count`, `peopleAlsoSearch_title`, `phone2`, `phoneIntl`, `phoneIntl2`
+- `photoTier`, `photos_count`, `photos_id`, `photos_url`, `placeTypes`
+- `place_id`, `postalCode`, `primaryType`, `primaryTypeDisplayName`, `profileImageUrl`
+- `pureServiceAreaBusiness`, `rank`, `regionHierarchy_count`, `reviewCount`, `reviewHighlights`
+- `reviewSnippets_count`, `reviewSnippets_text`, `reviewTopics_count`, `reviewsLink`, `reviewsPerRating`
+- `reviewsSummary`, `serviceOptions_onsiteServices`, `serviceOptions_restroom`, `serviceOptions_wheelchairAccessibleEntrance`, `serviceOptions_wheelchairAccessibleParking`
+- `serviceOptions_wheelchairAccessibleRestroom`, `shortAddress`, `state`, `street`, `streetViewPanoId`
+- `streetViewUrl`, `subDestinations_count`, `subDestinations_name`, `temporarily_closed`, `timezone`
+- `totalPhotoCount`, `utcOffsetMinutes`, `viewport_high_latitude`, `viewport_high_longitude`, `viewport_low_latitude`
+- `viewport_low_longitude`, `websiteDomain`, `why_it_matters`
+
 ## Try this example
 
 **[Build a local coffee shop directory](https://apify.com/om_kh/google-maps-business-scraper/examples/vigia-local-business-monitor-quickstart)**

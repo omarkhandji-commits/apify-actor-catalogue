@@ -11,6 +11,28 @@ Find YouTube creators by niche and subscriber range. Compare median recent views
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-creator-lead-finder](https://apify.com/om_kh/youtube-creator-lead-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Check creator fit before contacting anyone
+
+Compare subscriber count and recent median views. Unavailable channels are excluded from qualified results. A public contact is not guaranteed.
+
+**Key results**
+
+**Title** (`title`) · **Subscribers** (`subscriber_count`) · **Median views** (`median_recent_views`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`business_contact`, `channel_url`, `country`, `engagement_rate`, `qualification_score`, `social_links`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `channel_id`, `evidence`, `joined_at`, `last_video_at`, `posting_cadence_days`
+- `score_reasons`, `subscriber_band`, `total_views`, `video_count`, `videos_last_90d`
+- `website_links`
+
 ## Try this example
 
 **[Find mid-sized YouTube channels for an app launch](https://apify.com/om_kh/youtube-creator-lead-finder/examples/find-youtube-creators-by-niche)**

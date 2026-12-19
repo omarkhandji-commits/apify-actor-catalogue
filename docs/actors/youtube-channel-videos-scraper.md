@@ -11,6 +11,30 @@ Export YouTube videos, Shorts, live streams or playlists with views, likes and p
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-videos-scraper](https://apify.com/om_kh/youtube-channel-videos-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Compare videos within a playlist
+
+Check publication date before sorting by views. Playlist position and video popularity are different measures.
+
+**Key results**
+
+**Title** (`title`) · **Views** (`view_count`) · **Open source** (`url`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`channel`, `comment_count`, `like_count`, `published_at`, `change_type`, `channel_avatar_url`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `channel_banner_url`, `channel_country`, `channel_description`, `channel_handle`, `channel_id`
+- `channel_is_verified`, `channel_joined_at`, `channel_links`, `channel_subscribers`, `channel_title`
+- `channel_total_views`, `channel_url`, `channel_video_count`, `description`, `description_links`
+- `duration`, `duration_seconds`, `is_live_stream`, `is_short`, `like_count_rounded`
+- `position`, `thumbnail_url`, `type`, `video_id`, `why_it_matters`
+
 ## Try this example
 
 **[Export a channel's uploads for a content audit](https://apify.com/om_kh/youtube-channel-videos-scraper/examples/vigia-youtube-video-watch-quickstart)**
