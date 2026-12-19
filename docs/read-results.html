@@ -43,6 +43,7 @@ main,header>div{padding:14px}.panel{padding:14px}label,.flex>*{min-width:0;max-w
 <p id="summary"  aria-live="polite"></p><p id="statusline" class="hint"></p><div id="grid" tabindex="0"></div>
 <div id="pager" class="flex"><button id="prev">Previous</button><span id="position"></span><button id="next">Next</button></div>
 <p class="hint" id="note"></p><details><summary>How this reader handles missing information</summary>
+<p>Complete means that the checked fields contain usable values. It does not confirm accuracy. A nested object where a single value is expected needs review. Exact repeats in the current view are flagged and kept, so you can inspect them before removing anything.</p>
 <p>Key results format calendar dates, UTC times and large counts for reading. All original rows and CSV downloads keep the underlying values. The reader lists reported errors separately. HTTP 429 means the source applied a rate limit. An error row is not a successful result. A dash means the field is missing, unavailable or blank. Zero and false are kept. Source errors are listed separately. An empty match list is not a product. Rows can contain partial data. A visible value does not mean the source is up to date.</p><p>The CSV includes every page of the selected view. Values that look like spreadsheet formulas are quoted as text. The short view can recover named values from the source_data already in your export and add a reading note. Select the original view to see the unmodified file. The reader never edits your original file.</p></details></section></main>
 <script>
 'use strict';
@@ -148,6 +149,7 @@ function render(){
   if(typeof r[k]==='string'&&['[removed]','[deleted]'].includes(r[k].trim().toLowerCase()))return false;
   if(s.k==='shopee-product-detail-scraper'&&k==='price_verified')return r.price_verified===true;
   const v=k==='subreddit_name_prefixed'&&!has(r[k])?r.subreddit:val(r,k);
+  if(k!=='business_contacts' && v!==null && typeof v==='object')return false;
   return has(v)&&!['none','null','n/a','undefined','unknown','-','—'].includes(String(v).trim().toLowerCase())
  };
  let notice='';
@@ -159,6 +161,11 @@ function render(){
   notice=n+' of '+rows.length+(errors.length?' rows outside the error list':' rows')+' have all the values checked for this use. ';
   if(labels.length)notice+='Missing or unconfirmed in these rows — '+labels.join(', ')+'. ';
   notice+='Checked in the export — '+required.map(k=>heading(s,k)).join(', ')+'.';
+ }
+ if(short && rows.length>1){
+  const unique=new Set(rows.map(r=>JSON.stringify(r)));
+  const repeated=rows.length-unique.size;
+  if(repeated)notice+=' '+repeated+' exact repeat'+(repeated===1?'':'s')+' in this view. All rows kept for inspection.';
  }
  const chooser=get('coverage'), total=rows.length;
  const complete=required.length?rows.filter(r=>required.every(k=>usable(r,k))).length:0;
