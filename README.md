@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+[Use your own data in seven workflows](https://omarkhandji-commits.github.io/apify-actor-catalogue/authorized-inputs.html) · Prepare a small local sample for X, Reddit, TikTok or YouTube.
+
 **[Check the results of all 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/result-guide.html)** · Choose a task, see the fields and check the limits before you run.
 
 **[Browse 30 practical examples](https://omarkhandji-commits.github.io/apify-actor-catalogue/examples-by-need.html)** · Choose a question, check the fields and open an example or copy its input into Apify.

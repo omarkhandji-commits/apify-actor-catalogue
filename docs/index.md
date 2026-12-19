@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+[Use your own data in seven workflows](authorized-inputs.md) · Prepare a small local sample for X, Reddit, TikTok or YouTube.
+
 [Compare two JSON exports in your browser](compare-exports.html) · See new records and changed fields without uploading data.
 
 **[Check the results of all 102 Actors](result-guide.html)** · Choose a task, see the fields and check the limits before you run.
