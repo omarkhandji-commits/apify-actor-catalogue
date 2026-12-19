@@ -1,13 +1,13 @@
 ---
 title: "X Twitter User Profile Scraper - Posts, Followers, Views"
-description: "Review an X account and its posts. Compare replies, reposts and views on post rows. The profile summary is identified separately. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Export X (Twitter) profiles and posts by API. Check bios and followers in the profile summary. Compare likes, replies, reposts and views on post rows when available. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # X Twitter User Profile Scraper - Posts, Followers, Views
 
-Review an X account and its posts. Compare replies, reposts and views on post rows. The profile summary is identified separately. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Export X (Twitter) profiles and posts by API. Check bios and followers in the profile summary. Compare likes, replies, reposts and views on post rows when available. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-profile-scraper](https://apify.com/om_kh/twitter-x-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

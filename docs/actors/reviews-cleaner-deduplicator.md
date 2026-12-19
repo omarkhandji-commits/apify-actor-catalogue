@@ -1,15 +1,42 @@
 ---
 title: "Review Cleaner & Deduplicator - Fakes, Duplicates, Score"
-description: "Compare two review exports and keep one row per new review ID. See topic, severity, reply priority and a 0–3 score with reasons for manual review. The score is not proof of a fake. Bring your own data. $0.02 per paid alert plus $0.001 per run."
+description: "Deduplicate review exports by ID. Compare two lists and flag new reviews by topic, severity and reply priority. A 0–3 score gives reasons for manual review. Flags do not prove fraud. Bring your own data. $0.02 per paid alert plus $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Review Cleaner & Deduplicator - Fakes, Duplicates, Score
 
-Compare two review exports and keep one row per new review ID. See topic, severity, reply priority and a 0–3 score with reasons for manual review. The score is not proof of a fake. Bring your own data. $0.02 per paid alert plus $0.001 per run.
+Deduplicate review exports by ID. Compare two lists and flag new reviews by topic, severity and reply priority. A 0–3 score gives reasons for manual review. Flags do not prove fraud. Bring your own data. $0.02 per paid alert plus $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/reviews-cleaner-deduplicator](https://apify.com/om_kh/reviews-cleaner-deduplicator) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Why use Review Cleaner?
+
+A support team may receive the same review in several exports. Give each review a stable ID and the first copy is kept. Add yesterday's export to skip known IDs. Use the topic, severity and suggested reply to decide what needs attention first.
+
+A repeated phrase or link is a reason to look closer. Check the source before acting. The score cannot tell you whether a person or review is genuine. You supply the data. No website is scraped.
+
+## How many alerts are free?
+
+On the Free plan, the allowance per run is half the eligible alerts, rounded down, up to 10. Count eligible alerts after duplicate removal and comparison with previous reviews. The $0.001 start fee still applies. Each paid alert costs $0.02.
+
+| Eligible alerts | Free alerts | Paid alerts | Total including start |
+|---:|---:|---:|---:|
+| 0 | 0 | 0 | $0.001 |
+| 1 | 0 | 1 | $0.021 |
+| 4 | 2 | 2 | $0.041 |
+| 20 | 10 | 10 | $0.201 |
+| 24 | 10 | 14 | $0.281 |
+
+These examples assume all eligible alerts are delivered and the spending limit does not truncate the batch. A risk flag alone never creates an alert fee.
+
+## Run it every day
+
+1. Start with a small authorized export in `currentReviews`. Keep the same review IDs across days.
+2. For ongoing monitoring, use batch mode, turn on `monitorEnabled` and choose a stable `monitorId` for this feed. The first monitoring run establishes a baseline. Give unrelated feeds different IDs.
+3. Set your workflow to supply a fresh export each day. Apify can schedule the run, but a fixed input will keep comparing the same data. If your workflow already stores yesterday's export, you can instead pass it in `previousReviews` with monitoring off.
+4. Review the new rows and `RUN_SUMMARY.json`. Check the alert count and the budget before increasing the batch size.
 
 ## In short
 

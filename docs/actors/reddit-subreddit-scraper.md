@@ -1,13 +1,13 @@
 ---
 title: "Reddit Subreddit Posts Scraper - Upvotes, Comments, Media"
-description: "Review subreddit posts with community name, score, comments, links and optional replies. Link posts can have no body. Check buying-intent flags and their supporting text. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Track new Reddit posts by subreddit. Compare titles, authors, scores, links and comment counts. Read optional replies and check the evidence behind buying signals. Link posts can have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Subreddit Posts Scraper - Upvotes, Comments, Media
 
-Review subreddit posts with community name, score, comments, links and optional replies. Link posts can have no body. Check buying-intent flags and their supporting text. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Track new Reddit posts by subreddit. Compare titles, authors, scores, links and comment counts. Read optional replies and check the evidence behind buying signals. Link posts can have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-subreddit-scraper](https://apify.com/om_kh/reddit-subreddit-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

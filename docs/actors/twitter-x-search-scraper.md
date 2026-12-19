@@ -1,13 +1,13 @@
 ---
 title: "Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies"
-description: "Search X by keyword and review potential buying signals with the matching reason. Dates appear when supplied. A search can return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Search X (Twitter) by keyword. Review text, links, authors, dates where available and reasons for possible buying signals. No login or X API key. A search may return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies
 
-Search X by keyword and review potential buying signals with the matching reason. Dates appear when supplied. A search can return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Search X (Twitter) by keyword. Review text, links, authors, dates where available and reasons for possible buying signals. No login or X API key. A search may return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-search-scraper](https://apify.com/om_kh/twitter-x-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

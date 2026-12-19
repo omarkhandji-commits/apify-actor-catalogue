@@ -1,13 +1,13 @@
 ---
 title: "YouTube Search Scraper API - Videos, Views, $0.50/1K"
-description: "Find YouTube videos by keyword and compare channels, durations and view counts. Keep each video link for a topic brief or a repeat search. $0.50 per 1,000 videos + $0.001 per run."
+description: "Use the YouTube search scraper API to find videos, Shorts and live streams by keyword. Compare links, channels, views, dates and duration. Filter by upload date or length. No YouTube API key required. $0.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Search Scraper API - Videos, Views, $0.50/1K
 
-Find YouTube videos by keyword and compare channels, durations and view counts. Keep each video link for a topic brief or a repeat search. $0.50 per 1,000 videos + $0.001 per run.
+Use the YouTube search scraper API to find videos, Shorts and live streams by keyword. Compare links, channels, views, dates and duration. Filter by upload date or length. No YouTube API key required. $0.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-youtube-search-monitor](https://apify.com/om_kh/vigia-youtube-search-monitor) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

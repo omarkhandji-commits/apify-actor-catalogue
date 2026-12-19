@@ -1,13 +1,13 @@
 ---
 title: "Product Hunt Leaderboard Scraper - Daily Launches, Upvotes"
-description: "Explore Product Hunt launches by day or topic. Compare maker links, available rankings, vote counts and launch scores. Launch-day votes require a separate source field. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check."
+description: "Search Product Hunt launches by day or topic. Compare maker links, taglines, scores, votes and available rankings. Launch-day votes need a separate source field. Monitor mode tracks new launches. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Product Hunt Leaderboard Scraper - Daily Launches, Upvotes
 
-Explore Product Hunt launches by day or topic. Compare maker links, available rankings, vote counts and launch scores. Launch-day votes require a separate source field. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check.
+Search Product Hunt launches by day or topic. Compare maker links, taglines, scores, votes and available rankings. Launch-day votes need a separate source field. Monitor mode tracks new launches. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/product-hunt-scraper](https://apify.com/om_kh/product-hunt-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

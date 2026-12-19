@@ -1,13 +1,13 @@
 ---
 title: "JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU"
-description: "Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run."
+description: "Search SEEK, JobStreet and JobsDB for jobs by role and location. Compare company, salary period, work type and job links. Filter by radius or remote work and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU
 
-Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run.
+Search SEEK, JobStreet and JobsDB for jobs by role and location. Compare company, salary period, work type and job links. Filter by radius or remote work and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/seek-jobstreet-jobs-scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

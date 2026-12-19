@@ -1,13 +1,13 @@
 ---
 title: "New Business Leads - New Google Maps Listings by City"
-description: "Track local businesses newly seen in repeated Google Maps searches. Compare addresses, reviews and listing links by city and category before importing. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check."
+description: "Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # New Business Leads - New Google Maps Listings by City
 
-Track local businesses newly seen in repeated Google Maps searches. Compare addresses, reviews and listing links by city and category before importing. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check.
+Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-new-business-scraper](https://apify.com/om_kh/google-maps-new-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

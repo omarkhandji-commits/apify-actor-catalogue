@@ -1,13 +1,13 @@
 ---
 title: "Business Email Finder API - Verify, Score, Confidence"
-description: "Check business email evidence on company websites. Review source pages, mail server checks and confidence before accepting contacts into a CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run."
+description: "Find and verify business emails on company websites before updating your CRM. Compare source URLs, mail server checks and confidence scores. Delivery is not guaranteed. First 5 verified leads per run free, then $0.01 each. $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Business Email Finder API - Verify, Score, Confidence
 
-Check business email evidence on company websites. Review source pages, mail server checks and confidence before accepting contacts into a CRM. First 5 verified leads per run free, then $0.01 each. $0.001 per run.
+Find and verify business emails on company websites before updating your CRM. Compare source URLs, mail server checks and confidence scores. Delivery is not guaranteed. First 5 verified leads per run free, then $0.01 each. $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-lead-quality-api](https://apify.com/om_kh/vigia-lead-quality-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

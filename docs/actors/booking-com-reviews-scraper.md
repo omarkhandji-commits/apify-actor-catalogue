@@ -1,13 +1,13 @@
 ---
 title: "Booking.com Reviews Scraper - Score, Text, Guest Name"
-description: "Compare Booking.com guest ratings, stay details and written feedback. Positive and negative comments are separate and either may be absent. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check."
+description: "Use a hotel URL to export Booking.com reviews with guest ratings, stay dates and separate positive and negative comments when available. See which reviews need replies. Monitor mode tracks new reviews. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Booking.com Reviews Scraper - Score, Text, Guest Name
 
-Compare Booking.com guest ratings, stay details and written feedback. Positive and negative comments are separate and either may be absent. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check.
+Use a hotel URL to export Booking.com reviews with guest ratings, stay dates and separate positive and negative comments when available. See which reviews need replies. Monitor mode tracks new reviews. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/booking-com-reviews-scraper](https://apify.com/om_kh/booking-com-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

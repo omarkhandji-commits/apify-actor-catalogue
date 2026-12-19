@@ -1,13 +1,13 @@
 ---
 title: "Redfin Search Scraper - Homes for Sale, Prices, Photos"
-description: "Compare Redfin listings by asking price, size, price per square foot and area median. View city, ZIP and the street address when public. $0.40 per 1,000 homes + $0.001 per run."
+description: "Search Redfin homes for sale by city or ZIP. Compare beds, baths, square feet, asking price and price per square foot against the area median. Check photos, HOA fees and days on market where available. No login to Redfin. $0.40 per 1,000 homes + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Redfin Search Scraper - Homes for Sale, Prices, Photos
 
-Compare Redfin listings by asking price, size, price per square foot and area median. View city, ZIP and the street address when public. $0.40 per 1,000 homes + $0.001 per run.
+Search Redfin homes for sale by city or ZIP. Compare beds, baths, square feet, asking price and price per square foot against the area median. Check photos, HOA fees and days on market where available. No login to Redfin. $0.40 per 1,000 homes + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/redfin-scraper](https://apify.com/om_kh/redfin-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

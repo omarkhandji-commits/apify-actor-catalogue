@@ -1,13 +1,13 @@
 ---
 title: "LinkedIn Ads Library Scraper - Impressions, Targeting"
-description: "Track one advertiser in the LinkedIn Ad Library. Compare ads, calls to action and delivery dates. Open each ad and check reported impressions where available. $2 per 1,000 ads, no start fee."
+description: "Search LinkedIn Ad Library by keyword, advertiser or date. Compare ad text, headlines, calls to action, landing pages and run dates. Check images, video and reported impressions where available. No login to LinkedIn. $2 per 1,000 ads, no start fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # LinkedIn Ads Library Scraper - Impressions, Targeting
 
-Track one advertiser in the LinkedIn Ad Library. Compare ads, calls to action and delivery dates. Open each ad and check reported impressions where available. $2 per 1,000 ads, no start fee.
+Search LinkedIn Ad Library by keyword, advertiser or date. Compare ad text, headlines, calls to action, landing pages and run dates. Check images, video and reported impressions where available. No login to LinkedIn. $2 per 1,000 ads, no start fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-ad-library-scraper](https://apify.com/om_kh/linkedin-ad-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

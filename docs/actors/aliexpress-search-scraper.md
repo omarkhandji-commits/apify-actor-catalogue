@@ -1,13 +1,13 @@
 ---
 title: "AliExpress Scraper"
-description: "Compare AliExpress products by seller price, discount, rating and delivery. Units sold appear when disclosed. A missing sales count is not zero. $1.50 per 1,000 products + $0.001 per run."
+description: "Compare AliExpress product search results by seller price, list price, discount, rating and delivery estimate. Check product photos and shipping options. Units sold appear when disclosed. A missing count is not zero. $1.50 per 1,000 products + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # AliExpress Scraper
 
-Compare AliExpress products by seller price, discount, rating and delivery. Units sold appear when disclosed. A missing sales count is not zero. $1.50 per 1,000 products + $0.001 per run.
+Compare AliExpress product search results by seller price, list price, discount, rating and delivery estimate. Check product photos and shipping options. Units sold appear when disclosed. A missing count is not zero. $1.50 per 1,000 products + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/aliexpress-search-scraper](https://apify.com/om_kh/aliexpress-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

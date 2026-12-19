@@ -1,13 +1,13 @@
 ---
 title: "Instagram Profile Posts Scraper - Reels, Captions, Views"
-description: "Compare recent posts and Reels on a public Instagram profile. Review publishing dates, comments, video views and duration with a link to each post. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Export recent posts and Reels from a public Instagram profile with captions, dates and links. Compare comments, video views and duration when available. No login to Instagram. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram Profile Posts Scraper - Reels, Captions, Views
 
-Compare recent posts and Reels on a public Instagram profile. Review publishing dates, comments, video views and duration with a link to each post. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Export recent posts and Reels from a public Instagram profile with captions, dates and links. Compare comments, video views and duration when available. No login to Instagram. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-profile-scraper](https://apify.com/om_kh/instagram-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

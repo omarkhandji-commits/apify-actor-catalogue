@@ -1,13 +1,13 @@
 ---
 title: "FlixBus Scraper - Bus & Train Prices, Seats $1/1K"
-description: "Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers. Check stations, seats and booking links for your route. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee."
+description: "Compare FlixBus and FlixTrain fares across routes and dates. Check stations, departure and arrival times, transfers and duration. Filter for direct trips and review seats and booking links when available. No login. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # FlixBus Scraper - Bus & Train Prices, Seats $1/1K
 
-Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers. Check stations, seats and booking links for your route. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee.
+Compare FlixBus and FlixTrain fares across routes and dates. Check stations, departure and arrival times, transfers and duration. Filter for direct trips and review seats and booking links when available. No login. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/flixbus-scraper](https://apify.com/om_kh/flixbus-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

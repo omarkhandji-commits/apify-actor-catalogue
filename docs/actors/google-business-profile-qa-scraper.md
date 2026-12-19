@@ -1,13 +1,13 @@
 ---
 title: "Google Business Profile Q&A Scraper - Questions, Answers"
-description: "Find unanswered questions in available Google Business Profile data. Check the location, date and answer status before assigning a follow-up to a local team. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Find unanswered Google Business Profile questions by place. Export question text, dates and answer status by API. No login to Google. Monitor mode tracks new questions. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Business Profile Q&A Scraper - Questions, Answers
 
-Find unanswered questions in available Google Business Profile data. Check the location, date and answer status before assigning a follow-up to a local team. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Find unanswered Google Business Profile questions by place. Export question text, dates and answer status by API. No login to Google. Monitor mode tracks new questions. $0.50 per 1,000 unanswered questions + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-business-profile-qa-scraper](https://apify.com/om_kh/google-business-profile-qa-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

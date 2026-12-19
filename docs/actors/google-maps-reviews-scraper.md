@@ -1,13 +1,13 @@
 ---
 title: "Google Maps Reviews Scraper API - Rating, Text, Reviewer"
-description: "Collect Google Maps business ratings, dates, reviewers, owner replies and comments where available. Rating-only entries are marked. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check."
+description: "Use the Google Maps reviews scraper API to compare ratings, dates, reviewers, text and owner replies. Rating-only rows are marked. No login to Google. Monitor mode tracks new reviews. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Reviews Scraper API - Rating, Text, Reviewer
 
-Collect Google Maps business ratings, dates, reviewers, owner replies and comments where available. Rating-only entries are marked. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check.
+Use the Google Maps reviews scraper API to compare ratings, dates, reviewers, text and owner replies. Rating-only rows are marked. No login to Google. Monitor mode tracks new reviews. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-reviews-scraper](https://apify.com/om_kh/google-maps-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

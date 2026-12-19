@@ -1,13 +1,13 @@
 ---
 title: "Reddit User Scraper API - Posts, Comments, Upvotes, Flair"
-description: "Review public Reddit posts and optional comments for a user. Separate headlines, post bodies and discussion links by community. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Export a Reddit user's public posts and optional comments by username or URL. Compare titles, text, scores, dates and discussion links by subreddit. Link posts can lack text. No login to Reddit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit User Scraper API - Posts, Comments, Upvotes, Flair
 
-Review public Reddit posts and optional comments for a user. Separate headlines, post bodies and discussion links by community. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Export a Reddit user's public posts and optional comments by username or URL. Compare titles, text, scores, dates and discussion links by subreddit. Link posts can lack text. No login to Reddit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-user-scraper](https://apify.com/om_kh/reddit-user-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

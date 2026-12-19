@@ -1,13 +1,13 @@
 ---
 title: "LinkedIn Company Info Scraper - Employee Count, Size, HQ"
-description: "Compare LinkedIn company size ranges, employee counts, industry, websites and recent posts. Confirm the company before updating your CRM. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee."
+description: "Use the LinkedIn company scraper API to compare industry, headcount, size range, headquarters, followers and websites. Check recent posts when available. No login or LinkedIn cookies. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # LinkedIn Company Info Scraper - Employee Count, Size, HQ
 
-Compare LinkedIn company size ranges, employee counts, industry, websites and recent posts. Confirm the company before updating your CRM. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee.
+Use the LinkedIn company scraper API to compare industry, headcount, size range, headquarters, followers and websites. Check recent posts when available. No login or LinkedIn cookies. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-company-scraper](https://apify.com/om_kh/linkedin-company-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

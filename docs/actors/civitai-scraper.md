@@ -1,13 +1,13 @@
 ---
 title: "Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K"
-description: "Compare Civitai checkpoints and LoRAs by base model, file size, downloads and likes. Check licences and trigger words on the linked model page. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee."
+description: "Search Civitai models by keyword, creator or tag. Compare checkpoints, LoRAs and embeddings by base model, downloads, likes and file size. Check trigger words and licences on the linked model page. No login to Civitai. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K
 
-Compare Civitai checkpoints and LoRAs by base model, file size, downloads and likes. Check licences and trigger words on the linked model page. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee.
+Search Civitai models by keyword, creator or tag. Compare checkpoints, LoRAs and embeddings by base model, downloads, likes and file size. Check trigger words and licences on the linked model page. No login to Civitai. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/civitai-scraper](https://apify.com/om_kh/civitai-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

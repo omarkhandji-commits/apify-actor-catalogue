@@ -1,13 +1,13 @@
 ---
 title: "Craigslist Classifieds Scraper - Listings, Prices, Photos"
-description: "Search Craigslist by city, keyword or URL. Compare the posted price or the seller's wording, location and photos. Optional details can include description and contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run."
+description: "Search Craigslist classifieds by city, keyword or URL. Compare listing prices, photos and locations. Filter by price or condition. Optional details can include descriptions, attributes and public contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Craigslist Classifieds Scraper - Listings, Prices, Photos
 
-Search Craigslist by city, keyword or URL. Compare the posted price or the seller's wording, location and photos. Optional details can include description and contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run.
+Search Craigslist classifieds by city, keyword or URL. Compare listing prices, photos and locations. Filter by price or condition. Optional details can include descriptions, attributes and public contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/craigslist-scraper](https://apify.com/om_kh/craigslist-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

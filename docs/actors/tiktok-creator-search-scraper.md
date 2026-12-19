@@ -1,13 +1,13 @@
 ---
 title: "TikTok Influencer Search - Find Creators by Niche"
-description: "Find TikTok creators by niche. Compare median recent views, follower bands, engagement and posting frequency, then review the reasons behind each score. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply."
+description: "Find TikTok influencers by niche or username. Compare follower counts, median recent views, engagement and posting frequency. Review score reasons. No login to TikTok. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # TikTok Influencer Search - Find Creators by Niche
 
-Find TikTok creators by niche. Compare median recent views, follower bands, engagement and posting frequency, then review the reasons behind each score. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply.
+Find TikTok influencers by niche or username. Compare follower counts, median recent views, engagement and posting frequency. Review score reasons. No login to TikTok. $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Supplier fees apply.
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-creator-search-scraper](https://apify.com/om_kh/tiktok-creator-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
