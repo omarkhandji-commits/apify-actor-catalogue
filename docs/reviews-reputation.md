@@ -29,7 +29,7 @@ Plus one companion utility, not a source:
 
 | Actor | Purpose | Pricing |
 |---|---|---|
-| [Review Cleaner & Deduplicator](https://apify.com/om_kh/reviews-cleaner-deduplicator) | Feed it review data from anywhere; get back deduped rows + a "what's new" flag | $0.02 per review row delivered + $0.001 per run |
+| [Review Cleaner & Deduplicator](https://apify.com/om_kh/reviews-cleaner-deduplicator) | Keep new review IDs and inspect service alerts and review-risk reasons | $0.02 per paid actionable alert + $0.001 per run |
 
 ## Telling the siblings apart
 

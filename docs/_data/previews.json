@@ -1436,7 +1436,11 @@
       },
       {
         "label": "Topic",
-        "value": "Delivery"
+        "value": "shipping"
+      },
+      {
+        "label": "Review flags (0–3)",
+        "value": "0"
       }
     ]
   },
