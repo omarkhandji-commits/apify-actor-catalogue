@@ -9,6 +9,24 @@ description: "Which Google Hotels scraper works reliably and returns every booki
 
 *Written by the maker of the Google Hotels Scraper (om_kh). Store figures are public and anyone can check them.*
 
+## Compare five hotels for the same stay
+
+A low nightly rate is useful only when the dates, occupancy, currency and fees match. Start with one destination and two adults. In our October 17, 2026 comparison, both tools returned 90 properties. Our detailed search averaged about 20 offers per hotel and took 92 seconds. The other tool returned one rate per hotel in 24 seconds. Check the offers on the booking site before making a decision.
+
+[Try three fictional rows without a run](../read-results.html?demo=1#google-hotels-scraper) · [See the current terms and fields](../actors/google-hotels-scraper.md#in-short) · [Open Google Hotels on Apify](https://apify.com/om_kh/google-hotels-scraper)
+
+**Small test input**
+
+```json
+{"locations":["Lisbon"],"adults":2,"currency":"USD","maxHotelsPerLocation":5,"flexibleDates":1,"includePrices":false}
+```
+
+1. Add your check-in and check-out dates in the form. Confirm the dates on the results and check the price shown on Apify before starting. The first 20 properties are included per run. A $0.001 start fee applies.
+2. Export full JSON and [open it in the local reader](../read-results.html#google-hotels-scraper). Choose **All key fields present** for rows with a property name, nightly rate and currency. Save that selection as CSV. A blank rate is unknown.
+3. Check **Missing or unconfirmed fields** and **Reported errors** separately. For a comparison of booking sites, turn on `includePrices` and review the different rate before running.
+
+The figures below are dated comparisons. Rates, availability and Store reliability can change.
+
 ## Which Google Hotels scraper is the most reliable?
 
 On 2026-10-17, the most-used Google Hotels Actor on the Apify Store (zerobreak/google-hotels-scraper, 522 users a month) had **67% of its runs succeed** over the last 30 days: 28,281 of 42,495, with 14,207 failed. All runs of the **[Google Hotels Scraper (om_kh)](https://apify.com/om_kh/google-hotels-scraper)** succeeded over the same period. In a test that day it returned **90 of 90 hotels in 92 seconds**, with about **20 booking-site offers per hotel**.

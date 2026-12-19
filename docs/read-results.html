@@ -25,8 +25,10 @@ main,header>div{padding:14px}.panel{padding:14px}label,.flex>*{min-width:0;max-w
 #grid td div{min-width:0;max-width:100%;width:auto}
 } .flex>*{max-width:100%;min-width:0}label,select,input{min-width:0;max-width:100%}#actor,#file{width:100%}
 @media(max-width:900px){.flex>label{flex-basis:100%}}
+#quality{border:1px solid #c6ddd6;border-radius:12px;padding:14px;background:#f0f8f5;margin-top:18px}
+#coverage{width:100%;max-width:460px}#totals{font-weight:700;margin:8px 0 0}#quality .hint{margin:4px 0 0}
 </style></head><body><header><div><a href="result-guide.html">← Result guide</a><h1>Read your results</h1>
-<p>Choose an Actor and open its full JSON export. Your file stays in this tab. No account, upload or extra run is needed.</p></div></header>
+<p>Choose an Actor, open its full JSON export and save complete rows or rows to review. Your file stays in this tab. No account, upload or extra run is needed.</p></div></header>
 <main><section class="panel"><div class="flex"><label>1. Choose an Actor<select id="actor"></select></label><label>2. Open a JSON file<input type="file" accept="application/json,.json" id="file"></label></div>
 <div id="buttons" class="flex"><button id="demo">Try this Actor’s example</button><button id="clear">Clear file</button><a id="guide" href="result-guide.html">Check field definitions</a></div>
 <p class="hint">Use the complete JSON array from Apify, up to 20 MB. Other export formats may leave out details. For your privacy, only open trusted links in your file.</p><div id="message" role="status"></div></section>
@@ -34,7 +36,11 @@ main,header>div{padding:14px}.panel{padding:14px}label,.flex>*{min-width:0;max-w
 <div class="flex"><label>View<select id="mode"><option value="short">Key results</option><option value="errors">Reported errors</option><option value="raw">All original rows</option></select></label>
 <label>Filter by row type<select id="filter"></select></label>
 <button class="primary" id="download">Save visible columns as CSV</button></div>
-<p id="summary" aria-live="polite"></p><p id="statusline" class="hint"></p><div id="grid" tabindex="0"></div>
+<div id="quality"><label>Which results do you need?
+<select id="coverage"><option value="any">All results</option><option value="full">All key fields present</option><option value="gaps">Missing or unconfirmed fields</option></select></label>
+<p id="totals" aria-live="polite"></p>
+<p class="hint">Checks whether the selected fields are filled. Verify accuracy at the source. Reported errors stay in their own view.</p></div>
+<p id="summary"  aria-live="polite"></p><p id="statusline" class="hint"></p><div id="grid" tabindex="0"></div>
 <div id="pager" class="flex"><button id="prev">Previous</button><span id="position"></span><button id="next">Next</button></div>
 <p class="hint" id="note"></p><details><summary>How this reader handles missing information</summary>
 <p>The reader lists reported errors separately. HTTP 429 means the source applied a rate limit. An error row is not a successful result. A dash means the field is missing, unavailable or blank. Zero and false are kept. Source errors are listed separately. An empty match list is not a product. Rows can contain partial data. A visible value does not mean the source is up to date.</p><p>The CSV includes every page of the selected view. Values that look like spreadsheet formulas are quoted as text. The short view can recover named values from the source_data already in your export and add a reading note. Select the original view to see the unmodified file. The reader never edits your original file.</p></details></section></main>
@@ -49,6 +55,7 @@ const val=(r,k)=>Object.hasOwn(r,k)?r[k]:undefined;
 const fail=r=>['error','failed','failure'].includes(String(r.status).toLowerCase())||r.success===false||['error','errorMessage','errorCode','error_message'].some(k=>has(r[k])&&r[k]!==false);
 const text=v=>!has(v)?'':typeof v==='object'?JSON.stringify(v):String(v);
 const heading=(s,k)=>{
+ if(/^fieldsToReview_*$/.test(k))return 'Check these fields';
  let i=s.fields.indexOf(k);
  if(i>=0)return s.headings[i];
  const common=Object.assign(Object.create(null),{resultNote:'How to read this row',mediaUrls:'Media',priceText:'Seller terms',published_at:'Publication date',num_comments:'Comments',hasHiddenEmail:'Email hidden',buying_signal_reason:'Reason for signal',appId:'Application',appVersion:'Version',launchDayVotes:'Launch-day votes',timestamp:'Posting date',realInstalls:'Install count',developer:'Developer',subreddit:'Community',votesCount:'Total votes',launchDayScore:'Launch-day score'});return common[k]||k.replaceAll('_',' ').replace(/([a-z])([A-Z])/g,'$1 $2')
@@ -117,7 +124,7 @@ function resetType(base){
  for(const t of types.slice(0,120))filter.add(new Option(t,t));
  if(mode.value==='short'&&types.includes(selected().type))filter.value=selected().type
 }
-function changeView(){resetType(mode.value==='raw'?source:mode.value==='errors'?errors:clean);render()}
+function changeView(){get("coverage").value="any";resetType(mode.value==='raw'?source:mode.value==='errors'?errors:clean);render()}
 function render(){
  const s=selected(),short=mode.value==='short';
  let base=mode.value==='raw'?source:short?clean:errors;
@@ -135,10 +142,10 @@ function render(){
  if(short&&s.k==='substack-scraper'&&filter.value==='newsletter')fields=['name','authorName','subscribers','firstPostDate'];
  if(short&&s.transcript)fields=['title','language','word_count','transcript_text','text','transcript','video_url'].filter(k=>rows.some(r=>has(r[k])));
  if(short&&s.case)for(const k of [...s.also,'resultNote'])if(!fields.includes(k)&&rows.some(r=>has(r[k])))fields.push(k);
- page=0;get('summary').textContent=rows.length+' row(s) in this view · '+source.length+' original · '+errors.length+' with reported errors'+(empty?' · '+empty+' with no product list':'');
  const required=short&&(!s.type||filter.value===s.type)?s.check:[];
  const usable=(r,k)=>{
   if(k==='likesCount'&&r[k]<0)return false;
+  if(typeof r[k]==='string'&&['[removed]','[deleted]'].includes(r[k].trim().toLowerCase()))return false;
   if(s.k==='shopee-product-detail-scraper'&&k==='price_verified')return r.price_verified===true;
   const v=k==='subreddit_name_prefixed'&&!has(r[k])?r.subreddit:val(r,k);
   return has(v)&&!['none','null','n/a','undefined','unknown','-','—'].includes(String(v).trim().toLowerCase())
@@ -153,6 +160,26 @@ function render(){
   if(labels.length)notice+='Missing or unconfirmed in these rows — '+labels.join(', ')+'. ';
   notice+='Checked in the export — '+required.map(k=>heading(s,k)).join(', ')+'.';
  }
+ const chooser=get('coverage'), total=rows.length;
+ const complete=required.length?rows.filter(r=>required.every(k=>usable(r,k))).length:0;
+ get('quality').hidden=!required.length;
+ if(!required.length)chooser.value='any';
+ else {
+  get('totals').textContent=complete+' complete · '+(total-complete)+' to review · '+errors.length+' reported errors';
+  chooser.options[0].textContent='All results ('+total+')';
+  chooser.options[1].textContent='All key fields present ('+complete+')';
+  chooser.options[2].textContent='Missing or unconfirmed fields ('+(total-complete)+')';
+  if(chooser.value==='full')rows=rows.filter(r=>required.every(k=>usable(r,k)));
+  if(chooser.value==='gaps'){
+   let name='fieldsToReview';
+   while(rows.some(r=>Object.hasOwn(r,name)))name+='_';
+   rows=rows.filter(r=>required.some(k=>!usable(r,k))).map(r=>({...r,[name]:required.filter(k=>!usable(r,k)).map(k=>heading(s,k)).join(', ')}));
+   fields.unshift(name)
+  }
+  for(const k of required)if(!fields.includes(k))fields.push(k);
+ }
+ page=0;get('summary').textContent=rows.length+' row(s) in this view · '+source.length+' original · '+errors.length+' with reported errors'+(empty?' · '+empty+' with no product list':'');
+ if(!rows.length&&chooser.value!=='any')notice='No rows match this filter. '+notice;
  const limited=errors.filter(r=>/\bHTTP(?: Error)?[ :]+429\b/i.test(text(r.error))||Number(r.statusCode)===429).length;
  if(errors.length){
   const warning=errors.length+' of '+source.length+' source rows reported errors. ';
@@ -196,7 +223,7 @@ function csv(v){
 }
 get('download').onclick=()=>{
  const content=[fields.map(csv).join(','),...rows.map(row=>fields.map(k=>csv(val(row,k))).join(','))].join('\r\n');
- const a=node('a');a.download=(fiction?'fictional-example-':'')+actor.value+'-'+mode.value+'.csv';a.href=URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+ const a=node('a');a.download=(fiction?'fictional-example-':'')+actor.value+'-'+mode.value+(get('coverage').value==='any'?'':'-'+get('coverage').value)+'.csv';a.href=URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
 };
 get('file').onchange=async e=>{
  const file=e.target.files[0];reset();let n=version;
@@ -225,4 +252,4 @@ function useHash(){
 }
 useHash();window.onhashchange=useHash;
 get('demo').onclick=tryExample;
-get('clear').onclick=reset;mode.onchange=changeView;actor.onchange=()=>{const showing=fiction;if(showing)reset();history.replaceState(null,'','#'+actor.value);if(showing)tryExample();else compute()};filter.onchange=render;get('prev').onclick=()=>{page--;draw()};get('next').onclick=()=>{page++;draw()};</script></body></html>
+get('clear').onclick=reset;mode.onchange=changeView;actor.onchange=()=>{const showing=fiction;if(showing)reset();history.replaceState(null,'','#'+actor.value);if(showing)tryExample();else compute()};filter.onchange=()=>{get('coverage').value='any';render()};get('coverage').onchange=render;get('prev').onclick=()=>{page--;draw()};get('next').onclick=()=>{page++;draw()};</script></body></html>

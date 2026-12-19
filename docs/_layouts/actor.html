@@ -55,7 +55,11 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <p>{{ sample.note | escape }}</p>
 <div class="hint">Illustrative values · Fictional example</div>
 <dl>{% for item in sample.cells %}<div><dt>{{ item.label | escape }}</dt><dd>{{ item.value | escape }}</dd></div>{% endfor %}</dl>
-<div class="actions"><a href="../read-results.html?demo=1#{{ slug }}">Try the example</a><a href="../result-guide.html#{{ slug }}">Check export fields</a></div>
+<div class="actions"><a href="../read-results.html?demo=1#{{ slug }}">Try the example</a><a href="../result-guide.html#{{ slug }}">Check export fields</a>
+{% if slug == 'google-jobs-scraper' or slug == 'google-hotels-scraper' %}
+<a href="../guides/best-{{ slug }}.html">See the comparison &amp; five-result input</a>
+{% endif %}</div>
+<p class="hint">Open your JSON export in the reader to save rows with all key fields or review gaps separately. Errors remain visible.</p>
 </section>
 <article>
 {% assign sections = content | split: '<h2 ' %}

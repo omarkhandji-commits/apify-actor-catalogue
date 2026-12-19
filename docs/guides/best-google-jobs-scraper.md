@@ -9,6 +9,24 @@ description: "Which Google Jobs scraper returns the most usable job data? A date
 
 *Written by the maker of the Google Jobs Scraper (om_kh). Anyone can rerun the search below.*
 
+## Check five jobs before you collect a full list
+
+If you are hiring in one city, start with a small search. In the October 17, 2026 comparison below, both tools returned 30 application links. Only our sample included structured salaries, and the other tool was faster. Salary was present on 16 of our 30 rows. If salary is essential, check it separately from the link.
+
+[Try three fictional rows without a run](../read-results.html?demo=1#google-jobs-scraper) · [See the current terms and fields](../actors/google-jobs-scraper.md#in-short) · [Open Google Jobs on Apify](https://apify.com/om_kh/google-jobs-scraper)
+
+**Small test input**
+
+```json
+{"queries":["data analyst"],"locations":["Chicago"],"strictLocation":true,"maxJobsPerSearch":5}
+```
+
+1. Paste this JSON into the Actor input and check the price on Apify before starting. The free plan includes the first five jobs per run. The $2.50 comparison below is a historical paid-plan figure.
+2. Export full JSON and [open it in the local reader](../read-results.html#google-jobs-scraper). Choose **All key fields present** to keep rows with a job title, employer and application URL. Download that selection as CSV.
+3. Open each application link and check the location. The reader checks presence only. Use **Missing or unconfirmed fields** to review the rest and **Reported errors** for source failures.
+
+The dated comparison below is a snapshot. Search results, pricing, plan discounts and success rates can change.
+
 ## Which Google Jobs scraper gives the most usable data?
 
 On 2026-10-17 we ran "software engineer" in New York, NY, for 30 jobs, through two working scrapers. The **[Google Jobs Scraper (om_kh)](https://apify.com/om_kh/google-jobs-scraper)** returned **16 of 30 jobs with a salary as numbers** and **23 with a posted date**, for $2.50 per 1,000 jobs on a paid plan. **johnvc's Google Jobs Scraper** returned the same 30 jobs count with no structured salary and no posted date, for $4.50 per 1,000 jobs ($0.045 per page of 10). The Store's first result, epctex's scraper, had 0% of its runs succeed over the last 30 days.

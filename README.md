@@ -1,5 +1,9 @@
 # om_kh Apify Actor Catalogue
 
+**[Check five jobs and their application links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-jobs-scraper.html)** · **[Compare five hotels for one stay](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-hotels-scraper.html)**
+
+[Sort your own JSON export](https://omarkhandji-commits.github.io/apify-actor-catalogue/read-results.html) into rows with the key fields present and rows to review. Download each selection as a CSV. Check errors separately. Your file stays in the browser.
+
 **[Try a sample before running any of the 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/result-guide.html)** · Choose an Actor and select **Try example**. The examples use fictional values. Open your own export to check real results.
 
 [Use your own data in seven workflows](https://omarkhandji-commits.github.io/apify-actor-catalogue/authorized-inputs.html) · Prepare a small local sample for X, Reddit, TikTok or YouTube.
