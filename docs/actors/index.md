@@ -75,7 +75,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Reddit Subreddit Posts Scraper - Upvotes, Comments, Media](reddit-subreddit-scraper.md) — $0.75 per 1,000 posts, no start fee
 - [Reddit User Scraper API - Posts, Comments, Upvotes, Flair](reddit-user-scraper.md) — Our fee is $0.75 per 1,000 posts; the optional scheduled monitoring adds $0.005 per check (one-off runs never pay it)
 - [Redfin Search Scraper - Homes for Sale, Prices, Photos](redfin-scraper.md) — **$0.40 per 1,000 homes**, + $0.001 per run
-- [Review Cleaner & Deduplicator - Fakes, Duplicates, Score](reviews-cleaner-deduplicator.md) — $0.02 per review row delivered + $0.001 per run
+- [Review Cleaner & Deduplicator - Fakes, Duplicates, Score](reviews-cleaner-deduplicator.md) — $0.02 per paid alert + $0.001 per run
 - [Shopee Price Tracker - Variants, Seller, Price When Shown](shopee-product-detail-scraper.md) — $0.003 per product + $0.002 per priced SKU variant, + $0.001 per run
 - [Snapchat Profile Scraper - Subscribers, Bio, Spotlight](snapchat-profile-scraper.md) — $1.50 per 1,000 profiles, + $0.001 per Spotlight video if you ask for them, + $0.001 per run
 - [Stack Overflow Scraper - Questions, Answers, Vote Count](stack-overflow-scraper.md) — $2 per 1,000 questions + $0.001 per run
