@@ -10,6 +10,7 @@ description: "Scrape TikTok videos for any hashtag: caption, URL, views, comment
 Scrape TikTok videos for any hashtag: caption, URL, views, comments, shares, saves, duration and music, plus each creator's name, bio, total likes and verified badge, with a flag for hashtags taking off. Engagement rate per video. Monitor mode: new videos only. $5/1K videos, $0.25/1K from 16 Dec.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-tiktok-hashtag-monitor](https://apify.com/om_kh/vigia-tiktok-hashtag-monitor) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+[Check an existing JSON export](../read-results.html#vigia-tiktok-hashtag-monitor) in your browser. The original file stays unchanged.
 
 ## In short
 

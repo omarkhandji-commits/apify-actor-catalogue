@@ -1,15 +1,23 @@
 ---
 title: "Amazon Review Details Scraper - Ratings, Text, Verified"
-description: "Find recurring complaints in Amazon product reviews. Group reviews by topic and severity, then check ratings and verified purchase flags before responding. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check."
+description: "Group Amazon reviews by topic and severity. See stars, verified purchase flags and written feedback when available. Rating-only entries are marked. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Review Details Scraper - Ratings, Text, Verified
 
-Find recurring complaints in Amazon product reviews. Group reviews by topic and severity, then check ratings and verified purchase flags before responding. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check.
+Group Amazon reviews by topic and severity. See stars, verified purchase flags and written feedback when available. Rating-only entries are marked. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-reviews-scraper](https://apify.com/om_kh/amazon-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#amazon-reviews-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Use rating and verified for all available reviews. Only include entries with written feedback in a text analysis. A product title is not the review.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Find complaints behind a product rating
 

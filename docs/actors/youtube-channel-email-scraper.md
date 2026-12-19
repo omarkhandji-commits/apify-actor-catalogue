@@ -10,6 +10,7 @@ description: "YouTube business email scraper and extractor for influencer outrea
 YouTube business email scraper and extractor for influencer outreach: creator emails from the bio, website, link page, latest videos, Steam and podcast pages. MX-checked, disposable flagged, no login. Found on 23-61% of channels in our tests. $4/1K emails, $10 from 20 Dec 2026.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-email-scraper](https://apify.com/om_kh/youtube-channel-email-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+[Check an existing JSON export](../read-results.html#youtube-channel-email-scraper) in your browser. The original file stays unchanged.
 
 ## In short
 

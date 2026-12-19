@@ -1,15 +1,23 @@
 ---
 title: "Booking.com Reviews Scraper - Score, Text, Guest Name"
-description: "Booking.com reviews scraper for any hotel or stay. Give a hotel page URL, get guest reviews: score, text, guest name, stay date, plus topic, severity, needs-a-reply flag and a surge alert for suspicious review spikes. Monitor mode: new reviews only. $0.001 per review."
+description: "Compare Booking.com guest ratings, stay details and written feedback. Positive and negative comments are separate and either may be absent. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Booking.com Reviews Scraper - Score, Text, Guest Name
 
-Booking.com reviews scraper for any hotel or stay. Give a hotel page URL, get guest reviews: score, text, guest name, stay date, plus topic, severity, needs-a-reply flag and a surge alert for suspicious review spikes. Monitor mode: new reviews only. $0.001 per review.
+Compare Booking.com guest ratings, stay details and written feedback. Positive and negative comments are separate and either may be absent. $1 per 1,000 reviews + supplier fees. Monitoring adds $0.008 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/booking-com-reviews-scraper](https://apify.com/om_kh/booking-com-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#booking-com-reviews-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Keep likedText and dislikedText separate. A guest can leave only one side of a review. A missing negative comment does not imply a perfect rating.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 

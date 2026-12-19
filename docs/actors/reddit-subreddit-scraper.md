@@ -1,15 +1,23 @@
 ---
 title: "Reddit Subreddit Posts Scraper - Upvotes, Comments, Media"
-description: "Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Buying-intent flags with a lead score. Our fee $0.75 per 1,000 posts + supplier."
+description: "Review subreddit posts with community name, score, comments, links and optional replies. Link posts can have no body. Check buying-intent flags and their supporting text. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Subreddit Posts Scraper - Upvotes, Comments, Media
 
-Get the newest posts of any subreddit: title, text, link, author and flair, upvotes, upvote ratio, comment count, awards, images and video, plus optional comments and a spike signal for sudden activity. Buying-intent flags with a lead score. Our fee $0.75 per 1,000 posts + supplier.
+Review subreddit posts with community name, score, comments, links and optional replies. Link posts can have no body. Check buying-intent flags and their supporting text. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-subreddit-scraper](https://apify.com/om_kh/reddit-subreddit-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#reddit-subreddit-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+The community name appears in subreddit. The original subreddit_name_prefixed includes r/. Compare score and num_comments separately. The title is retained even if the body is empty.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 

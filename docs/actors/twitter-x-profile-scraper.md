@@ -1,15 +1,23 @@
 ---
 title: "X Twitter User Profile Scraper - Posts, Followers, Views"
-description: "Review an X account and its recent posts. Compare replies, reposts and views by publication date and keep the original links for an editorial review. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Review an X account and its posts. Compare replies, reposts and views on post rows. The profile summary is identified separately. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # X Twitter User Profile Scraper - Posts, Followers, Views
 
-Review an X account and its recent posts. Compare replies, reposts and views by publication date and keep the original links for an editorial review. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Review an X account and its posts. Compare replies, reposts and views on post rows. The profile summary is identified separately. $0.29 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-profile-scraper](https://apify.com/om_kh/twitter-x-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#twitter-x-profile-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Check resultType before calculating engagement. A profile summary is an account record. Only individual posts can have a replyCount.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Compare responses to posts from one account
 

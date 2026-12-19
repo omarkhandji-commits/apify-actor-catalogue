@@ -1,15 +1,23 @@
 ---
 title: "Instagram Hashtag Media Scraper - Images, Likes, Captions"
-description: "Compare Instagram campaign posts by hashtag. Review captions, likes, comments, publication dates and images. Keep the original post link for your report. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Compare Instagram hashtag posts by caption, visible likes, comments, dates and images. Hidden counts are flagged. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram Hashtag Media Scraper - Images, Likes, Captions
 
-Compare Instagram campaign posts by hashtag. Review captions, likes, comments, publication dates and images. Keep the original post link for your report. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Compare Instagram hashtag posts by caption, visible likes, comments, dates and images. Hidden counts are flagged. $1 per 1,000 posts + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-hashtag-scraper](https://apify.com/om_kh/instagram-hashtag-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#instagram-hashtag-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Compare likesCount with commentsCount. Both remain available when equal. Hidden likes do not count as zero. Use timestamp for the original publication date when supplied.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Compare posts using the same hashtag
 

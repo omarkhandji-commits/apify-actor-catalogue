@@ -1,15 +1,23 @@
 ---
 title: "Reddit Keyword Search Scraper - Posts, Comments, Upvotes"
-description: "Search Reddit for brand mentions and product requests. Compare posts and optional comments by community, sentiment and buying intent, with links for context. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check."
+description: "Find brand mentions on Reddit and compare community, comment count and signs of buying intent. Open the original discussion for link-only posts. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Keyword Search Scraper - Posts, Comments, Upvotes
 
-Search Reddit for brand mentions and product requests. Compare posts and optional comments by community, sentiment and buying intent, with links for context. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check.
+Find brand mentions on Reddit and compare community, comment count and signs of buying intent. Open the original discussion for link-only posts. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-posts-comments-scraper](https://apify.com/om_kh/reddit-posts-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#reddit-posts-comments-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Read title for the headline and text for the body. A linked article can have a headline without a body. The count num_comments can include replies outside this export.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Check whether a mention is a real product request
 

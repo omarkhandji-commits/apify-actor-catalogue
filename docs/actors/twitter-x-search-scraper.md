@@ -1,19 +1,27 @@
 ---
 title: "Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies"
-description: "Search X posts by keyword. Review buying signals and the reason for each match, then open the original post to separate requests for tools from discussion. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Search X by keyword and review potential buying signals with the matching reason. Dates appear when supplied. A search can return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Twitter Keyword Scraper & Monitor - X Posts, Likes, Replies
 
-Search X posts by keyword. Review buying signals and the reason for each match, then open the original post to separate requests for tools from discussion. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Search X by keyword and review potential buying signals with the matching reason. Dates appear when supplied. A search can return no matches. $0.32 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitter-x-search-scraper](https://apify.com/om_kh/twitter-x-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+[Check an existing JSON export](../read-results.html#twitter-x-search-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Check timestamp and published_at before filtering by day. A keyword search can return no posts. Supplied currentItems also receive rule-based buying signals. Supplied messages do not demonstrate live search coverage.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
+
 ## Read the original post before qualifying a lead
 
-Use text and URL together. Our short sample did not include a reliable posting date. Check the source before using a time filter.
+Use text and URL together. The three example posts were supplied without dates. A separate live query returned no posts. Check the source before using a time filter.
 
 **Key results**
 

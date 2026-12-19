@@ -1,15 +1,23 @@
 ---
 title: "AliExpress Scraper"
-description: "AliExpress product search scraper: search results with the seller's real price, not the new-shopper teaser: list price, discount, rating, units sold, photos, free shipping, delivery estimate, ads flagged. Tested: 0 teaser prices vs 19 of 48 for a rival. $1.50 per 1,000."
+description: "Compare AliExpress products by seller price, discount, rating and delivery. Units sold appear when disclosed. A missing sales count is not zero. $1.50 per 1,000 products + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # AliExpress Scraper
 
-AliExpress product search scraper: search results with the seller's real price, not the new-shopper teaser: list price, discount, rating, units sold, photos, free shipping, delivery estimate, ads flagged. Tested: 0 teaser prices vs 19 of 48 for a rival. $1.50 per 1,000.
+Compare AliExpress products by seller price, discount, rating and delivery. Units sold appear when disclosed. A missing sales count is not zero. $1.50 per 1,000 products + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/aliexpress-search-scraper](https://apify.com/om_kh/aliexpress-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#aliexpress-search-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Compare the same variant and destination. If the listing omits soldCount, the sales volume is unknown. A displayed zero is kept.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 
@@ -17,7 +25,7 @@ AliExpress product search scraper: search results with the seller's real price, 
 |---|---|
 | **You give** | Search words (`phone case`) or AliExpress search links |
 | **We do** | Read AliExpress search results, logged out, with your price, rating and order filters |
-| **You get** | One row per product (up to 3,000 per search): the seller's real price, list price, discount, rating, units sold, Choice flag, delivery estimate and badges, with ads flagged |
+| **You get** | One row per product (up to 3,000 per search): the seller's real price, list price, discount, rating, units sold when disclosed, Choice flag, delivery estimate and badges, with ads flagged |
 | **It costs** | $1.50 per 1,000 products, + $0.001 per run. The first 10 products of every run are free; searches with no product and AliExpress outages are not charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Open product pages, so there are no variants and no reviews |
 | **What others don't do** | Returns the seller's real price, not the new-shopper teaser price, and flags sponsored results, so the numbers match what a normal buyer pays. |

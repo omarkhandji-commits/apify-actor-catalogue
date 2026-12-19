@@ -1,15 +1,23 @@
 ---
 title: "Reddit User Scraper API - Posts, Comments, Upvotes, Flair"
-description: "Review a public Reddit account's posts and optional comments by community, date and discussion link. Separate original threads from replies for a content audit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
+description: "Review public Reddit posts and optional comments for a user. Separate headlines, post bodies and discussion links by community. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit User Scraper API - Posts, Comments, Upvotes, Flair
 
-Review a public Reddit account's posts and optional comments by community, date and discussion link. Separate original threads from replies for a content audit. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
+Review public Reddit posts and optional comments for a user. Separate headlines, post bodies and discussion links by community. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-user-scraper](https://apify.com/om_kh/reddit-user-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#reddit-user-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Check kind for the record type. Use title and url for link posts with no written body. A comment can have text without a headline.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Compare a user's posts and comments
 

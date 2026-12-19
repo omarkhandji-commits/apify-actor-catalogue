@@ -1,15 +1,23 @@
 ---
 title: "Craigslist Classifieds Scraper - Listings, Prices, Photos"
-description: "Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, $1.50 with details."
+description: "Search Craigslist by city, keyword or URL. Compare the posted price or the seller's wording, location and photos. Optional details can include description and contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Craigslist Classifieds Scraper - Listings, Prices, Photos
 
-Craigslist classifieds scraper by search or posting link, any city: title, price, GPS, photos; option: description, attributes, city/state/ZIP, emails and phones. Filters: keyword, price, condition, photo, today. Beyond the 360-result limit. $1 per 1,000 listings, $1.50 with details.
+Search Craigslist by city, keyword or URL. Compare the posted price or the seller's wording, location and photos. Optional details can include description and contacts. $1 per 1,000 listings, $1.50 with details, + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/craigslist-scraper](https://apify.com/om_kh/craigslist-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#craigslist-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Use price for numeric comparisons. Read priceText for terms such as requests for offers. A listing without a number is not necessarily free.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 

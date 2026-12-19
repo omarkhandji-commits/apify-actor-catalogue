@@ -1,15 +1,58 @@
 ---
 title: "Product Hunt Leaderboard Scraper - Daily Launches, Upvotes"
-description: "Product Hunt leaderboard scraper: launches for any day or topic: name, tagline, description, URL, launch-day upvotes, daily/weekly/monthly rank, makers and launch date. Pacific-time launch days; monitor mode returns new launches only. $7.50/1K launches, $1/1K from 16 Dec."
+description: "Explore Product Hunt launches by day or topic. Compare maker links, available rankings, vote counts and launch scores. Launch-day votes require a separate source field. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Product Hunt Leaderboard Scraper - Daily Launches, Upvotes
 
-Product Hunt leaderboard scraper: launches for any day or topic: name, tagline, description, URL, launch-day upvotes, daily/weekly/monthly rank, makers and launch date. Pacific-time launch days; monitor mode returns new launches only. $7.50/1K launches, $1/1K from 16 Dec.
+Explore Product Hunt launches by day or topic. Compare maker links, available rankings, vote counts and launch scores. Launch-day votes require a separate source field. $1 per 1,000 launches + $0.001 per run + supplier fees. Monitoring adds $0.006 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/product-hunt-scraper](https://apify.com/om_kh/product-hunt-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#product-hunt-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Read votesCount as the reported vote count. launchDayScore is a separate score. Only launchDayVotes identifies votes specifically on launch day. dailyRank, weeklyRank and monthlyRank are shown for periods supplied. No period is inferred from another.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
+
+## Compare launches on the same leaderboard
+
+Check the rank period before comparing. Launch-day votes did not appear in our sample. A general score is not a verified launch-day total.
+
+**Key results**
+
+**Title** (`title`) · **Tagline** (`tagline`) · **Daily rank** (`dailyRank`) · **Weekly rank** (`weeklyRank`) · **Product site** (`websiteUrl`)
+
+Open **Key results** for this short view. Use the other views or the JSON export for details. Blank values mean unavailable, not zero.
+
+**More in the full export**
+
+`addonsCount`, `cleanUrl`, `firstLaunch`, `followersCount`, `founderDetailedReviewsCount`, `isNoLongerOnline`. Availability depends on the selected mode and source.
+
+## Additional export fields by mode
+
+The following keys also appeared in our test. A different search or source may omit them.
+
+- `isTopProduct`, `latestLaunch_id`, `latestLaunch_isHunter`, `latestLaunch_isMaker`, `latestLaunch_launchState`
+- `latestLaunch_launchedThisWeek`, `launches_id`, `launches_name`, `logoUuid`, `media_id`
+- `postsCount`, `reviewsCount`, `reviewsRating`, `rowType`, `scrapedAt`
+- `searchContext_discoveryUrl`, `searchContext_leaderboardDate_year`, `slug`, `text`, `url`
+- `wasInYCombinator`, `categoriesCount`, `categories_id`, `categories_name`, `hunter_avatarUrl`
+- `hunter_headline`, `hunter_id`, `hunter_name`, `hunter_profileUrl`, `hunter_username`
+- `media_count`, `published_at`, `score`, `commentsCount`, `makersEnriched_name`
+- `makersEnriched_username`, `searchContext_resultPosition`, `searchContext_leaderboardDate_month`, `twitterUrl`, `launchDayScore`
+- `latestLaunch_primaryLinkUrl`, `latestLaunch_slug`, `linkedinUrl`, `firstPost_createdAt`, `firstPost_id`
+- `instagramUrl`, `iosUrl`, `latestLaunch_name`, `latestLaunch_tagline`, `proConTags_count`
+- `proConTags_id`, `proConTags_name`, `androidUrl`, `githubUrl`, `latestLaunch_thumbnailImageUuid`
+- `makersEnriched_count`, `categories_count`, `launches_count`, `angellistUrl`, `facebookUrl`
+- `latestLaunch_createdAt`, `mediumUrl`, `proConTags_AI_design_features`, `proConTags_AI_infrastructure`, `proConTags_Apple_Silicon`
+- `proConTags_CMS_features`, `proConTags_animation_capabilities`, `proConTags_closed_ecosystem`, `proConTags_complex_setup`, `proConTags_cost_effective_solutions`
+- `proConTags_easy_to_use`, `proConTags_ecosystem_connectivity`, `proConTags_high_pricing`, `proConTags_no_code_platform`, `proConTags_responsive_design`
+- `proConTags_seamless_integration`
 
 ## In short
 
@@ -17,8 +60,8 @@ Product Hunt leaderboard scraper: launches for any day or topic: name, tagline, 
 |---|---|
 | **You give** | A day or a topic on Product Hunt |
 | **We do** | Read the launches of that day or topic |
-| **You get** | One row per launch: name, tagline, description, link, launch-day upvotes, daily / weekly / monthly rank, makers and launch date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $7.50 per 1,000 launches today, $1 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.20 per check today, $0.006 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `logiover/product-hunt-daily-launches-scraper` that this robot runs for you, at its own price (about $3.50 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **You get** | One row per launch: name, tagline, description, link, launch-day votes only if supplied, daily / weekly / monthly rank, makers and launch date, plus every field the supplier returns (`source_data`) |
+| **It costs** | $1 per 1,000 launches + $0.001 per run. Optional scheduled monitoring: +$0.006 per check (one-off runs never pay it). Apify also bills the supplier used in your mode (`memo23/producthunt-scraper` for the daily board or `logiover/product-hunt-daily-launches-scraper` for a topic), at its own rate. The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Product Hunt or upvote |
 | **What others don't do** | Reads launches by day or by topic, using the Pacific-time launch day that Product Hunt uses. Monitor mode returns only new launches since your last run. |
 

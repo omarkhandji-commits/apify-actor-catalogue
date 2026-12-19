@@ -10,6 +10,7 @@ description: "Shopee products by URL: SKU variants, description, images, seller 
 Shopee products by URL: SKU variants, description, images, seller profile. Price only when Shopee shows it (price_verified flag): none on 4 of 4 tests on Dec 1, 2026; our fee is not charged on rows without a price. Our fee $3 per 1,000 products + supplier (~$4.20).
 
 **Run it on Apify:** [https://apify.com/om_kh/shopee-product-detail-scraper](https://apify.com/om_kh/shopee-product-detail-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+[Check an existing JSON export](../read-results.html#shopee-product-detail-scraper) in your browser. The original file stays unchanged.
 
 ## In short
 

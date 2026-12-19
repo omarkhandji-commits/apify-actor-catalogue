@@ -1,15 +1,23 @@
 ---
 title: "Truth Social Scraper API - Posts, Likes, ReTruths"
-description: "Track public Truth Social posts by account. Separate original posts from ReTruths and compare dates, replies and shared links for a research timeline. $3 per 1,000 posts + $0.001 per run."
+description: "Track original Truth Social posts and ReTruths. Compare dates, replies and links. Posts without a caption can still include photos or videos. $3 per 1,000 posts + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Truth Social Scraper API - Posts, Likes, ReTruths
 
-Track public Truth Social posts by account. Separate original posts from ReTruths and compare dates, replies and shared links for a research timeline. $3 per 1,000 posts + $0.001 per run.
+Track original Truth Social posts and ReTruths. Compare dates, replies and links. Posts without a caption can still include photos or videos. $3 per 1,000 posts + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/truth-social-scraper](https://apify.com/om_kh/truth-social-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#truth-social-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Open mediaUrls for posts without captions. A photo or video may be the entire post. No caption is invented from a filename or an image.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## Compare audience response to public posts
 

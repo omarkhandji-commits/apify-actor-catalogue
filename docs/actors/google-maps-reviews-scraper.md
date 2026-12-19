@@ -1,15 +1,23 @@
 ---
 title: "Google Maps Reviews Scraper API - Rating, Text, Reviewer"
-description: "Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Each review gets a topic, severity and needs-a-reply flag, plus surge alerts; monitor mode returns only new reviews. No login or API key. $0.0003 per review."
+description: "Collect Google Maps business ratings, dates, reviewers, owner replies and comments where available. Rating-only entries are marked. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Reviews Scraper API - Rating, Text, Reviewer
 
-Google Maps reviews scraper API: bulk-download reviews for any business or place: rating, text, reviewer, owner response and date. Each review gets a topic, severity and needs-a-reply flag, plus surge alerts; monitor mode returns only new reviews. No login or API key. $0.0003 per review.
+Collect Google Maps business ratings, dates, reviewers, owner replies and comments where available. Rating-only entries are marked. $0.30 per 1,000 reviews + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-reviews-scraper](https://apify.com/om_kh/google-maps-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#google-maps-reviews-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Count stars for ratings and text for written opinions. Reviewers can leave stars without writing a comment. Keep owner replies separate from guest reviews.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 

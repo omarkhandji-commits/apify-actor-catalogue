@@ -16,7 +16,7 @@ Reviews live scattered across a dozen platforms — Google, Yelp, Trustpilot, G2
 
 | Actor | Source | Pricing |
 |---|---|---|
-| [Google Maps Reviews Scraper](https://apify.com/om_kh/google-maps-reviews-scraper) | Google Maps listings | $0.30 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.80) |
+| [Google Maps Reviews Scraper](https://apify.com/om_kh/google-maps-reviews-scraper) | Google Maps listings | $0.30 per 1,000 reviews, no start fee |
 | [Yelp Reviews Scraper](https://apify.com/om_kh/yelp-reviews-scraper) | Yelp business pages | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60) |
 | [Trustpilot Reviews Scraper](https://apify.com/om_kh/trustpilot-reviews-scraper) | Trustpilot company pages | $0.25 per 1,000 reviews, no start fee (lowered on 21 November 2026 from $0.60) |
 | [G2 Software Reviews Scraper](https://apify.com/om_kh/g2-reviews-scraper) | G2 product pages (B2B software) | $1 per 1,000 reviews + $0.001 per run |

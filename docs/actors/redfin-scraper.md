@@ -1,15 +1,23 @@
 ---
 title: "Redfin Search Scraper - Homes for Sale, Prices, Photos"
-description: "Redfin search scraper: every home for sale in a city, county or neighborhood: price, beds, baths, sq ft, price per sq ft vs the area median, HOA, days on market, open houses, features, agent, GPS and photos. Price, size, ZIP and keyword filters. No login. $0.40 per 1,000 homes."
+description: "Compare Redfin listings by asking price, size, price per square foot and area median. View city, ZIP and the street address when public. $0.40 per 1,000 homes + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Redfin Search Scraper - Homes for Sale, Prices, Photos
 
-Redfin search scraper: every home for sale in a city, county or neighborhood: price, beds, baths, sq ft, price per sq ft vs the area median, HOA, days on market, open houses, features, agent, GPS and photos. Price, size, ZIP and keyword filters. No login. $0.40 per 1,000 homes.
+Compare Redfin listings by asking price, size, price per square foot and area median. View city, ZIP and the street address when public. $0.40 per 1,000 homes + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/redfin-scraper](https://apify.com/om_kh/redfin-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+[Check an existing JSON export](../read-results.html#redfin-scraper) in your browser. The original file stays unchanged.
+
+## Reading incomplete results
+
+Use city, postalCode and the listing URL when the street address is absent. Do not infer an exact property address from a map marker.
+
+The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
 ## In short
 
