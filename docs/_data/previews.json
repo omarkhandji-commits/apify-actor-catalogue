@@ -1,0 +1,2184 @@
+{
+  "11st-korea-product-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Check a Korean listing before you order",
+    "note": "Use sellerName only when present. An official seller flag is not the name of a shop.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Desk lamp"
+      },
+      {
+        "label": "Price (KRW)",
+        "value": "24500"
+      },
+      {
+        "label": "Seller",
+        "value": "North Studio"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "1688-wholesale-supplier-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Check whether an order fits your budget",
+    "note": "Compare the minimum order with your target quantity. Check the listing before relying on a supplier classification or shipping quote.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Canvas tote"
+      },
+      {
+        "label": "MOQ",
+        "value": "50"
+      },
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "1688-reverse-image-product-finder": {
+    "group": "Shopping and suppliers",
+    "q": "Find a supplier from one product photo",
+    "note": "Compare minimum order quantities and the lower end of each quoted range. Open matches in the JSON export for every offer. Currency conversions are estimates.",
+    "cells": [
+      {
+        "label": "Product",
+        "value": "Canvas tote"
+      },
+      {
+        "label": "Low (USD)",
+        "value": "1.8"
+      },
+      {
+        "label": "High (USD)",
+        "value": "2.6"
+      },
+      {
+        "label": "Min. order",
+        "value": "50"
+      }
+    ]
+  },
+  "visual-product-matcher": {
+    "group": "Shopping and suppliers",
+    "q": "Compare product matches for one photo",
+    "note": "Open matches in the JSON export to see the individual products. Check the seller and exact variant before comparing a price.",
+    "cells": [
+      {
+        "label": "Product",
+        "value": "Small day bag"
+      },
+      {
+        "label": "Price",
+        "value": "14.5"
+      },
+      {
+        "label": "Currency",
+        "value": "EUR"
+      },
+      {
+        "label": "Rating",
+        "value": "4.6"
+      }
+    ]
+  },
+  "aliexpress-search-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare product offers for a shortlist",
+    "note": "Compare the same variant and destination. If the listing omits soldCount, the sales volume is unknown. A displayed zero is kept.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Bike bell"
+      },
+      {
+        "label": "Price (USD)",
+        "value": "8.5"
+      },
+      {
+        "label": "Sold",
+        "value": "185"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "amazon-best-sellers-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Track the movers in one category",
+    "note": "Compare ranks for the same marketplace and category. Previous rank requires a comparable earlier observation.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Glass kettle"
+      },
+      {
+        "label": "ASIN",
+        "value": "B00DEMO001"
+      },
+      {
+        "label": "Rank",
+        "value": "3"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "amazon-price-stock-tracker": {
+    "group": "Shopping and suppliers",
+    "q": "Spot an Amazon price or stock change",
+    "note": "Check the product link, price and stock flag together. Keep the same marketplace and variant across observations.",
+    "cells": [
+      {
+        "label": "Name",
+        "value": "Reading light"
+      },
+      {
+        "label": "Price",
+        "value": "29.9"
+      },
+      {
+        "label": "In stock",
+        "value": "No"
+      },
+      {
+        "label": "Source url",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "amazon-reviews-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Find complaints behind a product rating",
+    "note": "Use rating and verified for all available reviews. Only include entries with written feedback in a text analysis. A product title is not the review.",
+    "cells": [
+      {
+        "label": "ASIN",
+        "value": "B00DEMO001"
+      },
+      {
+        "label": "Rating",
+        "value": "4"
+      },
+      {
+        "label": "Text",
+        "value": "The lid fits well."
+      },
+      {
+        "label": "Verified",
+        "value": "Yes"
+      }
+    ]
+  },
+  "amazon-product-search-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare competing listings for a search term",
+    "note": "Group results by ASIN and compare review volume. Monthly purchase information depends on the badges shown on the page.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Travel mug"
+      },
+      {
+        "label": "ASIN",
+        "value": "B00DEMO002"
+      },
+      {
+        "label": "Reviews count",
+        "value": "48"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "app-store-google-play-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Compare complaints on iOS and Android",
+    "note": "Group reviews by platform and version before comparing topics. A missing version can mean the store did not display it.",
+    "cells": [
+      {
+        "label": "Source",
+        "value": "App Store"
+      },
+      {
+        "label": "Rating",
+        "value": "4"
+      },
+      {
+        "label": "Text",
+        "value": "Offline mode works well."
+      },
+      {
+        "label": "Topic",
+        "value": "Features"
+      }
+    ]
+  },
+  "appstore-reviews-api": {
+    "group": "Reviews and places",
+    "q": "Identify problems after an iOS release",
+    "note": "Filter the same country and version, then read the low ratings. The sample is limited to the storefront requested.",
+    "cells": [
+      {
+        "label": "App id",
+        "value": "123456789"
+      },
+      {
+        "label": "Rating",
+        "value": "3"
+      },
+      {
+        "label": "Text",
+        "value": "The calendar needs a weekly view."
+      }
+    ]
+  },
+  "ashby-jobs-api": {
+    "group": "Jobs and companies",
+    "q": "Shortlist openings by team and city",
+    "note": "Compare job titles, location and work arrangement. A missing remote flag does not establish an office requirement.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Data analyst"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Location",
+        "value": "Boston"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "ats-jobs-api": {
+    "group": "Jobs and companies",
+    "q": "Find openings that changed since your last check",
+    "note": "Use the source link and record ID to reconcile changes. A first observation cannot establish when a job was removed.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Product designer"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Change",
+        "value": "new"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "bilibili-scraper": {
+    "group": "Video and creators",
+    "q": "Compare viewing and audience response",
+    "note": "Compare views and likes for content of the same type. A video and a creator profile measure different things.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio tour"
+      },
+      {
+        "label": "Views",
+        "value": "3800"
+      },
+      {
+        "label": "Likes",
+        "value": "160"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "booking-com-reviews-scraper": {
+    "group": "Travel and property",
+    "q": "Separate hotel praise from recurring complaints",
+    "note": "Keep likedText and dislikedText separate. A guest can leave only one side of a review. A missing negative comment does not imply a perfect rating.",
+    "cells": [
+      {
+        "label": "Rating",
+        "value": "8"
+      },
+      {
+        "label": "Liked text",
+        "value": "Quiet room near the station."
+      },
+      {
+        "label": "Disliked text",
+        "value": "Small desk."
+      }
+    ]
+  },
+  "vigia-lead-quality-api": {
+    "group": "Jobs and companies",
+    "q": "Review business contacts with supporting evidence",
+    "note": "Check the legal name and source behind a contact. A confidence score does not guarantee delivery.",
+    "cells": [
+      {
+        "label": "Legal Name",
+        "value": "Harbor Studio Ltd"
+      },
+      {
+        "label": "Business Contacts",
+        "value": "hello@example.org"
+      },
+      {
+        "label": "Confidence",
+        "value": "0.92"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "civitai-scraper": {
+    "group": "Video and creators",
+    "q": "Check model compatibility before downloading",
+    "note": "Compare base model and file size first. Trigger words were available for two of six tested models. Confirm usage conditions on the model page.",
+    "cells": [
+      {
+        "label": "Model",
+        "value": "Watercolor sketch"
+      },
+      {
+        "label": "Base model",
+        "value": "SDXL"
+      },
+      {
+        "label": "Size (MB)",
+        "value": "143.5"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "coles-australia-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Check which grocery promotion saves more",
+    "note": "Compare prices per unit for the same store. A promotional pack can be cheaper overall and still cost more per unit.",
+    "cells": [
+      {
+        "label": "Product",
+        "value": "Brown rice"
+      },
+      {
+        "label": "Price (AUD)",
+        "value": "3.8"
+      },
+      {
+        "label": "Unit price",
+        "value": "$0.38 per 100g"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "careers-page-scraper": {
+    "group": "Jobs and companies",
+    "q": "Build a list of openings from company websites",
+    "note": "Use the source link to confirm the role is still open. Department and posting dates may be absent on the employer page.",
+    "cells": [
+      {
+        "label": "Domain",
+        "value": "example.org"
+      },
+      {
+        "label": "Title",
+        "value": "Support engineer"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "craigslist-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Shortlist local listings within budget",
+    "note": "Use price for numeric comparisons. Read priceText for terms such as requests for offers. A listing without a number is not necessarily free.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Oak desk"
+      },
+      {
+        "label": "Price",
+        "value": "90"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "ebay-sold-listings-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Estimate resale value from completed listings",
+    "note": "Compare sold prices and shipping in one currency. Accepted offers can conceal the final amount.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Used film camera"
+      },
+      {
+        "label": "Sold price",
+        "value": "115"
+      },
+      {
+        "label": "Sold currency",
+        "value": "USD"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "etsy-listings-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare variants in a product category",
+    "note": "Use the low and high price with the currency. The minimum price may cover only one variant.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Handmade vase"
+      },
+      {
+        "label": "Price low",
+        "value": "26"
+      },
+      {
+        "label": "Price currency",
+        "value": "EUR"
+      }
+    ]
+  },
+  "eventbrite-scraper": {
+    "group": "Travel and property",
+    "q": "Compare upcoming events in one city",
+    "note": "Check date, venue and minimum price. The advertised minimum may be for a ticket tier that is no longer available.",
+    "cells": [
+      {
+        "label": "Event",
+        "value": "Design workshop"
+      },
+      {
+        "label": "Starts",
+        "value": "2026-12-04T10:00:00Z"
+      },
+      {
+        "label": "City",
+        "value": "Toronto"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "facebook-ad-creative-tracker": {
+    "group": "Advertising and search",
+    "q": "Track changes in a competitor's ad copy",
+    "note": "Compare the headline and destination over comparable checks. A long-running ad is not proof of conversions.",
+    "cells": [
+      {
+        "label": "Advertiser",
+        "value": "Field Studio"
+      },
+      {
+        "label": "Headline",
+        "value": "Explore the winter range"
+      },
+      {
+        "label": "Landing url",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "facebook-ads-library-scraper": {
+    "group": "Advertising and search",
+    "q": "Check where each ad sends a customer",
+    "note": "Read the creative beside its landing page. The full export can also contain the call to action and publisher platforms. Active status does not show campaign profitability.",
+    "cells": [
+      {
+        "label": "Page name",
+        "value": "Field Studio"
+      },
+      {
+        "label": "Creative",
+        "value": "Repair your favourite bag"
+      },
+      {
+        "label": "Button text",
+        "value": "Learn more"
+      },
+      {
+        "label": "Landing url",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "facebook-page-scraper": {
+    "group": "Communities and publishing",
+    "q": "Verify a page before adding it to a directory",
+    "note": "Compare page name, category and website. A follower count does not measure active customers.",
+    "cells": [
+      {
+        "label": "Page name",
+        "value": "Field Studio"
+      },
+      {
+        "label": "Followers",
+        "value": "8400"
+      },
+      {
+        "label": "Category",
+        "value": "Retail"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "facebook-page-posts-scraper": {
+    "group": "Communities and publishing",
+    "q": "Which posts were shared most often?",
+    "note": "Check the dates before sorting by engagement. Our Nike sample went up to September 2025, so check recency for your page before relying on a monitoring window.",
+    "cells": [
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Text",
+        "value": "Our repair workshop starts Friday."
+      },
+      {
+        "label": "Shares count",
+        "value": "15"
+      },
+      {
+        "label": "Engagement (%)",
+        "value": "2.3"
+      }
+    ]
+  },
+  "flixbus-scraper": {
+    "group": "Travel and property",
+    "q": "Compare the cheapest and fastest departures",
+    "note": "For one route and currency, sort by fare and check transfers and duration. Seats and fares can change before checkout.",
+    "cells": [
+      {
+        "label": "Route",
+        "value": "Paris to Lyon"
+      },
+      {
+        "label": "Departure",
+        "value": "2026-12-04T10:00:00Z"
+      },
+      {
+        "label": "Minutes",
+        "value": "345"
+      },
+      {
+        "label": "Price",
+        "value": "21"
+      }
+    ]
+  },
+  "france-company-registry-scraper": {
+    "group": "Jobs and companies",
+    "q": "Verify a French business identity",
+    "note": "Match the legal name with its registration number. Check current status against the official record before acting.",
+    "cells": [
+      {
+        "label": "Company",
+        "value": "Atelier Exemple"
+      },
+      {
+        "label": "SIREN",
+        "value": "000000000"
+      },
+      {
+        "label": "Active",
+        "value": "active"
+      }
+    ]
+  },
+  "g2-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Compare product pain points by company size",
+    "note": "Read review text with the star rating. NPS and support scores are separate measures that may not be available.",
+    "cells": [
+      {
+        "label": "Product name",
+        "value": "Demo Calendar"
+      },
+      {
+        "label": "Star rating",
+        "value": "4"
+      },
+      {
+        "label": "Review text",
+        "value": "Easy to share a team schedule."
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "glassdoor-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Find recurring themes in employee feedback",
+    "note": "Group by date and rating, then read the pros and cons. A review represents its author's experience.",
+    "cells": [
+      {
+        "label": "Rating",
+        "value": "4"
+      },
+      {
+        "label": "Text",
+        "value": "Flexible working hours."
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "google-ads-transparency-scraper": {
+    "group": "Advertising and search",
+    "q": "Check when a competitor started advertising",
+    "note": "Compare first and last dates by advertiser and format. Observed duration does not establish spend.",
+    "cells": [
+      {
+        "label": "Advertiser",
+        "value": "Field Studio"
+      },
+      {
+        "label": "First shown",
+        "value": "2026-10-01"
+      },
+      {
+        "label": "Last shown",
+        "value": "2026-11-30"
+      }
+    ]
+  },
+  "google-business-profile-qa-scraper": {
+    "group": "Reviews and places",
+    "q": "Find questions a business could answer",
+    "note": "Check the place ID and read the original question. An empty result does not prove there are no questions on the profile.",
+    "cells": [
+      {
+        "label": "Place id",
+        "value": "demo-place"
+      },
+      {
+        "label": "Question text",
+        "value": "Is there a bike rack?"
+      },
+      {
+        "label": "Answered",
+        "value": "No"
+      }
+    ]
+  },
+  "google-hotels-scraper": {
+    "group": "Travel and property",
+    "q": "Compare nightly rates for a single stay",
+    "note": "Keep the dates, occupancy and currency fixed. Confirm taxes and cancellation terms on the booking site.",
+    "cells": [
+      {
+        "label": "Property",
+        "value": "Harbour House"
+      },
+      {
+        "label": "Price / night",
+        "value": "112"
+      },
+      {
+        "label": "Currency",
+        "value": "USD"
+      }
+    ]
+  },
+  "google-jobs-scraper": {
+    "group": "Jobs and companies",
+    "q": "Find the direct application path",
+    "note": "Shortlist by company and location, then open the application URL. Salary is available only when published.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Data analyst"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Apply",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "google-maps-business-scraper": {
+    "group": "Reviews and places",
+    "q": "Build a directory that can be checked by hand",
+    "note": "Match a business name to its address and website. A public phone number does not verify who will answer.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Example Coffee"
+      },
+      {
+        "label": "Address",
+        "value": "12 Example Lane"
+      },
+      {
+        "label": "Rating",
+        "value": "4.5"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "google-maps-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Separate written reviews from star-only ratings",
+    "note": "Count stars for ratings and text for written opinions. Reviewers can leave stars without writing a comment. Keep owner replies separate from guest reviews.",
+    "cells": [
+      {
+        "label": "Stars",
+        "value": "5"
+      },
+      {
+        "label": "Text",
+        "value": "Easy wheelchair access."
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "google-news-scraper": {
+    "group": "Advertising and search",
+    "q": "Trace a headline back to the publisher",
+    "note": "Use the source domain and publication time to group coverage. Headlines alone cannot establish independent sources.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "City opens new rail link"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "google-play-store-scraper": {
+    "group": "Reviews and places",
+    "q": "Separate app details from customer feedback",
+    "note": "Filter by row type before analysis. The application row carries install data. Review rows carry feedback and may have no app title.",
+    "cells": [
+      {
+        "label": "Row type",
+        "value": "app"
+      },
+      {
+        "label": "Title",
+        "value": "Demo Calendar"
+      },
+      {
+        "label": "Rating",
+        "value": "4.3"
+      },
+      {
+        "label": "Date",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "google-search-results-scraper": {
+    "group": "Advertising and search",
+    "q": "Check where a page appeared for one query",
+    "note": "Match the URL and keyword before comparing positions. Keep language, location and search settings constant.",
+    "cells": [
+      {
+        "label": "Keyword",
+        "value": "desk lamp"
+      },
+      {
+        "label": "Position",
+        "value": "3"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "google-trends-scraper": {
+    "group": "Advertising and search",
+    "q": "Check interest over time and spot missing keywords",
+    "note": "Compare the requested keywords with successful rows. A completed run can include upstream errors. Interest is relative, not search volume.",
+    "cells": [
+      {
+        "label": "Keyword",
+        "value": "desk lamp"
+      },
+      {
+        "label": "Status",
+        "value": "ok"
+      },
+      {
+        "label": "Average interest",
+        "value": "62"
+      },
+      {
+        "label": "Latest",
+        "value": "73"
+      }
+    ]
+  },
+  "greenhouse-jobs-api": {
+    "group": "Jobs and companies",
+    "q": "Compare job openings by team",
+    "note": "Filter by location and compare department and seniority. Missing contract information must be checked on the posting.",
+    "cells": [
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Title",
+        "value": "Data analyst"
+      },
+      {
+        "label": "Location",
+        "value": "Boston"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "hacker-news-scraper": {
+    "group": "Communities and publishing",
+    "q": "See which stories generated discussion",
+    "note": "Compare points on stories and read comments separately. Comments may not have public scores.",
+    "cells": [
+      {
+        "label": "Row type",
+        "value": "story"
+      },
+      {
+        "label": "Title",
+        "value": "Building a solar oven"
+      },
+      {
+        "label": "Points",
+        "value": "84"
+      },
+      {
+        "label": "Num comments",
+        "value": "19"
+      }
+    ]
+  },
+  "hellofresh-recipes-scraper": {
+    "group": "Communities and publishing",
+    "q": "Plan a week of meals by cooking time",
+    "note": "Check total minutes, calories and servings. Recipe ratings and cuisine labels may be absent.",
+    "cells": [
+      {
+        "label": "Recipe",
+        "value": "Lemon pasta"
+      },
+      {
+        "label": "Minutes",
+        "value": "25"
+      },
+      {
+        "label": "kcal",
+        "value": "640"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "company-hiring-signals": {
+    "group": "Jobs and companies",
+    "q": "Find employers expanding a team",
+    "note": "Review open roles alongside hiring triggers. The intent score is an indicator, not confirmation of purchasing plans.",
+    "cells": [
+      {
+        "label": "Domain",
+        "value": "example.org"
+      },
+      {
+        "label": "Open roles",
+        "value": "14"
+      },
+      {
+        "label": "Intent Score",
+        "value": "75"
+      }
+    ]
+  },
+  "indeed-jobs-scraper": {
+    "group": "Jobs and companies",
+    "q": "Review openings before applying",
+    "note": "Check the publication date and original job link. Confirm salary and availability on the employer page.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Support engineer"
+      },
+      {
+        "label": "Date published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Job url",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "instagram-tiktok-profile-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare Instagram and TikTok profiles",
+    "note": "Keep platform and username together. Follower counts do not establish the same audience across platforms.",
+    "cells": [
+      {
+        "label": "Platform",
+        "value": "youtube"
+      },
+      {
+        "label": "Username",
+        "value": "exampleStudio"
+      },
+      {
+        "label": "Followers",
+        "value": "13000"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "instagram-following-scraper": {
+    "group": "Communities and publishing",
+    "q": "Check the profiles returned for an account",
+    "note": "Open the profile link to confirm the username. Private or hidden information cannot establish a complete following list.",
+    "cells": [
+      {
+        "label": "Username",
+        "value": "exampleStudio"
+      },
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "instagram-hashtag-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare posts using the same hashtag",
+    "note": "Compare likesCount with commentsCount. Both remain available when equal. Hidden likes do not count as zero. Use timestamp for the original publication date when supplied.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Our new tote is here."
+      },
+      {
+        "label": "Likes count",
+        "value": "310"
+      },
+      {
+        "label": "Comments count",
+        "value": "19"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "instagram-profile-lookalike-scraper": {
+    "group": "Communities and publishing",
+    "q": "Shortlist similar public creator accounts",
+    "note": "Use profile links and compare audience size and engagement. Similarity is a starting point for manual review.",
+    "cells": [
+      {
+        "label": "Username",
+        "value": "exampleStudio"
+      },
+      {
+        "label": "Followers",
+        "value": "13400"
+      },
+      {
+        "label": "Engagement",
+        "value": "3.4"
+      },
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "instagram-profile-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare reels and regular posts",
+    "note": "Group by format before comparing interactions. A missing view count is not proof that a video had no views.",
+    "cells": [
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Row type",
+        "value": "Video"
+      },
+      {
+        "label": "Comments count",
+        "value": "28"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "seek-jobstreet-jobs-scraper": {
+    "group": "Jobs and companies",
+    "q": "Compare roles across cities",
+    "note": "Check salary period and country before comparing pay. Some jobs list no salary range.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Product designer"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Location",
+        "value": "Sydney"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "lever-jobs-api": {
+    "group": "Jobs and companies",
+    "q": "Compare roles across locations",
+    "note": "Read team and workplace information together. Verify remote eligibility on the employer site.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Data analyst"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Location",
+        "value": "Boston"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "linkedin-ad-library-scraper": {
+    "group": "Advertising and search",
+    "q": "Check which creatives ran for an advertiser",
+    "note": "Use an exact advertiser match to reduce partner results. Compare dates and ad links. Geographic and impression data depend on disclosure rules.",
+    "cells": [
+      {
+        "label": "Advertiser",
+        "value": "Field Studio"
+      },
+      {
+        "label": "Text",
+        "value": "Join our design workshop."
+      },
+      {
+        "label": "Start",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "linkedin-company-scraper": {
+    "group": "Jobs and companies",
+    "q": "Qualify a company before a CRM update",
+    "note": "Confirm the domain and look at both size measures. The stated range and profile employee count are different from verified payroll.",
+    "cells": [
+      {
+        "label": "Company name",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Company size",
+        "value": "51–200"
+      },
+      {
+        "label": "Employee count",
+        "value": "82"
+      }
+    ]
+  },
+  "linkedin-jobs-scraper": {
+    "group": "Jobs and companies",
+    "q": "Find job postings by employer and location",
+    "note": "Compare posting dates and open the original job link. Applicant numbers may change and are not a count of qualified candidates.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Product designer"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Job",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "medium-scraper": {
+    "group": "Communities and publishing",
+    "q": "Build a reading list from public feeds",
+    "note": "Use title, date and URL to deduplicate. Word count and reading time can be absent in feed-only results.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Planning a community garden"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "netherlands-company-registry-scraper": {
+    "group": "Jobs and companies",
+    "q": "Verify a Dutch business record",
+    "note": "Compare registered name, number and legal form. Confirm the current registration with the source registry.",
+    "cells": [
+      {
+        "label": "Company",
+        "value": "Example Studio BV"
+      },
+      {
+        "label": "KVK number",
+        "value": "00000000"
+      },
+      {
+        "label": "Active",
+        "value": "active"
+      }
+    ]
+  },
+  "google-maps-new-business-scraper": {
+    "group": "Reviews and places",
+    "q": "Check newly discovered local businesses",
+    "note": "Open the Maps link and compare against your earlier list. First discovery does not establish an opening date.",
+    "cells": [
+      {
+        "label": "Business",
+        "value": "Example Coffee"
+      },
+      {
+        "label": "Address",
+        "value": "12 Example Lane"
+      },
+      {
+        "label": "Google Maps",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "kalshi-polymarket-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare prices for the same market outcome",
+    "note": "Check platform, outcome and settlement terms first. The implied percentage is derived from market prices.",
+    "cells": [
+      {
+        "label": "Exchange",
+        "value": "Kalshi"
+      },
+      {
+        "label": "Market",
+        "value": "Will the demo event take place in May?"
+      },
+      {
+        "label": "Probability %",
+        "value": "56"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "product-hunt-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare launches on the same leaderboard",
+    "note": "Read votesCount as the reported vote count. launchDayScore is a separate score. Only launchDayVotes identifies votes specifically on launch day. dailyRank, weeklyRank and monthlyRank are shown for periods supplied. No period is inferred from another.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Demo Notes"
+      },
+      {
+        "label": "Tagline",
+        "value": "Share notes with your team"
+      },
+      {
+        "label": "Daily rank",
+        "value": "4"
+      },
+      {
+        "label": "Weekly rank",
+        "value": "13"
+      }
+    ]
+  },
+  "quora-scraper": {
+    "group": "Communities and publishing",
+    "q": "Find questions that still need an answer",
+    "note": "Read the question and follow its link. Question listings can omit answer text and author details.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Which desk lamps use less energy?"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Unanswered?",
+        "value": "Yes"
+      }
+    ]
+  },
+  "reddit-posts-comments-scraper": {
+    "group": "Communities and publishing",
+    "q": "Check whether a mention is a real product request",
+    "note": "Read title for the headline and text for the body. A linked article can have a headline without a body. The count num_comments can include replies outside this export.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Looking for an offline calendar."
+      },
+      {
+        "label": "Subreddit name",
+        "value": "productivity"
+      },
+      {
+        "label": "Score",
+        "value": "18"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "reddit-subreddit-scraper": {
+    "group": "Communities and publishing",
+    "q": "Review posts from a chosen community",
+    "note": "The community name appears in subreddit. The original subreddit_name_prefixed includes r/. Compare score and num_comments separately. The title is retained even if the body is empty.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Calendar tips"
+      },
+      {
+        "label": "Community",
+        "value": "r/productivity"
+      },
+      {
+        "label": "Score",
+        "value": "48"
+      },
+      {
+        "label": "Number of comments",
+        "value": "8"
+      }
+    ]
+  },
+  "reddit-user-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare a user's posts and comments",
+    "note": "Check kind for the record type. Use title and url for link posts with no written body. A comment can have text without a headline.",
+    "cells": [
+      {
+        "label": "Post or comment",
+        "value": "post"
+      },
+      {
+        "label": "Text",
+        "value": "I need a shared calendar."
+      },
+      {
+        "label": "Score",
+        "value": "6"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "redfin-scraper": {
+    "group": "Travel and property",
+    "q": "Compare asking prices for similar homes",
+    "note": "Use city, postalCode and the listing URL when the street address is absent. Do not infer an exact property address from a map marker.",
+    "cells": [
+      {
+        "label": "Address",
+        "value": "12 Example Lane"
+      },
+      {
+        "label": "Price",
+        "value": "375000"
+      },
+      {
+        "label": "Sq ft",
+        "value": "1420"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "reviews-cleaner-deduplicator": {
+    "group": "Reviews and places",
+    "q": "Review complaints before deduplicating feedback",
+    "note": "Compare text, topic and rating. Similar wording alone does not prove two reviews describe the same transaction.",
+    "cells": [
+      {
+        "label": "Rating",
+        "value": "5"
+      },
+      {
+        "label": "Text",
+        "value": "Fast delivery and careful packaging."
+      },
+      {
+        "label": "Topic",
+        "value": "Delivery"
+      }
+    ]
+  },
+  "shopee-product-detail-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Check whether the exact price was verified",
+    "note": "Check price_verified and price_verification_reason. Never substitute a list price or a guessed variant price for exact_price.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Travel pouch"
+      },
+      {
+        "label": "Price verified",
+        "value": "Yes"
+      },
+      {
+        "label": "Exact price",
+        "value": "18"
+      },
+      {
+        "label": "Currency",
+        "value": "SGD"
+      }
+    ]
+  },
+  "snapchat-profile-scraper": {
+    "group": "Communities and publishing",
+    "q": "Check a public creator's audience",
+    "note": "Read the subscriber count with the verification flag. Contact information is available only if publicly displayed.",
+    "cells": [
+      {
+        "label": "Username",
+        "value": "exampleStudio"
+      },
+      {
+        "label": "Subscribers",
+        "value": "8400"
+      },
+      {
+        "label": "Verified",
+        "value": "No"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "stack-overflow-scraper": {
+    "group": "Communities and publishing",
+    "q": "Find technical questions that need an answer",
+    "note": "Compare answer count with the accepted-answer flag. A reply is not necessarily an accepted solution.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "How can I sort by date?"
+      },
+      {
+        "label": "Answer count",
+        "value": "3"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "substack-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare newsletter posts over time",
+    "note": "Separate newsletter details from individual posts. Use post date and likes on posts rather than the newsletter summary.",
+    "cells": [
+      {
+        "label": "Row type",
+        "value": "post"
+      },
+      {
+        "label": "Newsletter",
+        "value": "Studio Notes"
+      },
+      {
+        "label": "Title",
+        "value": "Weekend reading list"
+      },
+      {
+        "label": "Date",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "taobao-tmall-product-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare a listed price with the verified offer",
+    "note": "Check the currency and verification flag. A coupon price depends on eligibility and availability.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Canvas tote"
+      },
+      {
+        "label": "List price",
+        "value": "42"
+      },
+      {
+        "label": "Currency",
+        "value": "CNY"
+      },
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "eu-tenders-scraper": {
+    "group": "Jobs and companies",
+    "q": "Find tenders worth checking before a deadline",
+    "note": "Read the buyer, notice type and original notice. Award notices may not have an open submission deadline.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Library renovation"
+      },
+      {
+        "label": "Buyer",
+        "value": "Example City"
+      },
+      {
+        "label": "Notice",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "telegram-channel-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare reach for public channel posts",
+    "note": "Review date, channel and views together. A post with media may have no text.",
+    "cells": [
+      {
+        "label": "Channel",
+        "value": "designNews"
+      },
+      {
+        "label": "Text",
+        "value": "Registration opens today."
+      },
+      {
+        "label": "Views",
+        "value": "1420"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "thomasnet-supplier-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Shortlist suppliers by company size",
+    "note": "Check the website and employee range. Verify capacity and lead times with the supplier.",
+    "cells": [
+      {
+        "label": "Company",
+        "value": "Example Works"
+      },
+      {
+        "label": "Website",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Employees",
+        "value": "10–49"
+      }
+    ]
+  },
+  "threads-replies-scraper": {
+    "group": "Communities and publishing",
+    "q": "Find which replies attracted engagement",
+    "note": "Compare like and reply counts on the same thread. A nested reply does not necessarily address the original post.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Can I register on Friday?"
+      },
+      {
+        "label": "Likes",
+        "value": "17"
+      },
+      {
+        "label": "Replies",
+        "value": "3"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "vigia-tiktok-hashtag-monitor": {
+    "group": "Video and creators",
+    "q": "Compare clips attached to the same hashtag",
+    "note": "Check shares alongside views and comments. Separate counters are retained even when their values match.",
+    "cells": [
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Views",
+        "value": "18200"
+      },
+      {
+        "label": "Shares",
+        "value": "143"
+      }
+    ]
+  },
+  "tiktok-creator-search-scraper": {
+    "group": "Video and creators",
+    "q": "Compare creators on recent performance",
+    "note": "Use median views with audience size and posting cadence. A score cannot predict campaign results.",
+    "cells": [
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Median views",
+        "value": "8500"
+      },
+      {
+        "label": "Engagement",
+        "value": "4.2"
+      }
+    ]
+  },
+  "tiktok-search-scraper": {
+    "group": "Video and creators",
+    "q": "Review popular videos for one search term",
+    "note": "Read the caption before sorting by plays and shares. Search results can include unrelated uses of a keyword.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "How to mend a tote"
+      },
+      {
+        "label": "Plays",
+        "value": "34000"
+      },
+      {
+        "label": "Shares",
+        "value": "210"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "tiktok-profile-scraper": {
+    "group": "Video and creators",
+    "q": "Identify strong videos on one profile",
+    "note": "Compare views and comments on similar publication dates. Older videos have had more time to accumulate views.",
+    "cells": [
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Views",
+        "value": "24800"
+      },
+      {
+        "label": "Comments",
+        "value": "118"
+      }
+    ]
+  },
+  "tiktok-shop-creator-finder": {
+    "group": "Video and creators",
+    "q": "Check which creators show affiliate activity",
+    "note": "Confirm the shop and affiliate signals on the profile. Exclude not-found rows before counting candidates.",
+    "cells": [
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Shop active",
+        "value": "Yes"
+      },
+      {
+        "label": "Affiliate signal",
+        "value": "Yes"
+      }
+    ]
+  },
+  "tiktok-shop-product-detail-scraper": {
+    "group": "Shopping and suppliers",
+    "q": "Compare product offers before sourcing",
+    "note": "Check current price and currency. The default listing price may differ from a selected SKU.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Travel bag"
+      },
+      {
+        "label": "Price",
+        "value": "34"
+      },
+      {
+        "label": "Currency",
+        "value": "USD"
+      },
+      {
+        "label": "URL",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "tripadvisor-reviews-scraper": {
+    "group": "Travel and property",
+    "q": "Compare guest experiences over time",
+    "note": "Sort by publication date and read the review text. Publication date can differ from the visit date.",
+    "cells": [
+      {
+        "label": "Rating",
+        "value": "4"
+      },
+      {
+        "label": "Text",
+        "value": "The tour started on time."
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "trustpilot-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Identify complaints that received a reply",
+    "note": "Compare the review date and company response indicator. A response does not establish that the issue was resolved.",
+    "cells": [
+      {
+        "label": "Company name",
+        "value": "Field Studio"
+      },
+      {
+        "label": "Rating",
+        "value": "5"
+      },
+      {
+        "label": "Text",
+        "value": "My order arrived early."
+      }
+    ]
+  },
+  "truth-social-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare audience response to public posts",
+    "note": "Open mediaUrls for posts without captions. A photo or video may be the entire post. No caption is invented from a filename or an image.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Community meeting on Friday."
+      },
+      {
+        "label": "Likes",
+        "value": "48"
+      },
+      {
+        "label": "Replies",
+        "value": "6"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "twitch-clips-scraper": {
+    "group": "Video and creators",
+    "q": "Compare clips by audience and length",
+    "note": "Use views and duration together. The original broadcaster and clip creator can be different accounts.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Final lap"
+      },
+      {
+        "label": "View count",
+        "value": "7250"
+      },
+      {
+        "label": "Duration seconds",
+        "value": "27"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "twitter-x-search-scraper": {
+    "group": "Communities and publishing",
+    "q": "Read the original post before qualifying a lead",
+    "note": "The three sample posts were supplied without dates. A separate live search returned no posts. Check results before scheduling a monitor.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Which tool tracks stock changes?"
+      },
+      {
+        "label": "Replies",
+        "value": "0"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "website-screenshot-api": {
+    "group": "Advertising and search",
+    "q": "Check that the requested page was captured",
+    "note": "Verify the final URL and response status. A successful response can still display a consent screen.",
+    "cells": [
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "Screenshot",
+        "value": "example.org/sample"
+      },
+      {
+        "label": "HTTP status",
+        "value": "200"
+      }
+    ]
+  },
+  "workday-jobs-api": {
+    "group": "Jobs and companies",
+    "q": "Shortlist openings by employer",
+    "note": "Check title and location before comparing work arrangement. Department can be missing from a public listing.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Support engineer"
+      },
+      {
+        "label": "Company",
+        "value": "Harbor Studio"
+      },
+      {
+        "label": "Location",
+        "value": "Boston"
+      },
+      {
+        "label": "Source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "twitter-x-profile-scraper": {
+    "group": "Communities and publishing",
+    "q": "Compare responses to posts from one account",
+    "note": "Check resultType before calculating engagement. A profile summary is an account record. Only individual posts can have a replyCount.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "Our workshop is open."
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Replies",
+        "value": "4"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "yelp-reviews-scraper": {
+    "group": "Reviews and places",
+    "q": "Identify recurring customer complaints",
+    "note": "Compare review date, rating and written feedback. A small sample may not represent the full customer base.",
+    "cells": [
+      {
+        "label": "Rating",
+        "value": "4"
+      },
+      {
+        "label": "Text",
+        "value": "Fresh bread every morning."
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  "youtube-channel-email-scraper": {
+    "group": "Video and creators",
+    "q": "Verify the origin of a business contact",
+    "note": "Use emailFoundIn to locate a public address. A hidden email cannot be recovered from the channel name. Use onlyWithEmail to exclude channels without an address.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Example Studio"
+      },
+      {
+        "label": "Business email",
+        "value": "studio@example.org"
+      },
+      {
+        "label": "Found in",
+        "value": "description"
+      },
+      {
+        "label": "Verification",
+        "value": "unverified"
+      }
+    ]
+  },
+  "youtube-channel-search-scraper": {
+    "group": "Video and creators",
+    "q": "Shortlist channels by public subscriber count",
+    "note": "Confirm each channel URL before comparing audiences. A hidden count is not zero.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Design workshop"
+      },
+      {
+        "label": "Subscribers",
+        "value": "38000"
+      },
+      {
+        "label": "Channel url",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "youtube-channel-transcripts": {
+    "group": "Video and creators",
+    "q": "Review captions across a channel",
+    "note": "Use title and language to locate a video. Open the full export for the transcript. Caption availability varies by video.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio tour"
+      },
+      {
+        "label": "Language",
+        "value": "en"
+      },
+      {
+        "label": "Word Count",
+        "value": "7"
+      },
+      {
+        "label": "Caption text",
+        "value": "Today we explore a small design studio."
+      }
+    ]
+  },
+  "youtube-comments-scraper": {
+    "group": "Video and creators",
+    "q": "Find conversations with follow-up replies",
+    "note": "Compare comment text, likes and reply counts. A reply count is not a complete export of reply text.",
+    "cells": [
+      {
+        "label": "Text",
+        "value": "The lighting tutorial was helpful."
+      },
+      {
+        "label": "Likes",
+        "value": "72"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-04T09:00:00Z"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "youtube-creator-lead-finder": {
+    "group": "Video and creators",
+    "q": "Check creator fit before contacting anyone",
+    "note": "Compare subscriber count and recent median views. Unavailable channels are excluded from qualified results. A public contact is not guaranteed.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Example Studio"
+      },
+      {
+        "label": "Subscribers",
+        "value": "38200"
+      },
+      {
+        "label": "Median views",
+        "value": "8400"
+      }
+    ]
+  },
+  "youtube-channel-videos-scraper": {
+    "group": "Video and creators",
+    "q": "Compare videos within a playlist",
+    "note": "Check publication date before sorting by views. Playlist position and video popularity are different measures.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio lighting setup"
+      },
+      {
+        "label": "Views",
+        "value": "26400"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "vigia-youtube-search-monitor": {
+    "group": "Video and creators",
+    "q": "Build a video shortlist for one topic",
+    "note": "Check title, duration and views, then open the original video. Rankings can vary across searches.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "How to photograph products"
+      },
+      {
+        "label": "Views",
+        "value": "22000"
+      },
+      {
+        "label": "Open source",
+        "value": "example.org/sample"
+      }
+    ]
+  },
+  "youtube-transcript-scraper": {
+    "group": "Video and creators",
+    "q": "Check subtitle coverage before editing",
+    "note": "Open the full export for caption text and timing. Check which tracks exist before choosing a subtitle format.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio tour"
+      },
+      {
+        "label": "Language",
+        "value": "en"
+      },
+      {
+        "label": "Word Count",
+        "value": "7"
+      },
+      {
+        "label": "Caption text",
+        "value": "Today we explore a small design studio."
+      }
+    ]
+  },
+  "youtube-transcript-api": {
+    "group": "Video and creators",
+    "q": "Verify a transcript before reusing it",
+    "note": "Check the caption language and word count. Use the full export for the text and timing. Automatically generated captions can contain mistakes.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio tour"
+      },
+      {
+        "label": "Language",
+        "value": "en"
+      },
+      {
+        "label": "Word Count",
+        "value": "7"
+      },
+      {
+        "label": "Caption text",
+        "value": "Today we explore a small design studio."
+      }
+    ]
+  },
+  "video-transcript-api": {
+    "group": "Video and creators",
+    "q": "Check the language before analysing a video",
+    "note": "Open the full export for transcript content. The summary shows language and length. Videos without usable captions may return no text.",
+    "cells": [
+      {
+        "label": "Title",
+        "value": "Studio tour"
+      },
+      {
+        "label": "Language",
+        "value": "en"
+      },
+      {
+        "label": "Word Count",
+        "value": "7"
+      },
+      {
+        "label": "Caption text",
+        "value": "Today we explore a small design studio."
+      }
+    ]
+  },
+  "zillow-listings-scraper": {
+    "group": "Travel and property",
+    "q": "Compare asking prices by property size",
+    "note": "Use the listing price and bedroom count for similar properties. An automated estimate is not a sale price.",
+    "cells": [
+      {
+        "label": "Name",
+        "value": "12 Example Lane"
+      },
+      {
+        "label": "Unformatted price",
+        "value": "325000"
+      },
+      {
+        "label": "Beds",
+        "value": "3"
+      },
+      {
+        "label": "Source url",
+        "value": "example.org/sample"
+      }
+    ]
+  }
+}

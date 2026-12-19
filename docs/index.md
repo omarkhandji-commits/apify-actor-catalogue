@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+**[Try a sample before running any of the 102 Actors](result-guide.html)** · Choose an Actor and select **Try example**. The examples use fictional values. Open your own export to check real results.
+
 [Use your own data in seven workflows](authorized-inputs.md) · Prepare a small local sample for X, Reddit, TikTok or YouTube.
 
 [Compare two JSON exports in your browser](compare-exports.html) · See new records and changed fields without uploading data.

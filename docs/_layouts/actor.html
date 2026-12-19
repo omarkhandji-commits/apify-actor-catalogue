@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102e3b;--sea:#006550;--line:#d5e2dd}
+body{margin:0;background:#f5f7f4;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+nav,main,footer{max-width:1060px;margin:auto;padding:20px 32px}
+nav,footer,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+nav{font-size:14px}nav a:first-child{font-weight:800;margin-right:auto}
+a{color:var(--sea);text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #c26518;outline-offset:3px}
+main{padding-top:0}h1,h2,p{overflow-wrap:anywhere}
+h1{font-size:clamp(25px,3.1vw,38px);line-height:1.17;letter-spacing:-.03em;margin:12px 0 18px}
+h2{font-size:23px;line-height:1.25;margin:36px 0 14px;scroll-margin-top:20px}
+#result-card{border-radius:20px;background:#103443;color:white;padding:32px}
+#result-card a{color:#c8f2df}
+#result-card .run{background:#aff2ce;border-radius:9px;color:#103443;font-weight:780;padding:11px 18px;text-decoration:none}
+#result-card p{max-width:77ch;margin:12px 0 22px;color:#e1f2ed}
+.tag{font-weight:650;color:#aff2ce;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.preview{background:white;border:1px solid var(--line);padding:24px 30px;border-radius:18px;margin-top:16px}
+.preview h2{margin:0 0 12px}.preview p{margin:10px 0}.hint{color:#536875;font-size:14px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:12px;margin:14px 0}
+dl div{padding:12px 15px;background:#edf5f1;border-radius:9px}
+dt{font-size:13px;font-weight:650;color:#33575a}dd{margin:4px 0 0;font-weight:700;overflow-wrap:anywhere}
+article{padding:0 4px}table{border-collapse:collapse;width:100%;background:white;font-size:15px}
+td,th{padding:12px;text-align:left;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}th{background:#e0eee7}
+pre{overflow:auto;background:#132f3a;color:#e4f6ef;line-height:1.55;padding:18px;border-radius:12px}
+code{font-size:14px}p code,td code,li code{overflow-wrap:anywhere}
+img{max-width:100%;height:auto}footer{border-top:1px solid var(--line);font-size:14px}
+@media(max-width:680px){nav,main,footer{padding:14px}main{padding-top:0}#result-card,.preview{padding:19px;border-radius:14px}
+.actions{gap:13px;font-size:15px}dl{display:block}dl div{margin:6px 0;padding:9px 12px}dt{font-size:12px}dd{margin:0}
+table,tbody,tr,td{display:block;width:100%}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+tr{border:1px solid var(--line);margin-bottom:12px}td{border:0;padding:6px 12px}td:first-child{background:#e0eee7;font-weight:700}
+td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#38614d}pre{font-size:13px}}
+</style>
+</head>
+<body>
+<nav aria-label="Catalogue"><a href="../index.html">om_kh / Apify</a><a href="index.html">All Actors</a><a href="../result-guide.html">Compare results</a></nav>
+<main>
+{% assign slug = page.name | remove: '.md' | remove: '.html' %}
+{% assign sample = site.data.previews[slug] %}
+{% if sample %}
+<section id="result-card">
+<div class="tag">{{ sample.group | escape }}</div>
+<h1>{{ page.title | escape }}</h1>
+<p>{{ page.description | escape }}</p>
+<div class="actions"><a class="run" href="https://apify.com/om_kh/{{ slug }}">Open on Apify ↗</a><a href="#in-short">Pricing &amp; inputs</a><a href="../read-results.html#{{ slug }}">Read my export</a></div>
+</section>
+<section class="preview">
+<h2>{{ sample.q | escape }}</h2>
+<p>{{ sample.note | escape }}</p>
+<div class="hint">Illustrative values · Fictional example</div>
+<dl>{% for item in sample.cells %}<div><dt>{{ item.label | escape }}</dt><dd>{{ item.value | escape }}</dd></div>{% endfor %}</dl>
+<div class="actions"><a href="../read-results.html?demo=1#{{ slug }}">Try the example</a><a href="../result-guide.html#{{ slug }}">Check export fields</a></div>
+</section>
+<article>
+{% assign sections = content | split: '<h2 ' %}
+{% for part in sections offset:1 %}<h2 {{ part }}{% endfor %}
+</article>
+{% else %}
+{{ content }}
+{% endif %}
+</main>
+<footer><a href="../compare-exports.html">Compare two exports</a><a href="../authorized-inputs.html">Use your own data</a><a href="../index.html">Catalogue home</a></footer>
+</body>
+</html>
