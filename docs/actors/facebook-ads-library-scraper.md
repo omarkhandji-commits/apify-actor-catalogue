@@ -1,15 +1,31 @@
 ---
 title: "Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions"
-description: "Facebook Ads Library scraper API: any advertiser's Facebook and Instagram ads from Meta's Ad Library: ad text, headline, CTA, landing page, format, platforms, impressions band, dates. Monitor mode flags new, changed, stopped and long-running ads. $12.50 per 1,000 ads, $1.95 from 16 Dec 2026."
+description: "Search Meta Ad Library for Facebook and Instagram ads. Pair ad text with destination, start date and active status. Compare ad IDs across exports. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions
 
-Facebook Ads Library scraper API: any advertiser's Facebook and Instagram ads from Meta's Ad Library: ad text, headline, CTA, landing page, format, platforms, impressions band, dates. Monitor mode flags new, changed, stopped and long-running ads. $12.50 per 1,000 ads, $1.95 from 16 Dec 2026.
+Search Meta Ad Library for Facebook and Instagram ads. Pair ad text with destination, start date and active status. Compare ad IDs across exports. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-ads-library-scraper](https://apify.com/om_kh/facebook-ads-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Check where a competitor's Facebook ad sends shoppers](https://apify.com/om_kh/facebook-ads-library-scraper/examples/vigia-ads-library-monitor-quickstart)**
+
+Start with Nike. Read the creative beside its landing URL. Save the ad ID before comparing next week's export.
+
+**Fields to compare**
+
+`page_name` · `creative` · `landing_url` · `start_date` · `is_active` · `ad_id`
+
+The 2 December 2026 test returned 14 ad rows with text and landing links. The full export also contained the call to action. Availability varies by ad.
+
+**Can I see which ad made the most sales?**
+
+No. An active ad or a long run does not prove performance. This example shows creative and destination when available. Spend, clicks and conversions are not guaranteed.
 
 ## In short
 
@@ -18,7 +34,7 @@ Facebook Ads Library scraper API: any advertiser's Facebook and Instagram ads fr
 | **You give** | Facebook page names |
 | **We do** | Read the advertiser's ads in Meta's public Ad Library |
 | **You get** | One row per ad: text, headline, call to action, landing page, format, platforms (Facebook, Instagram...), impressions band, page likes and dates, plus every field the supplier returns (`source_data`) |
-| **It costs** | $12.50 per 1,000 ads today, $1.95 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.45 per check today, $0.006 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `jmlp/meta-ad-library-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.95 per 1,000 ads + $0.001 per run. Optional scheduled monitoring: +$0.006 per check (one-off runs never pay it). Apify also bills the supplier Actor `jmlp/meta-ad-library-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook |
 | **What others don't do** | Monitor mode compares each run with the last one: new ads, edited creatives, ads that stopped, and a long-running ad flag (a likely winner), instead of a one-off dump. |
 

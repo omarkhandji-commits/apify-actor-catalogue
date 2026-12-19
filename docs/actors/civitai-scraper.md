@@ -1,15 +1,31 @@
 ---
 title: "Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K"
-description: "Scrape Civitai AI image models by keyword, creator or tag: checkpoints, LoRAs, embeddings with downloads, likes, comments, tips, base model (SDXL, Flux, Pony), trigger words, file size, download link, licence and preview image. No login. $0.35 per 1,000 models."
+description: "Compare Civitai checkpoints and LoRAs by base model, file size, downloads and likes. Check licences and trigger words on the linked model page. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K
 
-Scrape Civitai AI image models by keyword, creator or tag: checkpoints, LoRAs, embeddings with downloads, likes, comments, tips, base model (SDXL, Flux, Pony), trigger words, file size, download link, licence and preview image. No login. $0.35 per 1,000 models.
+Compare Civitai checkpoints and LoRAs by base model, file size, downloads and likes. Check licences and trigger words on the linked model page. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/civitai-scraper](https://apify.com/om_kh/civitai-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Check whether a model fits your setup before downloading](https://apify.com/om_kh/civitai-scraper/examples/civitai-scraper-portrait-anime-style)**
+
+Compare portrait and anime style results. Check the base model and file size before sorting by downloads. Skip any rows reporting an error.
+
+**Fields to compare**
+
+`name` · `modelType` · `latestBaseModel` · `fileSizeMb` · `downloads` · `url`
+
+The 10 December 2026 test produced two model rows and one error. Neither model returned trigger words. Check the source before relying on this field.
+
+**Can I rely on a blank trigger word field?**
+
+No. A blank value means no trigger words were returned. Check the model page for usage instructions and licensing. Download counts do not guarantee compatibility.
 
 ## In short
 

@@ -1,15 +1,31 @@
 ---
 title: "LinkedIn Company Info Scraper - Employee Count, Size, HQ"
-description: "LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $3 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP."
+description: "Compare LinkedIn company size ranges, employee counts, industry, websites and recent posts. Confirm the company before updating your CRM. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # LinkedIn Company Info Scraper - Employee Count, Size, HQ
 
-LinkedIn company info scraper: name, tagline, industry, size, exact employee count, followers, headquarters, type, founded year, specialties, website, logo and latest post. Paste company links or names. $3 per 1,000 companies + $0.001 per run. No login, no cookies. JSON, CSV, API, MCP.
+Compare LinkedIn company size ranges, employee counts, industry, websites and recent posts. Confirm the company before updating your CRM. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/linkedin-company-scraper](https://apify.com/om_kh/linkedin-company-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Check company size before adding a business to your CRM](https://apify.com/om_kh/linkedin-company-scraper/examples/vigia-linkedin-company-monitor-quickstart)**
+
+Start with Stripe. Confirm the website, then compare the company size range with the profile employee count before updating a CRM record.
+
+**Fields to compare**
+
+`companyName` · `website` · `industry` · `companySize` · `employeeCount` · `linkedinUrl`
+
+Both company records in the 9 December 2026 test included a size range, employee count and website. This is a separate sample from the Stripe example.
+
+**Why can the two headcounts differ?**
+
+The published size range and the employee count shown on LinkedIn are different measures. Neither verifies current payroll. Use the website to distinguish similarly named companies.
 
 ## In short
 

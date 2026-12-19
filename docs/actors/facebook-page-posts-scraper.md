@@ -1,15 +1,31 @@
 ---
 title: "Facebook Page Posts Scraper - Likes, Comments, Date"
-description: "Scrape posts from any public Facebook page: text, URL, date, reactions, comments and shares, plus engagement per post and its rate against the page's followers. Paste page URLs, JSON, CSV or Excel, or API. No login. Social listening and competitor research. $10/1K posts, $2.33/1K from 16 Dec."
+description: "Compare Facebook page posts by comments, shares and engagement relative to page followers. Find posts above the page median and open the originals. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Page Posts Scraper - Likes, Comments, Date
 
-Scrape posts from any public Facebook page: text, URL, date, reactions, comments and shares, plus engagement per post and its rate against the page's followers. Paste page URLs, JSON, CSV or Excel, or API. No login. Social listening and competitor research. $10/1K posts, $2.33/1K from 16 Dec.
+Compare Facebook page posts by comments, shares and engagement relative to page followers. Find posts above the page median and open the originals. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-page-posts-scraper](https://apify.com/om_kh/facebook-page-posts-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**[Find the Facebook posts worth reviewing first](https://apify.com/om_kh/facebook-page-posts-scraper/examples/vigia-facebook-posts-monitor-quickstart)**
+
+Start with Nike. Sort by engagement_vs_page_median, open the original post and compare posts from the same period.
+
+**Fields to compare**
+
+`text` · `published_at` · `sharesCount` · `engagement_rate_pct` · `engagement_vs_page_median` · `url`
+
+In a 10-post test on 11 December 2026, all ten rows had share counts and an engagement rate. Video length was available for six.
+
+**Is the engagement rate a measure of reach?**
+
+No. The denominator is the page follower count, not impressions. A high rate helps shortlist posts to review. It does not show sales or unique viewers.
 
 ## In short
 
@@ -18,7 +34,7 @@ Scrape posts from any public Facebook page: text, URL, date, reactions, comments
 | **You give** | Public Facebook page links |
 | **We do** | Read the page's posts |
 | **You get** | One row per post: text, link, date, reactions by type, comments, shares, video length, page followers and engagement rate, plus every field the supplier returns (`source_data`). **Added by us:** engagement per post (reactions + comments + shares) and its rate against the page's followers |
-| **It costs** | $10 per 1,000 posts today, $2.33 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `memo23/facebook-page-posts-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.33 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `memo23/facebook-page-posts-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook or read private profiles and groups |
 
 ## Input fields

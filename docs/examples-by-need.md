@@ -9,7 +9,7 @@ description: "Choose a ready-to-run example for ad research, product tracking, c
 
 **[Compare two Apify exports](compare-exports.html)** · Run a local comparison with fictional data or two JSON files. Match ads, products or places by a unique field.
 
-Each example opens on Apify with inputs you can review before starting. Check the price and any external data provider fees in the guide. Start with a small sample.
+Review the example input before starting. For FlixBus, copy the JSON from the guide into the Apify form. Check the price and any external data provider fees in the guide. Start with a small sample.
 
 ## [How to compare a competitor’s LinkedIn ads week by week](guides/competitor-ad-watch.md)
 
@@ -70,3 +70,13 @@ Collect public requests and compare advertised vacancies as separate sources for
 - [Separate product requests from Reddit mentions](https://apify.com/om_kh/reddit-posts-comments-scraper/examples/vigia-reddit-brand-monitor-quickstart) · [Fields and pricing](actors/reddit-posts-comments-scraper.md)
 - [Review public contributions across subreddits](https://apify.com/om_kh/reddit-user-scraper/examples/vigia-reddit-user-monitor-quickstart) · [Fields and pricing](actors/reddit-user-scraper.md)
 - [Compare data analyst job listings across markets](https://apify.com/om_kh/seek-jobstreet-jobs-scraper/examples/seek-jobstreet-jobs-scraper-data-analyst) · [Fields and pricing](actors/seek-jobstreet-jobs-scraper.md)
+
+## Five more decisions
+
+Four links open public Apify examples. The FlixBus guide contains the JSON to paste in the input form.
+
+- [Find the Facebook posts worth reviewing first](https://apify.com/om_kh/facebook-page-posts-scraper/examples/vigia-facebook-posts-monitor-quickstart) — Start with Nike. Sort by engagement_vs_page_median, open the original post and compare posts from the same period. [Fields and limits](actors/facebook-page-posts-scraper.md)
+- [Check where a competitor's Facebook ad sends shoppers](https://apify.com/om_kh/facebook-ads-library-scraper/examples/vigia-ads-library-monitor-quickstart) — Start with Nike. Read the creative beside its landing URL. Save the ad ID before comparing next week's export. [Fields and limits](actors/facebook-ads-library-scraper.md)
+- [Check company size before adding a business to your CRM](https://apify.com/om_kh/linkedin-company-scraper/examples/vigia-linkedin-company-monitor-quickstart) — Start with Stripe. Confirm the website, then compare the company size range with the profile employee count before updating a CRM record. [Fields and limits](actors/linkedin-company-scraper.md)
+- [Compare the cheapest fare with the quickest direct trip](actors/flixbus-scraper.md) — Start with Prague to Brno for tomorrow. Compare prices in one currency, then check transfers and travel time before opening the booking link. [Fields and limits](actors/flixbus-scraper.md)
+- [Check whether a model fits your setup before downloading](https://apify.com/om_kh/civitai-scraper/examples/civitai-scraper-portrait-anime-style) — Compare portrait and anime style results. Check the base model and file size before sorting by downloads. Skip any rows reporting an error. [Fields and limits](actors/civitai-scraper.md)

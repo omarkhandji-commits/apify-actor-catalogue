@@ -25,7 +25,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Bilibili Scraper](bilibili-scraper.md) — $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run
 - [Booking.com Reviews Scraper - Score, Text, Guest Name](booking-com-reviews-scraper.md) — $1 per 1,000 reviews, no start fee
 - [Business Email Finder API - Verify, Score, Confidence](vigia-lead-quality-api.md) — $0.01 per verified lead + $0.001 per run
-- [Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K](civitai-scraper.md) — **$0.35 per 1,000 models** + $0.001 per run
+- [Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K](civitai-scraper.md) — Compare Civitai checkpoints and LoRAs by base model, file size, downloads and likes. Check licences and trigger words on the linked model page. $0.35 per 1,000 models plus $0.001 per run. No separate supplier fee.
 - [Coles Scraper - Australia Prices, Specials, Barcodes](coles-australia-scraper.md) — $3 per 1,000 products, with or without details (since 10 December 2026; before that $1 without details), no start fee
 - [Company Careers Page Scraper - Jobs from Any Career Site](careers-page-scraper.md) — **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans)
 - [Craigslist Classifieds Scraper - Listings, Prices, Photos](craigslist-scraper.md) — $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run
@@ -33,10 +33,10 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Etsy Scraper](etsy-listings-scraper.md) — $7 per 1,000 listings today, $1.75 per 1,000 from 16 December 2026 + $0.001 per run
 - [Eventbrite Events Scraper - Prices, Organizers $2/1K](eventbrite-scraper.md) — $2 per 1,000 events (organizer details included) + $0.001 per run
 - [Facebook Ad Creative Tracker - New, Edited, Dropped Ads](facebook-ad-creative-tracker.md) — $2 per 1,000 changed ads + $0.001 per run
-- [Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions](facebook-ads-library-scraper.md) — $12.50 per 1,000 ads today, $1.95 per 1,000 from 16 December 2026 + $0.001 per run
+- [Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions](facebook-ads-library-scraper.md) — Search Meta Ad Library for Facebook and Instagram ads. Pair ad text with destination, start date and active status. Compare ad IDs across exports. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target.
 - [Facebook Page Info Scraper - Followers, Contact, About](facebook-page-scraper.md) — $10 per 1,000 pages today, $1.56 per 1,000 from 16 December 2026 + $0.001 per run
-- [Facebook Page Posts Scraper - Likes, Comments, Date](facebook-page-posts-scraper.md) — $10 per 1,000 posts today, $2.33 per 1,000 from 16 December 2026 + $0.001 per run
-- [FlixBus Scraper - Bus & Train Prices, Seats $1/1K](flixbus-scraper.md) — $1 per 1,000 trips + $0.001 per run
+- [Facebook Page Posts Scraper - Likes, Comments, Date](facebook-page-posts-scraper.md) — Compare Facebook page posts by comments, shares and engagement relative to page followers. Find posts above the page median and open the originals. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
+- [FlixBus Scraper - Bus & Train Prices, Seats $1/1K](flixbus-scraper.md) — Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers. Check stations, seats and booking links for your route. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee.
 - [France Company Registry Scraper - Search, SIREN, VAT](france-company-registry-scraper.md) — $2.50 per 1,000 companies + $0.001 per run
 - [G2 Software Reviews Scraper - Ratings, Pros, Cons](g2-reviews-scraper.md) — $1 per 1,000 reviews + $0.001 per run
 - [Glassdoor Reviews Scraper](glassdoor-reviews-scraper.md) — $4.50 per 1,000 reviews, no start fee
@@ -63,7 +63,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU](seek-jobstreet-jobs-scraper.md) — Compare SEEK, JobStreet and JobsDB vacancies by role, location, work type and salary period. Keep direct job links and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run.
 - [Lever.co Jobs API - Title, Location, Department, Salary](lever-jobs-api.md) — $1.50 per 1,000 jobs + $0.001 per run
 - [LinkedIn Ads Library Scraper - Impressions, Targeting](linkedin-ad-library-scraper.md) — $2 per 1,000 ads on the free plan ($1.70 to $1.10 on paid plans), no start fee
-- [LinkedIn Company Info Scraper - Employee Count, Size, HQ](linkedin-company-scraper.md) — $3 per 1,000 companies + $0.001 per run
+- [LinkedIn Company Info Scraper - Employee Count, Size, HQ](linkedin-company-scraper.md) — Compare LinkedIn company size ranges, employee counts, industry, websites and recent posts. Confirm the company before updating your CRM. $3 per 1,000 companies plus $0.001 per run. No separate supplier fee.
 - [LinkedIn Job Search Scraper - Salaries, Descriptions](linkedin-jobs-scraper.md) — $0.35 per 1,000 jobs, no start fee, no monitoring fee
 - [Medium Scraper - Articles, Full Text, Tags $2/1K](medium-scraper.md) — $2 per 1,000 articles + $0.001 per run
 - [Netherlands Company Registry Scraper - Name, KVK, Status](netherlands-company-registry-scraper.md) — $0.002 per company + $0.001 per run

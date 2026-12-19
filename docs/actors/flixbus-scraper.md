@@ -1,15 +1,44 @@
 ---
 title: "FlixBus Scraper - Bus & Train Prices, Seats $1/1K"
-description: "Scrape FlixBus and FlixTrain rides for any city pairs and dates: price, seats left, departure and arrival time, duration, stations, transfers, operator, amenities and booking link. Date ranges, direct-only and max-price filters. No login. $1 per 1,000 trips."
+description: "Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers. Check stations, seats and booking links for your route. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # FlixBus Scraper - Bus & Train Prices, Seats $1/1K
 
-Scrape FlixBus and FlixTrain rides for any city pairs and dates: price, seats left, departure and arrival time, duration, stations, transfers, operator, amenities and booking link. Date ranges, direct-only and max-price filters. No login. $1 per 1,000 trips.
+Compare FlixBus and FlixTrain trips by departure, duration, fares and transfers. Check stations, seats and booking links for your route. $1 per 1,000 trips plus $0.001 per run. No separate supplier fee.
 
 **Run it on Apify:** [https://apify.com/om_kh/flixbus-scraper](https://apify.com/om_kh/flixbus-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+## Try this example
+
+**Compare the cheapest fare with the quickest direct trip**
+
+Start with Prague to Brno for tomorrow. In the [Apify input form](https://apify.com/om_kh/flixbus-scraper/input-schema), switch to JSON and paste this example. Leave the start date out so it always uses tomorrow.
+
+```json
+{
+  "routes": [
+    "Prague -> Brno"
+  ],
+  "numberOfDays": 1,
+  "currency": "EUR",
+  "maxTotalChargeUsd": 0.1
+}
+```
+
+ Compare prices in one currency, then check transfers and travel time before opening the booking link.
+
+**Fields to compare**
+
+`route` · `departure` · `durationMinutes` · `price` · `currency` · `transfers` · `bookingUrl`
+
+The 10 December 2026 test returned 54 trips. One Prague to Brno option took 145 minutes and cost EUR 13.99 at the time. This is a historical example, not a live quote.
+
+**Is the displayed fare locked in?**
+
+No. Fares and seats can change. Check the exact stations and confirm the total on the booking page. An empty route does not prove that service was discontinued.
 
 ## In short
 
