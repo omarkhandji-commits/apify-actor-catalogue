@@ -1,13 +1,13 @@
 ---
 title: "Facebook Page Posts Scraper - Likes, Comments, Date"
-description: "Compare Facebook page posts by comments, shares and engagement relative to page followers. Find posts above the page median and open the originals. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target."
+description: "Compare Facebook page posts by shares, comments and engagement rate. Check publication dates before comparing performance. Recent coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Page Posts Scraper - Likes, Comments, Date
 
-Compare Facebook page posts by comments, shares and engagement relative to page followers. Find posts above the page median and open the originals. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
+Compare Facebook page posts by shares, comments and engagement rate. Check publication dates before comparing performance. Recent coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-page-posts-scraper](https://apify.com/om_kh/facebook-page-posts-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -15,7 +15,7 @@ Compare Facebook page posts by comments, shares and engagement relative to page 
 
 **[Find the Facebook posts worth reviewing first](https://apify.com/om_kh/facebook-page-posts-scraper/examples/vigia-facebook-posts-monitor-quickstart)**
 
-Start with Nike. Sort by engagement_vs_page_median, open the original post and compare posts from the same period.
+Start with Nike. Check published_at before sorting by engagement. The newest post in our 18 December 2026 test was dated 15 September 2025.
 
 **Fields to compare**
 
@@ -23,9 +23,9 @@ Start with Nike. Sort by engagement_vs_page_median, open the original post and c
 
 In a 10-post test on 11 December 2026, all ten rows had share counts and an engagement rate. Video length was available for six.
 
-**Is the engagement rate a measure of reach?**
+**Are these the newest posts on the page?**
 
-No. The denominator is the page follower count, not impressions. A high rate helps shortlist posts to review. It does not show sales or unique viewers.
+Not necessarily. Only posts returned by the provider are included. Check the publication dates. Engagement relative to followers does not measure reach or sales.
 
 ## In short
 
