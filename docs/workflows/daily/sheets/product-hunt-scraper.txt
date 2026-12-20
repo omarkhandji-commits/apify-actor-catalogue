@@ -122,7 +122,7 @@ function decide(p, history, current, options = {}) {
 
 // Paste into a NEW Google Sheets bound Apps Script project. No network calls or email.
 function onOpen(){
-  SpreadsheetApp.getUi().createMenu('Daily review').addItem('Prepare a blank file','prepare').addItem('Try two days','example').addItem('Update decisions','refresh').addToUi();
+  SpreadsheetApp.getUi().createMenu('Daily review').addItem('Prepare a blank file','prepare').addItem('Try two days','example').addItem('Update decisions','refresh').addItem('Show latest priorities and checks','focusLatest').addToUi();
 }
 function headers(){
   return ['actor','batch','utc'].concat(PROFILE.cols);
@@ -175,19 +175,27 @@ function analyseBatches(rows,options){
   const countSamples=[...batches.keys()].filter(k=>String(k).startsWith('sample-')).length;
   if(countSamples && countSamples!==batches.size)throw Error('Separate the example from live data. Use a fresh spreadsheet.');
   if(countSamples)options={...options,currency:'USD',sameTerms:true,scope:'Example'};
-  let latest;
+  let latest,focus=[],lastSeen='';
+  const key=row=>JSON.stringify(PROFILE.key.map(k=>String(row[k]??'').trim()));
   for(const [batch,items] of batches){
     const data=items.map(a=>a.row);
-    latest=decide(PROFILE,[...history.values()],data,options);
+    const keys=new Set(data.map(key));
+    latest=decide(PROFILE,Array.from(keys,k=>history.get(k)).filter(Boolean),data,options);
+    lastSeen=String(items[items.length-1].utc||batch);
+    const line=v=>[batch,v.state,v.name,v.reason,v.next,v.url,items[v.row-1].utc,v.row];
+    focus=latest.alerts.concat(latest.results.filter(v=>v.state==='Check')).map(line);
+    const other=latest.results.filter(v=>!['Priority','Check'].includes(v.state)).map(line);
+    ledger.push(...focus.concat(other).reverse());
     for(const v of latest.results){
       const row=data[v.row-1];
-      if(!['Repeat','Check'].includes(v.state))history.set(JSON.stringify(PROFILE.key.map(k=>String(row[k]).trim())),row);
-      ledger.push([batch,v.state,v.name,v.reason,v.next,v.url,items[v.row-1].utc,v.row]);
+      if(!['Repeat','Check'].includes(v.state))history.set(key(row),row);
     }
   }
-  return {latest,ledger:ledger.reverse(),sample:!!countSamples};
+  return {latest,ledger:ledger.reverse(),focus,lastSeen,sample:!!countSamples};
 }
-function refresh(){
+function focusLatest(){refresh(true);}
+function refresh(mode){
+  const focused=mode===true;
   const lock=LockService.getDocumentLock();
   if(!lock.tryLock(5000))throw Error('Another refresh is running.');
   try {
@@ -198,11 +206,15 @@ function refresh(){
     const [head,...rows]=inbox.getDataRange().getValues();
     if(head.join('|')!==headers().join('|'))throw Error('Keep the original Inbox column order.');
     const [include,exclude,minDrop,sameTerms,scope,currency]=settings.getRange(2,2,6,1).getValues().flat();
-    const {latest,ledger,sample}=analyseBatches(rows,{include,exclude,minDrop,sameTerms,scope,currency});
+    const report=analyseBatches(rows,{include,exclude,minDrop,sameTerms,scope,currency});
+    const {latest,sample,lastSeen}=report,ledger=focused?report.focus:report.ledger;
     const n=ledger.length,columns=['Batch','Decision','Record','Reason','Next step','Source','Observed UTC','Batch row'];
     if(n+3>out.getMaxRows())out.insertRowsAfter(out.getMaxRows(),n+3-out.getMaxRows());
-    if(out.getLastRow()>3)out.getRange(4,1,out.getLastRow()-3,8).clearContent();
+    if(out.getLastRow()>3)out.getRange(4,1,out.getLastRow()-3,8).clearContent().setBackground(null);
     out.getRange(2,1).setValue(latest?(sample?'EXAMPLE · ':'Latest · ')+latest.alerts.length+' priorities · '+(latest.counts.Check||0)+' checks · '+latest.total+' rows':'No data');
+    out.getRange(2,2).setValue(focused?'Focus':'History');
+    out.getRange(2,3).setValue(cleanCell(lastSeen));
+    out.getRange(2,4).setValue(focused?(n?'Latest priorities and checks only':'No items to review in this batch'):'Most recent batch first');
     out.getRange(2,1,1,8).setBackground('#dcf4eb').setFontWeight('bold');
     formatHeader(out,columns,3);
     [360,105,228,300,370,225,158,100].forEach((w,i)=>out.setColumnWidth(i+1,w));
@@ -211,5 +223,6 @@ function refresh(){
       out.getRange(4,2,n,1).setBackgrounds(ledger.map(r=>[({Priority:'#aff2ce',Check:'#ffe8be',Changed:'#d7eaff'})[r[1]]||'#eef3f3']));
     }
     out.setRowHeight(2,36);
+    if(focused)book.setActiveSheet(out);
   } finally { lock.releaseLock(); }
 }
