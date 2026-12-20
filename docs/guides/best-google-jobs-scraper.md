@@ -21,11 +21,17 @@ If you are hiring in one city, start with a small search. In the October 17, 202
 
 Below are three rows from that public search. Employer names, identifiers and tracking links are omitted. Salary values are as reported, not verified compensation.
 
-| Role | Location | Annual salary (USD) | Posted | Application link check |
-| --- | --- | --- | --- | --- |
-| Data Analytics Engineer | New York, NY | 150,000 to 225,000 | Not supplied | Access refused |
-| Data Engineering | New York, NY | 60,000 to 91,500 | 2026-12-15 | Page responded, vacancy unconfirmed |
-| Data Engineer | New York, NY | Not supplied | 2026-12-16 | Matching title found |
+**Data Analytics Engineer** · New York, NY<br>
+$150,000 to $225,000 a year · Date not supplied<br>
+Application link · Access refused
+
+**Data Engineering** · New York, NY<br>
+$60,000 to $91,500 a year · Posted 2026-12-15<br>
+Application link · Page responded, vacancy unconfirmed
+
+**Data Engineer** · New York, NY<br>
+Salary not supplied · Posted 2026-12-16<br>
+Application link · Matching title found
 
 [Download these three rows as CSV](../examples/google-jobs-scraper-sample.csv) · [Check live pricing and run on Apify](https://apify.com/om_kh/google-jobs-scraper)
 
