@@ -18,9 +18,15 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 | **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, whole channels, or search words |
 | **We do** | Read YouTube's own captions, human-written first, in the language you choose |
 | **You get** | One row per video: the full transcript as clean text, plus timestamped lines if you want them, and the list of languages available |
-| **It costs** | **$2 per 1,000 transcripts** (since 13 December 2026; it was $1). 100 videos = $0.20. Videos without captions are never charged; the first result of every run is free on the free Apify plan. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$2 per 1,000 transcripts** (since 13 December 2026; it was $1). 100 videos = $0.20. Videos without captions are never charged; Apify Free accounts get one free transcript when at least two are found in the first successful batch. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
 | **What others don't do** | Prefers human-written captions over auto-generated ones, can ask YouTube for a machine translation, returns SRT/VTT and RAG chunks, and never charges videos without captions. |
+
+## One run for several videos
+
+Paste several links into `videos` in a single run. For example, try `{"videos":["aircAruvnKk","dQw4w9WgXcQ"],"maxTotalChargeUsd":0.002}`. At the base rate on a paid plan, this budget covers one transcript. If the first video has no captions, the next can still be tried. On a discounted plan, your own rate applies.
+
+Use one link per video. A watch link and a short link to the same video produce at most one row. Missing captions cost $0. Check the number of rows in the dataset before retrying. If `RUN_SUMMARY.json` shows `BUDGET_EXHAUSTED`, some videos may not have been tried.
 
 ## Input fields
 
@@ -40,7 +46,7 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 | `translateTo` | string | Experimental: asks YouTube for its own machine translation into this language code (fr, es, pt-BR...). |
 | `outputFormats` | array | Add ready-to-use formats to every transcript: 'srt' and 'vtt' subtitle files as text, and 'chunks' (about 250-word passages with start and end times, ready to embed for RAG). |
 | `proxyConfiguration` | object | YouTube blocks datacenter IPs, so this Actor routes through a proxy. Default: `{"useApifyProxy": true}`. |
-| `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
+| `maxTotalChargeUsd` | number | Optional spending limit in USD. The lower of this and the platform limit applies. |
 | `youtube_url` | string | Same as one entry of `videos` (field name used by other YouTube transcript Actors). |
 | `videoUrl` | string | Same as one entry of `videos`. |
 | `channel_url` | string | Same as one entry of `channels`. |
