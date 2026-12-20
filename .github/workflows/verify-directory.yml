@@ -1,0 +1,62 @@
+name: Verify the n8n directory offline
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/verify-directory.yml
+      - docs/workflows/starters/directory.n8n.json
+permissions:
+  contents: read
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/workflows/starters
+      - name: Import and execute only the local directory in n8n
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=docs/workflows/starters
+          dir="$(mktemp -d)"
+          chmod 755 "$dir"
+          jq -e '[.nodes[].type] == ["n8n-nodes-base.manualTrigger","n8n-nodes-base.set","n8n-nodes-base.code","n8n-nodes-base.stickyNote"] and .active == false' "$src/directory.n8n.json"
+          jq '.id="checkDirectory01"' "$src/directory.n8n.json" > "$dir/test.json"
+          docker pull n8nio/n8n:latest
+          docker run --rm --network=none --cap-drop=ALL --security-opt=no-new-privileges \
+            -e N8N_DIAGNOSTICS_ENABLED=false -e N8N_VERSION_NOTIFICATIONS_ENABLED=false \
+            -e N8N_TEMPLATES_ENABLED=false -e N8N_LOG_LEVEL=error -e N8N_RUNNERS_ENABLED=true \
+            -v "$dir:/input:ro" --entrypoint sh n8nio/n8n:latest -ec '
+              n8n --version >&2
+              n8n import:workflow --input=/input/test.json >&2
+              n8n execute --id=checkDirectory01 --rawOutput
+            ' > "$dir/run.log" || { tail -c 1200 "$dir/run.log"; exit 1; }
+          python3 - "$dir/run.log" "$src/tools.json" <<'PY'
+          import json, sys, pathlib
+          log, reference = [pathlib.Path(x).read_text() for x in sys.argv[1:]]
+          expected = json.loads(reference)
+          assert len(expected) == 102
+          # CLI versions can add startup notices before the result.
+          for i, line in enumerate(log.splitlines(keepends=True)):
+              if line.strip().startswith(('{', '[')):
+                  try:
+                      value, _ = json.JSONDecoder().raw_decode(''.join(log.splitlines(keepends=True)[i:]).lstrip())
+                  except ValueError:
+                      continue
+                  if isinstance(value, dict) and 'data' in value:
+                      data = value['data']['resultData']['runData']
+                      final = data['Find matching tools'][-1]['data']['main'][0]
+                  elif isinstance(value, list) and len(value)==102:
+                      final = value
+                  else:
+                      continue
+                  assert [v['json'] for v in final] == expected
+                  print('n8n returned 102 of 102 matching rows with import links')
+                  break
+          else:
+              print(log[:540], log[-340:])
+              raise ValueError('No verified n8n result')
+          PY
