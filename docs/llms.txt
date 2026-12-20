@@ -1,5 +1,21 @@
 # om_kh Apify Actors
 
+**[Check duplicate rows in your CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/)** · Download [85 free spreadsheet templates](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+
+[Job postings](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/job-posting-duplicates.html) · [Product prices](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/product-price-tracker.html) · [Business locations](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/business-list-cleanup.html) · [Customer reviews](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/review-analysis.html)
+
+- [Find duplicate job postings in Google Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/job-posting-duplicates.html)
+- [Compare product prices in Google Sheets by SKU and currency](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/product-price-tracker.html)
+- [Compare 1688 and supplier quotes by minimum order size](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/supplier-quote-comparison.html)
+- [Analyze customer reviews in Google Sheets without double counting](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/review-analysis.html)
+- [Clean a Google Maps business list before importing to a CRM](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/business-list-cleanup.html)
+- [Compare ad creatives and landing pages in a spreadsheet](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/ads-landing-pages.html)
+- [Build a creator shortlist with comparable engagement data](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/creator-shortlist.html)
+- [Organize YouTube transcripts by video and language in Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/youtube-transcript-spreadsheet.html)
+- [Track social posts and replies in Google Sheets by URL](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/social-content-audit-sheet.html)
+- [Track Reddit, news and newsletter sources in Google Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/research-source-tracker.html)
+- [Compare property listings, events and travel dates in Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/listing-comparison.html)
+
 > 102 ready-to-run data Actors on Apify by om_kh: YouTube transcripts, comments and channel search, Google Trends, Google News, company job listings from ATS (Greenhouse, Lever, Ashby, Workday), reviews, social profiles, Google Maps, e-commerce and ad libraries. Pay per result. Callable from the Apify API, n8n/Make/Zapier, or any MCP client via https://mcp.apify.com.
 
 ## Choosing a tool

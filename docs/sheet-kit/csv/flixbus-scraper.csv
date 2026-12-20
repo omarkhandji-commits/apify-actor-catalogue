@@ -1,0 +1,5 @@
+route,departure,durationMinutes,price,currency,transfers,bookingUrl
+Paris to Lyon,2026-12-04T10:00:00Z,345,21,EUR,0,https://example.org/sample
+Paris to Lyon,2026-12-04T08:00:00Z,415,16,EUR,1,https://example.org/sample-2
+Paris to Lyon,2026-12-04T13:30:00Z,315,29,EUR,0,https://example.org/sample-3
+Paris to Lyon,2026-12-04T10:00:00Z,345,21,EUR,0,https://example.org/sample

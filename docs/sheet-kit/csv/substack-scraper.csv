@@ -1,0 +1,5 @@
+type,name,title,postDate,likes,url
+post,Studio Notes,Weekend reading list,2026-12-04T09:00:00Z,26,https://example.org/sample
+post,Studio Notes,A guide to studio lights,2026-12-05T10:00:00Z,12,https://example.org/sample-2
+post,Studio Notes,Behind the scenes,2026-12-06T10:00:00Z,64,https://example.org/sample-3
+post,Studio Notes,Weekend reading list,2026-12-04T09:00:00Z,26,https://example.org/sample

@@ -9,4 +9,6 @@ We count page openings on Actor pages, sample views and CSV downloads, and click
 
 The counter keeps a daily total for each Actor, page type and action. It sets no cookies and stores no visitor IDs. The browser sends the Actor name, page type and action without a referrer. Cloudflare processes the network request. The counter does not save IP addresses, file names, uploaded rows, search terms or contact details. GitHub hosts this site.
 
-Selecting a local file disables counting for the rest of that reader page session. Your JSON stays in your browser. Global Privacy Control and Do Not Track are respected. You can also block requests to the counter. The catalogue works without it.
+Selecting a local JSON file in the export reader disables counting for the rest of that reader page session. Your JSON stays in your browser. Global Privacy Control and Do Not Track are respected. You can also block requests to the counter. The catalogue works without it.
+
+The [CSV checker](sheet-kit/) processes files locally. The online checker and its spreadsheet guides count clicks on links to Apify under the same rules. The downloadable kit includes no counter. The kit never sends your rows or file name to the catalogue.

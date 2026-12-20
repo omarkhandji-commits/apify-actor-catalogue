@@ -1,0 +1,5 @@
+profile_url,shop_active,affiliate_signal
+https://example.org/sample,True,True
+https://example.org/sample-2,True,False
+https://example.org/sample-3,False,False
+https://example.org/sample,True,True

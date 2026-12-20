@@ -1,0 +1,5 @@
+name,price,in_stock,source_url
+Reading light,29.9,False,https://example.org/sample
+Clip reading light,18.5,True,https://example.org/sample-2
+Floor reading lamp,54,True,https://example.org/sample-3
+Reading light,29.9,False,https://example.org/sample

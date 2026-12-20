@@ -1,5 +1,9 @@
 # om_kh Apify Actor Catalogue
 
+**[Check duplicate rows in your CSV](sheet-kit/)** · Download [85 free spreadsheet templates](sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+
+[Job postings](guides/job-posting-duplicates.html) · [Product prices](guides/product-price-tracker.html) · [Business locations](guides/business-list-cleanup.html) · [Customer reviews](guides/review-analysis.html)
+
 **[Copy a ready-to-edit JSON example](guides/copy-inputs.html)** · Preview eleven tasks, from YouTube subtitles and Google Maps reviews to job searches and product comparisons.
 
 **[Prepare your own records](prepare-batch.html)** · 35 supported JSON inputs. Check missing fields and conflicting IDs locally. No automatic run.

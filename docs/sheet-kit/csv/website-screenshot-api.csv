@@ -1,0 +1,5 @@
+url,screenshotUrl,statusCode
+https://example.org/sample,https://example.org/sample,200
+https://example.org/sample-2,https://example.org/images/sample-2,200
+https://example.org/sample-3,https://example.org/images/sample-3,200
+https://example.org/sample,https://example.org/sample,200

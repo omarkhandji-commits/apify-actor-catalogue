@@ -5,6 +5,10 @@ description: "Ready-to-import n8n workflows: YouTube transcripts, Google Maps ne
 
 # Free n8n workflow templates
 
+**[Check duplicate rows in your CSV](../sheet-kit/)** · Download [85 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+
+[Job postings](../guides/job-posting-duplicates.html) · [Product prices](../guides/product-price-tracker.html) · [Business locations](../guides/business-list-cleanup.html) · [Customer reviews](../guides/review-analysis.html)
+
 [Practice with a sample CSV](../guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](../workflows/postman/catalogue-read-only.json)
 
 Download a `.json` file, then in n8n: **Workflows → Import from file**. Each template has a yellow *Setup* note:

@@ -1,0 +1,5 @@
+title,price_verified,exact_price,currency,price_verification_reason,product_url
+Travel pouch,True,18,SGD,,https://example.org/sample
+Zip pouch,True,14,SGD,,https://example.org/sample-2
+Waterproof pouch,True,23,SGD,,https://example.org/sample-3
+Travel pouch,True,18,SGD,,https://example.org/sample

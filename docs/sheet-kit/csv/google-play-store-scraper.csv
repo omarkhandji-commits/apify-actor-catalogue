@@ -1,0 +1,5 @@
+type,title,score,text,date,url
+app,Demo Calendar,4.3,,2026-12-04T09:00:00Z,https://example.org/sample
+app,Sample Planner,4.7,,2026-12-05T10:00:00Z,https://example.org/sample-2
+app,Test Diary,3.9,,2026-12-06T10:00:00Z,https://example.org/sample-3
+app,Demo Calendar,4.3,,2026-12-04T09:00:00Z,https://example.org/sample
