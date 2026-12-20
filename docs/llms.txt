@@ -10,7 +10,7 @@
 - [Analyze customer reviews in Google Sheets without double counting](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/review-analysis.html)
 - [Clean a Google Maps business list before importing to a CRM](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/business-list-cleanup.html)
 - [Compare ad creatives and landing pages in a spreadsheet](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/ads-landing-pages.html)
-- [Build a creator shortlist with comparable engagement data](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/creator-shortlist.html)
+- [Build a creator shortlist with comparable engagement data](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/creator-engagement-spreadsheet.html)
 - [Organize YouTube transcripts by video and language in Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/youtube-transcript-spreadsheet.html)
 - [Track social posts and replies in Google Sheets by URL](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/social-content-audit-sheet.html)
 - [Track Reddit, news and newsletter sources in Google Sheets](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/research-source-tracker.html)

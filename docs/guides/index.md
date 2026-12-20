@@ -17,7 +17,7 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 - [Analyze customer reviews in Google Sheets without double counting](../guides/review-analysis.html)
 - [Clean a Google Maps business list before importing to a CRM](../guides/business-list-cleanup.html)
 - [Compare ad creatives and landing pages in a spreadsheet](../guides/ads-landing-pages.html)
-- [Build a creator shortlist with comparable engagement data](../guides/creator-shortlist.html)
+- [Build a creator shortlist with comparable engagement data](../guides/creator-engagement-spreadsheet.html)
 - [Organize YouTube transcripts by video and language in Sheets](../guides/youtube-transcript-spreadsheet.html)
 - [Track social posts and replies in Google Sheets by URL](../guides/social-content-audit-sheet.html)
 - [Track Reddit, news and newsletter sources in Google Sheets](../guides/research-source-tracker.html)
