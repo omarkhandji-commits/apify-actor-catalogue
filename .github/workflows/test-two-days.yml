@@ -1,0 +1,68 @@
+name: Test the two-day comparison in n8n
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/test-two-days.yml
+      - docs/workflows/daily/two-days.n8n.json
+permissions:
+  contents: read
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/workflows/daily
+      - name: Run the fictional job lead example without network access
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=docs/workflows/daily
+          dir="$(mktemp -d)"
+          chmod 755 "$dir"
+          jq -e '[.nodes[].type] == ["n8n-nodes-base.manualTrigger","n8n-nodes-base.set","n8n-nodes-base.code","n8n-nodes-base.stickyNote"] and .active == false' "$src/two-days.n8n.json"
+          jq '.id="dailyCompare0001"' "$src/two-days.n8n.json" > "$dir/test.json"
+          docker pull n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04
+          docker run --rm --network=none --cap-drop=ALL --security-opt=no-new-privileges \
+            -e N8N_DIAGNOSTICS_ENABLED=false -e N8N_VERSION_NOTIFICATIONS_ENABLED=false \
+            -e N8N_TEMPLATES_ENABLED=false -e N8N_RUNNERS_ENABLED=true \
+            -v "$dir:/input:ro" --entrypoint sh n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04 -ec '
+              n8n --version >&2
+              n8n import:workflow --input=/input/test.json >&2
+              n8n execute --id=dailyCompare0001 --rawOutput 2>&1
+            ' > "$dir/run.log" || { tail -c 1200 "$dir/run.log"; exit 1; }
+          python3 - "$dir/run.log" "$src/profiles.json" <<'PY'
+          import json, sys, pathlib
+          log, reference = [pathlib.Path(x).read_text() for x in sys.argv[1:]]
+          expected = json.loads(reference)
+          assert len(expected) == 102
+          # CLI versions can add startup notices before the result.
+          print('CLI output length',len(log))
+          for i, line in enumerate(log.splitlines(keepends=True)):
+              if line.strip().startswith(('{', '[')):
+                  try:
+                      value, _ = json.JSONDecoder().raw_decode(''.join(log.splitlines(keepends=True)[i:]).lstrip())
+                  except ValueError:
+                      continue
+                  if isinstance(value, dict) and 'resultData' in value:
+                      final = value['resultData']['runData']['Compare two days'][-1]['data']['main'][0]
+                  elif isinstance(value, dict) and 'data' in value:
+                      data = value['data']['resultData']['runData']
+                      final = data['Compare two days'][-1]['data']['main'][0]
+                  elif isinstance(value, list) and len(value)==1:
+                      final = value
+                  else:
+                      continue
+                  item = final[0]['json']
+                  assert item['source']=='google-jobs-scraper' and item['fictional'] is True
+                  assert item['counts']=={'Seen':1,'Priority':1,'Check':1,'Repeat':1}
+                  assert item['alerts'][0]['row']==2 and 'decisions' in final[0]['binary']
+                  print('Native test passed. 1 new posting, 1 seen, 1 missing link, 1 duplicate and an export.')
+                  break
+          else:
+              print(log[:540], log[-340:])
+              raise ValueError('No verified n8n result')
+          PY
