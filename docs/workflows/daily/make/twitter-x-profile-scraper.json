@@ -1,0 +1,219 @@
+{
+  "name": "Twitter X Profile | Compare responses to posts from one account",
+  "flow": [
+    {
+      "id": 1,
+      "module": "apify:runActorNew",
+      "version": 1,
+      "mapper": {
+        "actorId": "gnx0B4S8v5dnrXfTK",
+        "runSync": true,
+        "actor_search_type": "store",
+        "maxTotalChargeUsd": "0.50",
+        "inputBodygnx0B4S8v5dnrXfTK": "{\n  \"handles\": [\n    \"nike\"\n  ]\n}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Check query and cost before starting"
+        },
+        "restore": {
+          "expect": {
+            "actorId": {
+              "mode": "chose",
+              "label": "twitter-x-profile-scraper (om_kh/twitter-x-profile-scraper)"
+            },
+            "runSync": {
+              "mode": "chose"
+            },
+            "actor_search_type": {
+              "label": "Apify Store Actors"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "actor_search_type",
+            "type": "select",
+            "label": "Search Actors from",
+            "required": true,
+            "validate": {
+              "enum": [
+                "user",
+                "store"
+              ]
+            }
+          },
+          {
+            "name": "runSync",
+            "type": "boolean",
+            "label": "Run synchronously",
+            "required": true
+          },
+          {
+            "name": "actorId",
+            "type": "select",
+            "label": "Actor",
+            "required": true
+          },
+          {
+            "name": "inputBodygnx0B4S8v5dnrXfTK",
+            "type": "text",
+            "label": "Input JSON",
+            "required": true
+          },
+          {
+            "name": "maxTotalChargeUsd",
+            "type": "number",
+            "label": "Maximum cost per run"
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 2,
+      "module": "apify:fetchDatasetItems",
+      "version": 1,
+      "mapper": {
+        "type": "clean",
+        "limit": "100",
+        "format": "json",
+        "datasetId": "{{1.defaultDatasetId}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Read up to 100 rows"
+        },
+        "restore": {
+          "expect": {
+            "type": {
+              "mode": "chose",
+              "label": "Clean"
+            },
+            "format": {
+              "mode": "chose",
+              "label": "JSON"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "datasetId",
+            "type": "text",
+            "label": "Dataset ID",
+            "required": true
+          },
+          {
+            "name": "type",
+            "type": "select",
+            "label": "Data transformation",
+            "required": true,
+            "validate": {
+              "enum": [
+                "clean",
+                "simplified",
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "format",
+            "type": "select",
+            "label": "Format",
+            "required": true,
+            "validate": {
+              "enum": [
+                "json",
+                "csv",
+                "html",
+                "xml",
+                "rss",
+                "xlsx"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "type": "uinteger",
+            "label": "Limit",
+            "validate": {
+              "max": 100000,
+              "min": 1
+            }
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {},
+      "mapper": {
+        "mode": "fromAll",
+        "insertUnformatted": true,
+        "valueInputOption": "RAW",
+        "insertDataOption": "INSERT_ROWS",
+        "spreadsheetId": "",
+        "sheetId": "Inbox",
+        "includesHeaders": true,
+        "values": {
+          "0": "twitter-x-profile-scraper",
+          "1": "{{1.defaultDatasetId}}",
+          "2": "{{formatDate(now; \"YYYY-MM-DD HH:mm:ss\"; \"UTC\")}}",
+          "3": "{{2.text}}",
+          "4": "{{2.published_at}}",
+          "5": "{{2.replyCount}}",
+          "6": "{{2.url}}"
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Append Twitter X Profile to your private Inbox"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "designer": {
+      "orphans": []
+    },
+    "scenario": {
+      "dlq": false,
+      "slots": null,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false,
+      "freshVariables": false,
+      "autoCommitTriggerLast": true
+    }
+  }
+}

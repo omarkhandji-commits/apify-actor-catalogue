@@ -1,5 +1,9 @@
 # om_kh Apify Actor Catalogue
 
+<!-- daily-preview -->
+**[Compare two exports on your device](workflows/#daily-google-jobs-scraper)** · [Check hotel price drops](workflows/#daily-google-hotels-scraper) · [Download the 102-source kit](workflows/daily/compare-102.zip)
+<!-- /daily-preview -->
+
 [Try the free row reviewer](sheet-kit/#google-jobs-scraper) · [Get the 102 review and field-mapping pairs](workflows/review/review-102.zip)
 
 **[Choose a Make or n8n template for any of 102 Actors](workflows/)** · [Download all 204 starter files](workflows/starters/all-102.zip)

@@ -1,0 +1,26 @@
+### Test before paying for a run
+
+1. Pick your source above. Run the example, filter the results or load two of your own exports in the browser. Use the same search scope in both files. The reviewer reads the selected fields locally and exports decisions with original row numbers. Keep your original files.
+2. For a manual n8n workflow, import [two-days.n8n.json](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/daily/two-days.n8n.json). No credentials or external services are required. Run the fictional job example. In **Choose source and terms**, set actor to `list` for all 102 IDs. To compare real data, use the exact ID and put authorised JSON arrays in previousJSON and currentJSON. These values are saved in your workflow. Remove them before sharing. No live API call is made by this example.
+3. Priorities are review suggestions. Check source links, prices and conditions yourself. Duplicate checks use the fields shown for each source. They cannot prove a match, detect every duplicate or establish fraud. No notification or email goes out by default.
+
+### Make to Google Sheets
+
+- Choose a source. Download **Make → Sheets** and the matching **Sheets script**. Open a new private Google Sheet for one query. In Extensions → Apps Script, review and paste the script, save and reload the spreadsheet. The script uses the current spreadsheet only. It sends no emails. Use **Daily review → Prepare a blank file**. To practice, use **Try two days**. For production, prepare a separate blank file without example rows.
+- Import the blueprint in a new Make scenario. Leave scheduling off. Choose your Apify connection in both Apify modules, confirm the Actor, review the sample input and check the budget. Connect your own Google Sheets account and select the prepared file and **Inbox**. Keep the columns in their original order and set input mode to **Raw** to keep imported text from becoming formulas. Verify the mappings after picking the file. Actor ID, dataset ID and UTC timestamp come before the data fields. The second module requests up to 100 rows.
+- After the batch completes, select **Daily review → Update decisions**. The Decisions tab is rebuilt from the Inbox history and belongs to the script. Keep your own notes elsewhere. To refresh automatically, create an optional time-driven trigger for `refresh` in the spreadsheet script editor after your scheduled collection. Leave time for data retrieval. Make credits may apply to every inserted row. Google account permissions and quotas apply. No customer account was used to test live writes.
+- Use one file per location, currency and offer scope. Archive and start a new file before 5,000 data rows. The first three columns identify the run. Do not reorder Inbox or merge batches. Changing settings re-evaluates the entire history.
+
+### Scheduled n8n
+
+The separate **n8n · scheduled** file starts inactive. Review the input, account timezone, credentials, per-call price and schedule before activating it. Importing does not run the Actor. Live requests ask for a USD 0.50 Apify limit each. A timeout may leave an Actor running. Check its status before retrying. The 7 am schedule uses the workflow timezone.
+
+Open **Find changes and create CSV** to change keywords, exclusions or the price threshold. The output contains the summary, original row numbers and decision CSV. Connect your preferred destination after this node for all decisions, or after the last node for priority alerts only. A successful first batch creates a baseline and may flag new jobs immediately. Failed or empty batches need separate error monitoring. Each schedule should serve one unchanged query. Change scope if the query changes.
+
+The [n8n static data feature](https://docs.n8n.io/code/cookbook/builtin/get-workflow-static-data/) is experimental. Only successful, published trigger runs persist the small baseline. Manual tests do not persist it. Avoid overlapping runs. The workflow keeps up to 500 projected rows within 60 KB. An evicted item can appear again. A single oversized record stops the update. Keep private data out of public workflows. For high volume or long transcripts, use your own persistent database.
+
+### When to act
+
+- Jobs require a title and a link. Include is a comma-separated list. Exclude takes priority. Confirm that the role is still open.
+- For price alerts, compare identical offers only. Set sameTerms to yes in Sheets, or true in the live n8n code, after checking all conditions. Hotels need a scope for the exact dates, party and room. Missing or conflicting prices need review. Only fill a fallback currency when it applies to every unlabelled item.
+- For reviews, low ratings and risk indicators help order the reading queue. For transcripts, enter a phrase to return a matching passage. Rankings use the same query and URL. Blank fields, different contexts and incomplete runs can affect any comparison.

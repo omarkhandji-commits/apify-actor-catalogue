@@ -1,5 +1,9 @@
 # om_kh Apify Actor Catalogue
 
+<!-- daily-preview -->
+**[Compare two exports on your device](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/#daily-google-jobs-scraper)** · [Check hotel price drops](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/#daily-google-hotels-scraper) · [Download the 102-source kit](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/daily/compare-102.zip)
+<!-- /daily-preview -->
+
 [Try the free row reviewer](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/#google-jobs-scraper) · [Get the 102 review and field-mapping pairs](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/review/review-102.zip)
 
 **[Choose a Make or n8n template for any of 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/)** · [Download all 204 starter files](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/starters/all-102.zip)

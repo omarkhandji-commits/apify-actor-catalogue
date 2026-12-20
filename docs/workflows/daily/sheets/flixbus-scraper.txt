@@ -1,0 +1,215 @@
+/** @OnlyCurrentDoc */
+const PROFILE={"actor": "flixbus-scraper", "name": "FlixBus", "goal": "Compare the cheapest and fastest departures", "kind": "price", "metric": "price", "action": "Compare the same departure, duration and transfers.", "label": ["route"], "key": ["route", "departure"], "cols": ["route", "departure", "durationMinutes", "price", "currency", "transfers", "bookingUrl"], "previous": [{"route": "Paris to Lyon", "departure": "2026-12-04T10:00:00Z", "durationMinutes": "345", "price": "26.25", "currency": "EUR", "transfers": "0", "bookingUrl": "https://example.org/sample"}], "current": [{"route": "Paris to Lyon", "departure": "2026-12-04T10:00:00Z", "durationMinutes": "345", "price": "21", "currency": "EUR", "transfers": "0", "bookingUrl": "https://example.org/sample"}, {"route": "Paris to Lyon", "departure": "2026-12-04T08:00:00Z", "durationMinutes": "415", "price": "16", "currency": "EUR", "transfers": "1", "bookingUrl": "https://example.org/sample-2"}, {"route": "Paris to Lyon", "departure": "2026-12-04T13:30:00Z", "durationMinutes": "315", "price": "29", "currency": "EUR", "transfers": "0", "bookingUrl": "https://example.org/sample-3"}, {"route": "Paris to Lyon", "departure": "2026-12-04T08:00:00Z", "durationMinutes": "415", "price": "16", "currency": "EUR", "transfers": "1", "bookingUrl": "https://example.org/sample-2"}]};
+// Pure batch comparison. No network, storage or access to credentials.
+function decide(p, history, current, options = {}) {
+  const text = x => String(x ?? '').trim();
+  const low = x => text(x).toLowerCase();
+  const words = x => [...new Set(low(x).split(',').map(s=>s.trim()).filter(Boolean))];
+  const include = words(options.include), exclude = words(options.exclude);
+  const num = x => typeof x !== 'boolean' && /^-?\d+(?:\.\d+)?$/.test(text(x)) ? +x : NaN;
+  const yes = x => /^(true|yes|1)$/i.test(text(x));
+  const no = x => /^(false|no|0)$/i.test(text(x));
+  const link = x => /^https?:\/\/[^\s/?#@]+\.[^\s/?#@]+(?:[/?#][^\s]*)?$/i.test(text(x));
+  const money = ['price','hotel','stock'].includes(p.kind);
+  const key = r => JSON.stringify(p.key.map(k=>text(r[k])));
+  const project = r => JSON.stringify(p.cols.map(k=>text(r[k])));
+  const measure = r => num(r[p.metric]);
+  const minDrop = num(options.minDrop ?? 5);
+  if (!(minDrop>=0 && minDrop<=100)) throw Error('Choose a price drop from 0 to 100 percent.');
+  const unit = r => text(r.currency || r.priceCurrency || r.soldCurrency || options.currency).toUpperCase();
+  function invalid(r) {
+    if (!r || typeof r!=='object' || Array.isArray(r)) return 'Expected one record per row.';
+    if (text(r.error) || /^(error|failed|blocked|unavailable)$/i.test(text(r.status))) return 'Source returned an error.';
+    const missing = p.key.filter(k=>!text(r[k]));
+    if (missing.length) return 'Missing '+missing.join(' + ')+'.';
+    if (p.key.some(k=>/url$/i.test(k)&&!link(r[k]))) return 'Check the source link.';
+    if (!text(r[p.metric])) return 'Missing '+p.metric+'.';
+    if (p.kind==='job' && /closed|removed|expired/i.test(text(r.change_type))) return 'Posting may have closed.';
+    if (p.kind==='transcript' && !text(r.transcript_text)) return 'No caption text.';
+    if (p.kind==='stock' && !yes(r.in_stock) && !no(r.in_stock)) return 'Stock availability unknown.';
+    if (p.cols.includes('price_verified') && !yes(r.price_verified)) return 'Unconfirmed SKU price.';
+    if (money && !(measure(r)>0)) return 'Check price. Missing or zero is not a saving.';
+    if (money && !/^[A-Z]{3}$/.test(unit(r))) return 'Supply the correct three-letter currency.';
+    if (['higher','lower','status','review','review10','risk','zero'].includes(p.kind) && !Number.isFinite(measure(r))) return 'Check numeric '+p.metric+'.';
+    if (['flag','unanswered','open'].includes(p.kind) && !yes(r[p.metric]) && !no(r[p.metric])) return 'Unknown true/false value.';
+    if (p.kind.startsWith('review') && !(measure(r)>0 && measure(r)<=(p.kind==='review10'?10:5))) return 'Rating outside expected scale.';
+    if (p.metric==='position' && measure(r)<1) return 'No positive search position.';
+    return '';
+  }
+  const before=new Map(), conflicts=new Set(), here=new Map(), copies=new Map();
+  for (const r of history) {
+    if(invalid(r))continue;
+    const k=key(r);
+    if(before.has(k)&&project(before.get(k))!==project(r))conflicts.add(k);
+    before.set(k,r);
+  }
+  for(const r of current) {
+    if(invalid(r))continue;
+    const k=key(r);
+    if(here.has(k)&&here.get(k)!==project(r))conflicts.add(k);
+    here.set(k,project(r));
+  }
+  const results=current.map((r,index)=>{
+    const t=r??{},n=index+1;
+    const name=p.label.map(k=>text(t[k])).filter(Boolean).join(' · ').slice(0,128);
+    const url=p.cols.map(k=>/url$/i.test(k)||k==='website'?text(t[k]):'').find(link)||'';
+    const res=(state,reason,extra={})=>({row:n,state,name:name||'Row '+n,reason,next:p.action,url,...extra});
+    const issue=invalid(r);
+    if(issue)return res('Check',issue);
+    const k=key(r),sig=project(r),prev=before.get(k);
+    if(copies.has(sig))return res('Repeat','Same monitored fields as row '+copies.get(sig)+'.');
+    copies.set(sig,n);
+    if(conflicts.has(k))return res('Check','Several versions share this key in one batch. Resolve the match first.');
+    if(prev && project(prev)===sig)return res('Seen','No change in the monitored fields.');
+    const hay=p.cols.filter(c=>!/url$/i.test(c)).map(c=>low(t[c])).join(' ');
+    const veto=exclude.find(w=>hay.includes(w));
+    if(veto)return res('Filtered','Excluded term “'+veto+'”.');
+    const hits=include.filter(w=>hay.includes(w));
+    if(include.length&&!hits.length)return res('Filtered','No requested term matched.');
+    const matched=hits.length?' Matched '+hits.join(', ')+'.':'';
+    const info={matches:hits.length};
+    const x=measure(t),old=prev?measure(prev):NaN;
+    if (money) {
+      if(p.kind==='stock'&&no(r.in_stock))return res('Hold','Out of stock.');
+      if(!prev)return res('New','First quote · '+x+' '+unit(t)+'. No savings claimed.',info);
+      if(unit(t)!==unit(prev))return res('Check','Currency changed. No price comparison.');
+      if(!yes(options.sameTerms))return res('Check','Confirm matching dates, item and purchase terms before comparing.');
+      if(p.kind==='hotel' && !text(options.scope))return res('Check','Specify stay, occupancy and rate conditions.');
+      if(['seller','sellerName','supplierName','moq','transfers','durationMinutes','unitPriceText','sqFt','beds','input_image_url'].some(c=>text(prev[c])!==text(t[c])))return res('Check','Offer details differ. Verify comparability.');
+      if(p.kind==='stock'&&no(prev.in_stock))return res('Priority','Back in stock at '+x+' '+unit(t)+'.',info);
+      const difference=old-x,drop=difference/old*100;
+      const fmt=z=>Number(z.toFixed(4));
+      const why=old+' → '+x+' '+unit(t)+' · '+(drop>0?'down ':drop<0?'up ':'')+fmt(Math.abs(drop))+'%';
+      const triggered=difference>0 && drop+1e-9>=minDrop;
+      return res(triggered?'Priority':'Changed',why,{...info,dropPct:fmt(drop),delta:fmt(x-old),unit:unit(t)});
+    }
+    if(p.kind==='job') {
+      const status=prev?'Changed':'Priority';
+      return res(status,(prev?'Posting details changed.':'New posting with link.')+matched,info);
+    }
+    if(p.kind==='transcript' && include.length) {
+      const term=hits.find(w=>low(t.transcript_text).includes(w));
+      if(!term)return res('Filtered','Matched metadata only. No passage found.');
+      const start=Math.max(0,low(t.transcript_text).indexOf(term)-45);
+      return res('Priority','Passage · '+text(t.transcript_text).slice(start,start+140),info);
+    }
+    let why='';
+    switch(p.kind){
+      case 'review':case 'review10':
+        if(x<=(p.kind==='review10'?5:2))why='Low rating · '+x+'/'+(p.kind==='review10'?10:5);break;
+      case 'risk':
+        if(x>0)why='Risk indicators present. Review manually, never assume fraud.';
+        else if(num(t.rating)>0&&num(t.rating)<=2)why='Low rating · '+t.rating+'/5';break;
+      case 'status':if(x<200||x>=300)why='HTTP '+x+'. Check availability.';break;
+      case 'flag':case 'open':if(yes(t[p.metric]))why=p.metric+' is true.';break;
+      case 'unanswered':if(no(t.answered))why='Question awaiting a response.';break;
+      case 'zero':if(x===0)why='No answers yet.';break;
+      case 'higher':case 'lower':
+        if(prev && (p.kind==='higher'?x>old:x<old))why=p.metric+' · '+old+' → '+x;
+        break;
+      case 'change':
+        if(prev && text(prev[p.metric])!==text(t[p.metric]))why=p.metric+' · '+text(prev[p.metric]).slice(0,48)+' → '+text(t[p.metric]).slice(0,48);break;
+      case 'match':if(!prev)why='New match.';break;
+    }
+    const changes=prev?p.cols.filter(k=>text(t[k])!==text(prev[k])).join(', '):'';
+    return res(why?'Priority':prev?'Changed':'New',(why||(prev?'Changed · '+changes:'First observation.'))+matched,info);
+  });
+  const counts={};
+  for(const r of results)counts[r.state]=(counts[r.state]||0)+1;
+  const alerts=results.filter(r=>r.state==='Priority').sort((a,b)=>(b.matches-a.matches)||((b.dropPct||0)-(a.dropPct||0))||a.row-b.row);
+  return {total:results.length,counts,alerts,results};
+}
+
+// Paste into a NEW Google Sheets bound Apps Script project. No network calls or email.
+function onOpen(){
+  SpreadsheetApp.getUi().createMenu('Daily review').addItem('Prepare a blank file','prepare').addItem('Try two days','example').addItem('Update decisions','refresh').addToUi();
+}
+function headers(){
+  return ['actor','batch','utc'].concat(PROFILE.cols);
+}
+function cleanCell(value){
+  if(typeof value==='number')return value;
+  const s=String(value??'');
+  return /^[\s\uFEFF]*[=+\-@＝＋－＠]/.test(s)?"'"+s:s;
+}
+function formatHeader(sheet,headers,offset){
+  sheet.getRange(offset,1,1,headers.length).setValues([headers]).setBackground('#123545').setFontColor('#ffffff').setFontWeight('bold');
+  sheet.setRowHeight(offset,36);
+  sheet.setFrozenRows(offset);
+  sheet.setHiddenGridlines(true);
+}
+function prepare(){
+  const book=SpreadsheetApp.getActiveSpreadsheet();
+  if(['Inbox','Settings','Decisions'].some(s=>book.getSheetByName(s)))throw Error('Use a new spreadsheet. Existing sheets were not changed.');
+  const identity='Daily • '+PROFILE.actor;
+  const inbox=book.insertSheet('Inbox'),settings=book.insertSheet('Settings'),out=book.insertSheet('Decisions');
+  formatHeader(inbox,headers(),1);
+  inbox.setColumnWidths(1,headers().length,185);
+  formatHeader(settings,[identity,'Your setting','How to use it'],1);
+  const values=[['Include','','Match any term. Separate terms with commas.'],['Exclude','','Remove matching terms before prioritizing.'],['Min drop %',5,'Enter a number from 0 to 100.'],['Same terms','no','Only use yes for identical terms.'],['Scope','','Use a separate file per query, stay or room.'],['Currency','','Only for unlabelled prices in a single currency.']];
+  settings.getRange(2,1,6,3).setValues(values);
+  settings.getRange(2,2,6,1).setBackground('#def6ef').setFontColor('#005c64');
+  settings.setColumnWidth(1,360).setColumnWidth(2,190).setColumnWidth(3,460);
+  out.getRange(1,1).setValue(identity);
+  out.setColumnWidth(1,360);
+  out.getRange(2,1).setValue('Append to Inbox, then use Update decisions.');
+  book.setActiveSheet(settings);
+}
+function example(){
+  const book=SpreadsheetApp.getActiveSpreadsheet(),inbox=book.getSheetByName('Inbox');
+  if(!inbox||inbox.getLastRow()!==1||inbox.getRange(1,1,1,headers().length).getValues()[0].join('|')!==headers().join('|'))throw Error('Run Prepare on a blank file. Use a separate file for live data.');
+  const rows=[];
+  for(const k of ['previous','current'])for(const r of PROFILE[k])rows.push([PROFILE.actor,'sample-'+k,k,...PROFILE.cols.map(f=>cleanCell(r[f]))]);
+  inbox.getRange(2,1,rows.length,headers().length).setValues(rows);
+  refresh();
+}
+function analyseBatches(rows,options){
+  const batches=new Map(),history=new Map(),ledger=[];
+  for(const row of rows){
+    if(row.every(x=>x===''))continue;
+    const [actor,batch,utc,...values]=row;
+    if(actor!==PROFILE.actor||!batch)throw Error('Check the source ID and batch in Inbox.');
+    if(!batches.has(batch))batches.set(batch,[]);
+    batches.get(batch).push({utc,row:Object.fromEntries(PROFILE.cols.map((k,i)=>[k,values[i]??'']))});
+  }
+  const countSamples=[...batches.keys()].filter(k=>String(k).startsWith('sample-')).length;
+  if(countSamples && countSamples!==batches.size)throw Error('Separate the example from live data. Use a fresh spreadsheet.');
+  if(countSamples)options={...options,currency:'USD',sameTerms:true,scope:'Example'};
+  let latest;
+  for(const [batch,items] of batches){
+    const data=items.map(a=>a.row);
+    latest=decide(PROFILE,[...history.values()],data,options);
+    for(const v of latest.results){
+      const row=data[v.row-1];
+      if(!['Repeat','Check'].includes(v.state))history.set(JSON.stringify(PROFILE.key.map(k=>String(row[k]).trim())),row);
+      ledger.push([batch,v.state,v.name,v.reason,v.next,v.url,items[v.row-1].utc,v.row]);
+    }
+  }
+  return {latest,ledger:ledger.reverse(),sample:!!countSamples};
+}
+function refresh(){
+  const lock=LockService.getDocumentLock();
+  if(!lock.tryLock(5000))throw Error('Another refresh is running.');
+  try {
+    const book=SpreadsheetApp.getActiveSpreadsheet(),inbox=book.getSheetByName('Inbox'),settings=book.getSheetByName('Settings'),out=book.getSheetByName('Decisions');
+    const identity='Daily • '+PROFILE.actor;
+    if(!inbox||!settings||!out||out.getRange(1,1).getValue()!==identity||settings.getRange(1,1).getValue()!==identity)throw Error('Run Prepare in a new spreadsheet.');
+    if(inbox.getLastRow()>5001)throw Error('Archive this file and start a new file after 5000 data rows.');
+    const [head,...rows]=inbox.getDataRange().getValues();
+    if(head.join('|')!==headers().join('|'))throw Error('Keep the original Inbox column order.');
+    const [include,exclude,minDrop,sameTerms,scope,currency]=settings.getRange(2,2,6,1).getValues().flat();
+    const {latest,ledger,sample}=analyseBatches(rows,{include,exclude,minDrop,sameTerms,scope,currency});
+    const n=ledger.length,columns=['Batch','Decision','Record','Reason','Next step','Source','Observed UTC','Batch row'];
+    if(n+3>out.getMaxRows())out.insertRowsAfter(out.getMaxRows(),n+3-out.getMaxRows());
+    if(out.getLastRow()>3)out.getRange(4,1,out.getLastRow()-3,8).clearContent();
+    out.getRange(2,1).setValue(latest?(sample?'EXAMPLE · ':'Latest · ')+latest.alerts.length+' priorities · '+(latest.counts.Check||0)+' checks · '+latest.total+' rows':'No data');
+    out.getRange(2,1,1,8).setBackground('#dcf4eb').setFontWeight('bold');
+    formatHeader(out,columns,3);
+    [360,105,228,300,370,225,158,100].forEach((w,i)=>out.setColumnWidth(i+1,w));
+    if(n){
+      out.getRange(4,1,n,8).setValues(ledger.map(r=>r.map(cleanCell))).setWrap(true).setVerticalAlignment('middle');
+      out.getRange(4,2,n,1).setBackgrounds(ledger.map(r=>[({Priority:'#aff2ce',Check:'#ffe8be',Changed:'#d7eaff'})[r[1]]||'#eef3f3']));
+    }
+    out.setRowHeight(2,36);
+  } finally { lock.releaseLock(); }
+}

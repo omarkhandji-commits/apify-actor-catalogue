@@ -1,0 +1,131 @@
+{
+  "name": "Civitai | Check model compatibility before downloading",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none"
+  },
+  "connections": {
+    "Daily at 7 in workflow timezone": {
+      "main": [
+        [
+          {
+            "node": "Fetch results from Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch results from Apify": {
+      "main": [
+        [
+          {
+            "node": "Find changes and create CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find changes and create CSV": {
+      "main": [
+        [
+          {
+            "node": "Output only when action is needed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Daily at 7 in workflow timezone",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "9fc59ee9-ff64-5ac9-ada1-386e0d6ee646",
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Fetch results from Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        0
+      ],
+      "id": "33474baf-436a-5498-85cb-d4710f47c5c8",
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/om_kh~civitai-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.50",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"searchQueries\": [\n    \"portrait\"\n  ],\n  \"maxModelsPerSearch\": 3,\n  \"maxImagesPerModel\": 3\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "name": "Find changes and create CSV",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        0
+      ],
+      "id": "8d0e45e9-f7df-50c8-9eac-572841df14d7",
+      "parameters": {
+        "jsCode": "// Edit these settings before publishing. Change scope when the query or stay changes.\nconst settings={include:'',exclude:'',minDrop:5,scope:'',sameTerms:false,currency:''};\nconst p={\"actor\": \"civitai-scraper\", \"name\": \"Civitai\", \"goal\": \"Check model compatibility before downloading\", \"kind\": \"change\", \"metric\": \"latestBaseModel\", \"action\": \"Check compatibility and model licence before downloading.\", \"label\": [\"name\"], \"key\": [\"url\"], \"cols\": [\"name\", \"latestBaseModel\", \"fileSizeMb\", \"url\"]};\n// Pure batch comparison. No network, storage or access to credentials.\nfunction decide(p, history, current, options = {}) {\n  const text = x => String(x ?? '').trim();\n  const low = x => text(x).toLowerCase();\n  const words = x => [...new Set(low(x).split(',').map(s=>s.trim()).filter(Boolean))];\n  const include = words(options.include), exclude = words(options.exclude);\n  const num = x => typeof x !== 'boolean' && /^-?\\d+(?:\\.\\d+)?$/.test(text(x)) ? +x : NaN;\n  const yes = x => /^(true|yes|1)$/i.test(text(x));\n  const no = x => /^(false|no|0)$/i.test(text(x));\n  const link = x => /^https?:\\/\\/[^\\s/?#@]+\\.[^\\s/?#@]+(?:[/?#][^\\s]*)?$/i.test(text(x));\n  const money = ['price','hotel','stock'].includes(p.kind);\n  const key = r => JSON.stringify(p.key.map(k=>text(r[k])));\n  const project = r => JSON.stringify(p.cols.map(k=>text(r[k])));\n  const measure = r => num(r[p.metric]);\n  const minDrop = num(options.minDrop ?? 5);\n  if (!(minDrop>=0 && minDrop<=100)) throw Error('Choose a price drop from 0 to 100 percent.');\n  const unit = r => text(r.currency || r.priceCurrency || r.soldCurrency || options.currency).toUpperCase();\n  function invalid(r) {\n    if (!r || typeof r!=='object' || Array.isArray(r)) return 'Expected one record per row.';\n    if (text(r.error) || /^(error|failed|blocked|unavailable)$/i.test(text(r.status))) return 'Source returned an error.';\n    const missing = p.key.filter(k=>!text(r[k]));\n    if (missing.length) return 'Missing '+missing.join(' + ')+'.';\n    if (p.key.some(k=>/url$/i.test(k)&&!link(r[k]))) return 'Check the source link.';\n    if (!text(r[p.metric])) return 'Missing '+p.metric+'.';\n    if (p.kind==='job' && /closed|removed|expired/i.test(text(r.change_type))) return 'Posting may have closed.';\n    if (p.kind==='transcript' && !text(r.transcript_text)) return 'No caption text.';\n    if (p.kind==='stock' && !yes(r.in_stock) && !no(r.in_stock)) return 'Stock availability unknown.';\n    if (p.cols.includes('price_verified') && !yes(r.price_verified)) return 'Unconfirmed SKU price.';\n    if (money && !(measure(r)>0)) return 'Check price. Missing or zero is not a saving.';\n    if (money && !/^[A-Z]{3}$/.test(unit(r))) return 'Supply the correct three-letter currency.';\n    if (['higher','lower','status','review','review10','risk','zero'].includes(p.kind) && !Number.isFinite(measure(r))) return 'Check numeric '+p.metric+'.';\n    if (['flag','unanswered','open'].includes(p.kind) && !yes(r[p.metric]) && !no(r[p.metric])) return 'Unknown true/false value.';\n    if (p.kind.startsWith('review') && !(measure(r)>0 && measure(r)<=(p.kind==='review10'?10:5))) return 'Rating outside expected scale.';\n    if (p.metric==='position' && measure(r)<1) return 'No positive search position.';\n    return '';\n  }\n  const before=new Map(), conflicts=new Set(), here=new Map(), copies=new Map();\n  for (const r of history) {\n    if(invalid(r))continue;\n    const k=key(r);\n    if(before.has(k)&&project(before.get(k))!==project(r))conflicts.add(k);\n    before.set(k,r);\n  }\n  for(const r of current) {\n    if(invalid(r))continue;\n    const k=key(r);\n    if(here.has(k)&&here.get(k)!==project(r))conflicts.add(k);\n    here.set(k,project(r));\n  }\n  const results=current.map((r,index)=>{\n    const t=r??{},n=index+1;\n    const name=p.label.map(k=>text(t[k])).filter(Boolean).join(' · ').slice(0,128);\n    const url=p.cols.map(k=>/url$/i.test(k)||k==='website'?text(t[k]):'').find(link)||'';\n    const res=(state,reason,extra={})=>({row:n,state,name:name||'Row '+n,reason,next:p.action,url,...extra});\n    const issue=invalid(r);\n    if(issue)return res('Check',issue);\n    const k=key(r),sig=project(r),prev=before.get(k);\n    if(copies.has(sig))return res('Repeat','Same monitored fields as row '+copies.get(sig)+'.');\n    copies.set(sig,n);\n    if(conflicts.has(k))return res('Check','Several versions share this key in one batch. Resolve the match first.');\n    if(prev && project(prev)===sig)return res('Seen','No change in the monitored fields.');\n    const hay=p.cols.filter(c=>!/url$/i.test(c)).map(c=>low(t[c])).join(' ');\n    const veto=exclude.find(w=>hay.includes(w));\n    if(veto)return res('Filtered','Excluded term “'+veto+'”.');\n    const hits=include.filter(w=>hay.includes(w));\n    if(include.length&&!hits.length)return res('Filtered','No requested term matched.');\n    const matched=hits.length?' Matched '+hits.join(', ')+'.':'';\n    const info={matches:hits.length};\n    const x=measure(t),old=prev?measure(prev):NaN;\n    if (money) {\n      if(p.kind==='stock'&&no(r.in_stock))return res('Hold','Out of stock.');\n      if(!prev)return res('New','First quote · '+x+' '+unit(t)+'. No savings claimed.',info);\n      if(unit(t)!==unit(prev))return res('Check','Currency changed. No price comparison.');\n      if(!yes(options.sameTerms))return res('Check','Confirm matching dates, item and purchase terms before comparing.');\n      if(p.kind==='hotel' && !text(options.scope))return res('Check','Specify stay, occupancy and rate conditions.');\n      if(['seller','sellerName','supplierName','moq','transfers','durationMinutes','unitPriceText','sqFt','beds','input_image_url'].some(c=>text(prev[c])!==text(t[c])))return res('Check','Offer details differ. Verify comparability.');\n      if(p.kind==='stock'&&no(prev.in_stock))return res('Priority','Back in stock at '+x+' '+unit(t)+'.',info);\n      const difference=old-x,drop=difference/old*100;\n      const fmt=z=>Number(z.toFixed(4));\n      const why=old+' → '+x+' '+unit(t)+' · '+(drop>0?'down ':drop<0?'up ':'')+fmt(Math.abs(drop))+'%';\n      const triggered=difference>0 && drop+1e-9>=minDrop;\n      return res(triggered?'Priority':'Changed',why,{...info,dropPct:fmt(drop),delta:fmt(x-old),unit:unit(t)});\n    }\n    if(p.kind==='job') {\n      const status=prev?'Changed':'Priority';\n      return res(status,(prev?'Posting details changed.':'New posting with link.')+matched,info);\n    }\n    if(p.kind==='transcript' && include.length) {\n      const term=hits.find(w=>low(t.transcript_text).includes(w));\n      if(!term)return res('Filtered','Matched metadata only. No passage found.');\n      const start=Math.max(0,low(t.transcript_text).indexOf(term)-45);\n      return res('Priority','Passage · '+text(t.transcript_text).slice(start,start+140),info);\n    }\n    let why='';\n    switch(p.kind){\n      case 'review':case 'review10':\n        if(x<=(p.kind==='review10'?5:2))why='Low rating · '+x+'/'+(p.kind==='review10'?10:5);break;\n      case 'risk':\n        if(x>0)why='Risk indicators present. Review manually, never assume fraud.';\n        else if(num(t.rating)>0&&num(t.rating)<=2)why='Low rating · '+t.rating+'/5';break;\n      case 'status':if(x<200||x>=300)why='HTTP '+x+'. Check availability.';break;\n      case 'flag':case 'open':if(yes(t[p.metric]))why=p.metric+' is true.';break;\n      case 'unanswered':if(no(t.answered))why='Question awaiting a response.';break;\n      case 'zero':if(x===0)why='No answers yet.';break;\n      case 'higher':case 'lower':\n        if(prev && (p.kind==='higher'?x>old:x<old))why=p.metric+' · '+old+' → '+x;\n        break;\n      case 'change':\n        if(prev && text(prev[p.metric])!==text(t[p.metric]))why=p.metric+' · '+text(prev[p.metric]).slice(0,48)+' → '+text(t[p.metric]).slice(0,48);break;\n      case 'match':if(!prev)why='New match.';break;\n    }\n    const changes=prev?p.cols.filter(k=>text(t[k])!==text(prev[k])).join(', '):'';\n    return res(why?'Priority':prev?'Changed':'New',(why||(prev?'Changed · '+changes:'First observation.'))+matched,info);\n  });\n  const counts={};\n  for(const r of results)counts[r.state]=(counts[r.state]||0)+1;\n  const alerts=results.filter(r=>r.state==='Priority').sort((a,b)=>(b.matches-a.matches)||((b.dropPct||0)-(a.dropPct||0))||a.row-b.row);\n  return {total:results.length,counts,alerts,results};\n}\n\nfunction report(p,demo,fictional){\n  const cell = x => {\n    let s=String(x??'');\n    if (/^[\\s\\uFEFF]*[=+\\-@＝＋－＠]/u.test(s)||/^[\\t\\r\\n]/.test(s)) s=\"'\"+s;\n    return '\"'+s.replace(/\"/g,'\"\"')+'\"';\n  };\n  const columns=['row','state','name','reason','next','url','matches','dropPct','delta','unit'];\n  const table=[columns,...demo.results.map(item=>columns.map(k=>item[k]))];\n  const csv='\\uFEFF'+table.map(row=>row.map(cell).join(',')).join('\\r\\n');\n  const text=[p.name+' · '+demo.alerts.length+' priority items out of '+demo.total,\n    ...demo.alerts.slice(0,10).map(a=>a.name+' — '+a.reason+(a.url?' '+a.url:''))].join('\\n');\n  return [{json:{source:p.actor,fictional,summary:text,matchFields:p.key,monitored:p.metric,...demo},\n    binary:{decisions:{data:Buffer.from(csv,'utf8').toString('base64'),mimeType:'text/csv',\n    fileName:p.actor+(fictional?'-example':'-decisions')+'.csv',fileExtension:'csv'}}}];\n}\n\nconst batch=$input.all().map(x=>x.json);\nif(!batch.length||batch.every(r=>!Object.keys(r).length))throw Error('No results. No baseline was replaced. Check the source and call budget.');\nconst store=$getWorkflowStaticData('node');\nconst signature=JSON.stringify([p.actor,settings.scope,settings.currency,settings.sameTerms]);\nconst prior=store.signature===signature?store.records:[];\nconst decisions=decide(p,prior,batch,settings);\nif(decisions.counts.Check===batch.length)throw Error('Every row needs review. Check required keys and source status. Baseline unchanged.');\nconst index=new Map(prior.map(r=>[JSON.stringify(p.key.map(k=>String(r[k]).trim())),r]));\nfor(const verdict of decisions.results){\n  if(['Check','Repeat'].includes(verdict.state))continue;\n  const row=batch[verdict.row-1];\n  const saved=Object.fromEntries(p.cols.map(k=>[k,row[k]??'']));\n  const id=JSON.stringify(p.key.map(k=>String(row[k]).trim()));\n  index.delete(id);\n  index.set(id,saved);\n}\nlet records=[],bytes=0,evicted=0;\nfor(const row of Array.from(index.values()).reverse()){\n  const size=Buffer.byteLength(JSON.stringify(row),'utf8')+1;\n  if(size>60000)throw Error('One record exceeds the history limit. Use a private database before activating this feed.');\n  if(bytes+size>60000||records.length>=500){evicted++;continue;}\n  records.push(row);bytes+=size;\n}\nconst result=report(p,decisions,false);\nresult[0].json.history={retained:records.length,evicted,scope:settings.scope,firstBatch:!prior.length};\nstore.signature=signature;\nstore.records=records.reverse();\nreturn result;\n"
+      }
+    },
+    {
+      "name": "Output only when action is needed",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        790,
+        0
+      ],
+      "id": "3d56a7b1-de1a-5716-a435-ccc61038661b",
+      "parameters": {
+        "jsCode": "const digest=$input.first(); return digest.json.alerts.length ? [digest] : [];"
+      }
+    },
+    {
+      "name": "Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -120,
+        -455
+      ],
+      "id": "a4186ca3-354c-5352-a162-8acaac0c0990",
+      "parameters": {
+        "content": "## Check model compatibility before downloading\nCheck compatibility and model licence before downloading.\n1. Live template. Import inactive. Do not publish until the input, price, timezone and storage are right. Each HTTP call requests a USD 0.50 cap and could return no rows. Select your own Header Auth credential (Authorization, Bearer plus a space and your token).\n2. Review settings in Find changes. For price comparisons, confirm sameTerms only for equal terms. Set a scope for each stay or query. Set currency only if every unlabelled price has that currency.\n3. Read the CSV in Find changes. Connect your own notification after the last node for priority items only. Errors and empty batches need separate monitoring. Successful scheduled runs retain a small private baseline. Manual tests do not save it.\nData fields and pricing: https://omarkhandji-commits.github.io/apify-actor-catalogue/actors/civitai-scraper.html",
+        "width": 970,
+        "height": 420
+      }
+    }
+  ],
+  "pinData": {}
+}

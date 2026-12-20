@@ -55,6 +55,16 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <a href="../workflows/review/make/{{ slug }}.json" download>Make field mapping ↓</a>
 </div>
 <small>Review matching rows and missing keys locally, or try the n8n example without an API key. Make maps fields from a live run and can use credits per item.</small>
+<!-- daily-cta -->
+<div class="actions" style="margin:16px 0">
+<a class="run" href="../workflows/#daily-{{ slug }}">Compare two days →</a>
+<a href="../workflows/daily/make/{{ slug }}.json" download>Make to Sheets ↓</a>
+<a href="../workflows/daily/sheets/{{ slug }}.txt" download>Sheets script ↓</a>
+<a href="../workflows/daily/n8n/{{ slug }}.json" download>Scheduled n8n ↓</a>
+</div>
+<small>Compare two exports on your device first. Live automation requires your own connections and may incur charges. <a href="../workflows/#setup-daily">Setup and limits</a></small>
+<!-- /daily-cta -->
+
 <div class="actions" id="automation">
 <a class="run" href="../workflows/starters/make/{{ slug }}.json" download>Make ↓</a>
 <a class="run" href="../workflows/starters/n8n/{{ slug }}.json" download>n8n ↓</a>
