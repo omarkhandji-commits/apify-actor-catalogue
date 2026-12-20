@@ -5,7 +5,7 @@ description: "Ready-to-import n8n workflows: YouTube transcripts, Google Maps ne
 
 # Free n8n workflow templates
 
-**[Check duplicate rows in your CSV](../sheet-kit/)** · Download [85 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+**[Check duplicate rows in your CSV](../sheet-kit/)** · Download [102 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
 
 [Job postings](../guides/job-posting-duplicates.html) · [Product prices](../guides/product-price-tracker.html) · [Business locations](../guides/business-list-cleanup.html) · [Customer reviews](../guides/review-analysis.html)
 

@@ -1,0 +1,5 @@
+rating,text,topic,reviewRiskScore,reviewRiskReasons,record_id
+5,Fast delivery and careful packaging.,shipping,0,[],r1
+2,The refund took two weeks.,pricing,0,[],r2
+4,The support team shared a discount code at https://example.org/offer.,support,2,"[""contains_web_link"", ""promotional_phrase""]",r3
+5,Fast delivery and careful packaging.,shipping,0,[],r1

@@ -1,6 +1,6 @@
 # om_kh Apify Actor Catalogue
 
-**[Check duplicate rows in your CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/)** · Download [85 free spreadsheet templates](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+**[Check duplicate rows in your CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/)** · Download [102 free spreadsheet templates](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
 
 [Job postings](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/job-posting-duplicates.html) · [Product prices](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/product-price-tracker.html) · [Business locations](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/business-list-cleanup.html) · [Customer reviews](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/review-analysis.html)
 

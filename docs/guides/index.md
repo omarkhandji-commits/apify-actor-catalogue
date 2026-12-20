@@ -7,7 +7,7 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 
 # Guides
 
-**[Check duplicate rows in your CSV](../sheet-kit/)** · Download [85 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
+**[Check duplicate rows in your CSV](../sheet-kit/)** · Download [102 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
 
 [Job postings](../guides/job-posting-duplicates.html) · [Product prices](../guides/product-price-tracker.html) · [Business locations](../guides/business-list-cleanup.html) · [Customer reviews](../guides/review-analysis.html)
 
@@ -22,6 +22,8 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 - [Track social posts and replies in Google Sheets by URL](../guides/social-content-audit-sheet.html)
 - [Track Reddit, news and newsletter sources in Google Sheets](../guides/research-source-tracker.html)
 - [Compare property listings, events and travel dates in Sheets](../guides/listing-comparison.html)
+- [Compare grocery unit prices and plan meals in Google Sheets](../guides/grocery-unit-price-and-meal-planner.html)
+- [Track Google Trends and prediction market snapshots in Sheets](../guides/compare-trends-and-market-data.html)
 
 **[Choose a scraper by task](choose-a-scraper.html)** · Try three fictional rows before a run. [Compare the cost per usable row](choose-a-scraper.html#cost) using your own bills.
 
