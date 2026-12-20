@@ -25,14 +25,14 @@ jobs:
           chmod 755 "$dir"
           jq -e '[.nodes[].type] == ["n8n-nodes-base.manualTrigger","n8n-nodes-base.set","n8n-nodes-base.code","n8n-nodes-base.stickyNote"] and .active == false' "$src/directory.n8n.json"
           jq '.id="checkDirectory01"' "$src/directory.n8n.json" > "$dir/test.json"
-          docker pull n8nio/n8n:latest
+          docker pull n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04
           docker run --rm --network=none --cap-drop=ALL --security-opt=no-new-privileges \
             -e N8N_DIAGNOSTICS_ENABLED=false -e N8N_VERSION_NOTIFICATIONS_ENABLED=false \
-            -e N8N_TEMPLATES_ENABLED=false -e N8N_LOG_LEVEL=error -e N8N_RUNNERS_ENABLED=true \
-            -v "$dir:/input:ro" --entrypoint sh n8nio/n8n:latest -ec '
+            -e N8N_TEMPLATES_ENABLED=false -e N8N_RUNNERS_ENABLED=true \
+            -v "$dir:/input:ro" --entrypoint sh n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04 -ec '
               n8n --version >&2
               n8n import:workflow --input=/input/test.json >&2
-              n8n execute --id=checkDirectory01 --rawOutput
+              n8n execute --id=checkDirectory01 --rawOutput 2>&1
             ' > "$dir/run.log" || { tail -c 1200 "$dir/run.log"; exit 1; }
           python3 - "$dir/run.log" "$src/tools.json" <<'PY'
           import json, sys, pathlib
@@ -40,13 +40,16 @@ jobs:
           expected = json.loads(reference)
           assert len(expected) == 102
           # CLI versions can add startup notices before the result.
+          print('CLI output length',len(log))
           for i, line in enumerate(log.splitlines(keepends=True)):
               if line.strip().startswith(('{', '[')):
                   try:
                       value, _ = json.JSONDecoder().raw_decode(''.join(log.splitlines(keepends=True)[i:]).lstrip())
                   except ValueError:
                       continue
-                  if isinstance(value, dict) and 'data' in value:
+                  if isinstance(value, dict) and 'resultData' in value:
+                  final = value['resultData']['runData']['Find matching tools'][-1]['data']['main'][0]
+              elif isinstance(value, dict) and 'data' in value:
                       data = value['data']['resultData']['runData']
                       final = data['Find matching tools'][-1]['data']['main'][0]
                   elif isinstance(value, list) and len(value)==102:
