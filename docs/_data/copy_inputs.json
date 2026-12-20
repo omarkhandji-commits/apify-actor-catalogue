@@ -6,5 +6,8 @@
   "tiktok-profile-scraper",
   "aliexpress-search-scraper",
   "amazon-product-search-scraper",
-  "zillow-listings-scraper"
+  "zillow-listings-scraper",
+  "stack-overflow-scraper",
+  "seek-jobstreet-jobs-scraper",
+  "twitch-clips-scraper"
 ]

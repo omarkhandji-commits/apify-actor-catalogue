@@ -1,6 +1,6 @@
 # om_kh Apify Actor Catalogue
 
-**[Copy a ready-to-edit JSON example](guides/copy-inputs.html)** · Preview eight tasks, from YouTube subtitles and Google Maps reviews to job searches and product comparisons.
+**[Copy a ready-to-edit JSON example](guides/copy-inputs.html)** · Preview eleven tasks, from YouTube subtitles and Google Maps reviews to job searches and product comparisons.
 
 **[Prepare your own records](prepare-batch.html)** · 35 supported JSON inputs. Check missing fields and conflicting IDs locally. No automatic run.
 

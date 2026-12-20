@@ -1,7 +1,7 @@
 ---
 layout: null
-title: "Eight Apify JSON input examples for reviews, jobs, captions and shopping"
-description: "Copy example inputs for YouTube, Google Maps, Google Trends, LinkedIn, TikTok, AliExpress, Amazon and Zillow. Preview result fields before running an Actor."
+title: "Eleven Apify JSON input examples for reviews, jobs, captions and shopping"
+description: "Copy example inputs for YouTube, Google Maps, Google Trends, LinkedIn, TikTok, Stack Overflow, Twitch, SEEK, AliExpress, Amazon and Zillow. Preview result fields before running an Actor."
 ---
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {% seo %}
@@ -10,7 +10,7 @@ description: "Copy example inputs for YouTube, Google Maps, Google Trends, Linke
 article{padding:clamp(16px,3vw,30px);background:white;margin:24px 0;border:1px solid #cfded9;border-radius:18px;scroll-margin-top:12px}article:target{border-color:#077565}.grid{display:grid;gap:16px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}pre{margin:0;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;background:#103344;color:#e3fff3;font:14px/1.55 monospace;border-radius:12px}.tag{font-size:13px;font-weight:750;letter-spacing:.06em;color:#076454;text-transform:uppercase}aside{background:#eff6f4;border-radius:12px;padding:18px;overflow-wrap:anywhere}dl{margin:8px 0 0}dt{color:#49616a;font-size:14px}dd{margin:0 0 7px;font-weight:600}.actions{margin-top:15px}.go{color:white;background:#076454}small{display:block;margin-top:14px;color:#415965}@media(max-width:670px){.grid{grid-template-columns:1fr}}
 </style></head><body><main id="top"><nav><a href="../index.html">← Actor catalogue</a><a href="../read-results.html">Read an export</a></nav>
 <header><h1>Start with a question. Copy the input.</h1><p>Pick a task, copy its JSON and open the Actor on Apify. Switch Input to JSON and replace the example with data you have permission to use.</p>
-<p><strong>Nothing runs here.</strong> Check the current price, any supplier fees and spending limits on Apify before you start. Source availability and the number of results can vary.</p></header><div class="jump"><a href="#youtube-transcript-api">YouTube captions</a><a href="#google-maps-reviews-scraper">Google Maps reviews</a><a href="#google-trends-scraper">Google Trends</a><a href="#linkedin-jobs-scraper">LinkedIn jobs</a><a href="#tiktok-profile-scraper">TikTok profiles</a><a href="#aliexpress-search-scraper">AliExpress</a><a href="#amazon-product-search-scraper">Amazon search</a><a href="#zillow-listings-scraper">Zillow listings</a></div><article id="youtube-transcript-api"><div class="tag">YouTube captions</div><h2>Export subtitles from a captioned video</h2><p>Replace the video link. Check that captions are public. Select SRT for subtitles, WebVTT for web players or chunks for search. Missing captions can leave you without a transcript.</p>
+<p><strong>Nothing runs here.</strong> Check the current price, any supplier fees and spending limits on Apify before you start. Source availability and the number of results can vary.</p></header><div class="jump"><a href="#youtube-transcript-api">YouTube captions</a><a href="#google-maps-reviews-scraper">Google Maps reviews</a><a href="#google-trends-scraper">Google Trends</a><a href="#linkedin-jobs-scraper">LinkedIn jobs</a><a href="#tiktok-profile-scraper">TikTok profiles</a><a href="#aliexpress-search-scraper">AliExpress</a><a href="#amazon-product-search-scraper">Amazon search</a><a href="#zillow-listings-scraper">Zillow listings</a><a href="#stack-overflow-scraper">Stack Overflow</a><a href="#seek-jobstreet-jobs-scraper">SEEK and JobStreet</a><a href="#twitch-clips-scraper">Twitch clips</a></div><article id="youtube-transcript-api"><div class="tag">YouTube captions</div><h2>Export subtitles from a captioned video</h2><p>Replace the video link. Check that captions are public. Select SRT for subtitles, WebVTT for web players or chunks for search. Missing captions can leave you without a transcript.</p>
 <div class="grid"><pre>{
   &quot;videos&quot;: [
     &quot;https://www.youtube.com/watch?v=aircAruvnKk&quot;
@@ -95,7 +95,37 @@ article{padding:clamp(16px,3vw,30px);background:white;margin:24px 0;border:1px s
   &quot;monitorEnabled&quot;: false
 }</pre><aside><b>Illustrative result</b><dl><dt>Name</dt><dd>12 Example Lane</dd><dt>Unformatted price</dt><dd>325000</dd><dt>Beds</dt><dd>3</dd><dt>Source url</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
 <div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/zillow-listings-scraper">Open Zillow listings on Apify ↗</a><a href="../actors/zillow-listings-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
-<small>Input checked against version 0.1.62 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article><small>Anonymous totals count visits and clicks to Apify. <a href="../measurement.html">How counting works</a></small></main>
+<small>Input checked against version 0.1.62 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article><article id="stack-overflow-scraper"><div class="tag">Stack Overflow</div><h2>Find recent React questions to answer</h2><p>Replace react with one tag. Start with five questions. Compare answer counts and open the original links before deciding which questions need help. This example omits answer bodies.</p>
+<div class="grid"><pre>{
+  &quot;tags&quot;: [
+    &quot;react&quot;
+  ],
+  &quot;maxItems&quot;: 5,
+  &quot;includeAnswers&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>How can I sort by date?</dd><dt>Answer count</dt><dd>3</dd><dt>Open source</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/stack-overflow-scraper">Open Stack Overflow on Apify ↗</a><a href="../actors/stack-overflow-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.62 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="seek-jobstreet-jobs-scraper"><div class="tag">SEEK and JobStreet</div><h2>Compare data analyst jobs in Australia</h2><p>Change the role or replace AU with SG for Singapore. Keep one country for a first search. Check the salary period and currency before comparing offers. Some listings omit salary.</p>
+<div class="grid"><pre>{
+  &quot;searchTerms&quot;: [
+    &quot;data analyst&quot;
+  ],
+  &quot;countries&quot;: [
+    &quot;AU&quot;
+  ],
+  &quot;maxJobs&quot;: 5
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Product designer</dd><dt>Company</dt><dd>Harbor Studio</dd><dt>Location</dt><dd>Sydney</dd><dt>Open source</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/seek-jobstreet-jobs-scraper">Open SEEK and JobStreet on Apify ↗</a><a href="../actors/seek-jobstreet-jobs-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.31 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="twitch-clips-scraper"><div class="tag">Twitch clips</div><h2>Review popular moments on one channel</h2><p>Replace ninja with a public channel username. Check views against the clip date and duration. This example requests one channel with monitoring off. A separate supplier charge may apply. Verify both rates on Apify.</p>
+<div class="grid"><pre>{
+  &quot;channels&quot;: [
+    &quot;ninja&quot;
+  ],
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Final lap</dd><dt>View count</dt><dd>7250</dd><dt>Duration seconds</dt><dd>27</dd><dt>Open source</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/twitch-clips-scraper">Open Twitch clips on Apify ↗</a><a href="../actors/twitch-clips-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.57 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article><small>Anonymous totals count visits and clicks to Apify. <a href="../measurement.html">How counting works</a></small></main>
 <script>
 for (const article of document.querySelectorAll('article')) {
  const button=article.querySelector('button'), status=article.querySelector('span'), box=article.querySelector('pre');
