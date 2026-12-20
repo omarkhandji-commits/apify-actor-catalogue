@@ -80,7 +80,7 @@ Follow the original post URL and check the account, date and surrounding context
 | `includeReplies` | boolean | Also return the account's replies to other posts. Default: `false`. |
 | `onlyReplies` | boolean | Keep only the posts the account wrote in reply to someone. Default: `false`. |
 | `onlyMedia` | boolean | Keep only posts with a photo or a video. Default: `false`. |
-| `onlyNewPosts` | boolean | Remember the newest post of each account and return only what was posted since the previous run. Default: `false`. |
+| `onlyNewPosts` | boolean | Return only new posts since the previous run for each account, with the $0.001 run fee still applying even if no new posts are found. Default: `false`. |
 | `olderThanPostId` | string | Read the timeline from just under a known post ID, to continue an earlier export. |
 | `postUrls` | array | Post links or post IDs to fetch one by one, instead of or in addition to whole timelines. |
 | `maxTotalChargeUsd` | number | Optional hard cost cap for this run. |
