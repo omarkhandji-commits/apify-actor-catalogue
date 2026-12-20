@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Google Trends interest to Google Sheets every week\n\nEvery week, pull Google Trends interest, top regions and rising related queries for your keywords and append them to a Google Sheet - no Google API key needed.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Google Trends** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Google Trends** with your own inputs, then activate the workflow.\n\n**Cost:** pay per keyword; see the Actor page. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/google-trends-scraper",
+        "content": "## Google Trends interest to Google Sheets every week\n\nEvery week, pull Google Trends interest, top regions and rising related queries for your keywords and append them to a Google Sheet - no Google API key needed.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Google Trends** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Google Trends** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/google-trends-scraper",
         "height": 460,
         "width": 460
       },
@@ -42,12 +42,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~google-trends-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~google-trends-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.5",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searchTerms\": [\n    \"chatgpt\",\n    \"claude ai\"\n  ],\n  \"geo\": \"\",\n  \"timeRange\": \"past_90_days\",\n  \"includeRelated\": true,\n  \"includeRegions\": true,\n  \"maxTotalChargeUsd\": 0.5\n}",
+        "jsonBody": "{\n  \"searchTerms\": [\n    \"chatgpt\",\n    \"claude ai\"\n  ],\n  \"geo\": \"\",\n  \"timeRange\": \"past_90_days\",\n  \"includeRelated\": true,\n  \"includeRegions\": true\n}",
         "options": {
           "timeout": 300000
         }

@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## New Truth Social posts to Google Sheets every hour\n\nEvery hour, fetch only the posts published since the last run on the Truth Social accounts you follow, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Truth Social posts** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Truth Social posts** with your own inputs, then activate the workflow.\n\n**Cost:** $1 per 1,000 posts; with the option on, only new posts are charged. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/truth-social-scraper",
+        "content": "## New Truth Social posts to Google Sheets every hour\n\nEvery hour, fetch only the posts published since the last run on the Truth Social accounts you follow, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Truth Social posts** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Truth Social posts** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/truth-social-scraper",
         "height": 460,
         "width": 460
       },
@@ -39,12 +39,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~truth-social-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~truth-social-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.5",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"accounts\": [\n    \"realDonaldTrump\"\n  ],\n  \"maxPostsPerAccount\": 60,\n  \"onlyNewPosts\": true,\n  \"maxTotalChargeUsd\": 0.5\n}",
+        "jsonBody": "{\n  \"accounts\": [\n    \"realDonaldTrump\"\n  ],\n  \"maxPostsPerAccount\": 60,\n  \"onlyNewPosts\": true\n}",
         "options": {
           "timeout": 300000
         }

@@ -16,33 +16,32 @@
       "name": "Daily at 8am",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [240, 300]
+      "position": [
+        240,
+        300
+      ]
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/actor-tasks/om_kh~vigia-maps-new-business-monitor-quickstart/run-sync-get-dataset-items",
-        "sendQuery": true,
-        "queryParameters": {
-          "parameters": [
-            {
-              "name": "token",
-              "value": "={{ $credentials.apifyToken }}"
-            }
-          ]
-        },
+        "url": "https://api.apify.com/v2/actor-tasks/om_kh~vigia-maps-new-business-monitor-quickstart/run-sync-get-dataset-items?maxTotalChargeUsd=1",
         "sendBody": true,
         "contentType": "json",
-        "jsonBody": "={{ JSON.stringify({ searches: [\"coffee shops in Austin, TX\"], maxPlacesPerSearch: 10, monitorEnabled: true, maxTotalChargeUsd: 1 }) }}",
+        "jsonBody": "={{ JSON.stringify({ searches: [\"coffee shops in Austin, TX\"], maxPlacesPerSearch: 10, monitorEnabled: true }) }}",
         "options": {
           "timeout": 300000
-        }
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
       },
       "id": "run-actor",
       "name": "Run Google Maps New Business Scraper",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [460, 300],
+      "position": [
+        460,
+        300
+      ],
       "notes": "Actor already handles baseline/delta state -- this call returns ONLY newly-detected businesses since the last check. No dedup logic needed here (Executable Advantage: HIGH)."
     },
     {
@@ -70,7 +69,10 @@
       "name": "Any new businesses?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
-      "position": [680, 300]
+      "position": [
+        680,
+        300
+      ]
     },
     {
       "parameters": {
@@ -95,7 +97,10 @@
       "name": "Log to Google Sheets",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [900, 220]
+      "position": [
+        900,
+        220
+      ]
     },
     {
       "parameters": {
@@ -109,23 +114,54 @@
       "name": "Notify Slack",
       "type": "n8n-nodes-base.slack",
       "typeVersion": 2.2,
-      "position": [900, 380]
+      "position": [
+        900,
+        380
+      ]
     }
   ],
   "connections": {
-    "Daily at 8am": { "main": [[{ "node": "Run Google Maps New Business Scraper", "type": "main", "index": 0 }]] },
-    "Run Google Maps New Business Scraper": { "main": [[{ "node": "Any new businesses?", "type": "main", "index": 0 }]] },
+    "Daily at 8am": {
+      "main": [
+        [
+          {
+            "node": "Run Google Maps New Business Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Google Maps New Business Scraper": {
+      "main": [
+        [
+          {
+            "node": "Any new businesses?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
     "Any new businesses?": {
       "main": [
         [
-          { "node": "Log to Google Sheets", "type": "main", "index": 0 },
-          { "node": "Notify Slack", "type": "main", "index": 0 }
+          {
+            "node": "Log to Google Sheets",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Notify Slack",
+            "type": "main",
+            "index": 0
+          }
         ]
       ]
     }
   },
   "meta": {
     "templateCredsSetupCompleted": false,
-    "description": "Daily check for newly-detected Google Maps businesses matching a category+location search. Logs each new listing to a Google Sheet and posts a Slack alert. Set your APIFY_TOKEN as an n8n HTTP Query Auth credential (or a header credential named apifyToken), plus your own Google Sheets and Slack credentials. Edit the 'searches' array in the Run node to your own category+location."
+    "description": "Daily check for newly-detected Google Maps businesses matching a category+location search. Logs each new listing to a Google Sheet and posts a Slack alert. Set your Apify Header Auth (Authorization with Bearer YOUR_TOKEN) as an n8n HTTP Query Auth credential (or a header credential named apifyToken), plus your own Google Sheets and Slack credentials. Edit the 'searches' array in the Run node to your own category+location."
   }
 }

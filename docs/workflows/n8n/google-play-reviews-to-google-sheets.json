@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Google Play app reviews to Google Sheets every morning\n\nEvery morning, fetch the latest Google Play reviews of the apps you list, with rating, text, version and date, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Google Play reviews** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Google Play reviews** with your own inputs, then activate the workflow.\n\n**Cost:** $0.10 per 1,000 reviews. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/google-play-store-scraper",
+        "content": "## Google Play app reviews to Google Sheets every morning\n\nEvery morning, fetch the latest Google Play reviews of the apps you list, with rating, text, version and date, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get Google Play reviews** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get Google Play reviews** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/google-play-store-scraper",
         "height": 460,
         "width": 460
       },
@@ -40,12 +40,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~google-play-store-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~google-play-store-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.5",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"apps\": [\n    \"com.whatsapp\"\n  ],\n  \"maxReviewsPerApp\": 300,\n  \"maxTotalChargeUsd\": 0.5\n}",
+        "jsonBody": "{\n  \"apps\": [\n    \"com.whatsapp\"\n  ],\n  \"maxReviewsPerApp\": 300\n}",
         "options": {
           "timeout": 300000
         }

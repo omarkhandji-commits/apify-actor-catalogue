@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## New jobs from Greenhouse, Lever, Ashby and Workday to Slack\n\nEvery morning, get only the NEW job openings of the companies you watch, straight from their ATS (Greenhouse, Lever, Ashby, Workday, SmartRecruiters...), filtered by keyword, posted to Slack. For job seekers, recruiters and sales teams tracking hiring signals.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get new ATS jobs** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Slack** node - connect your Slack workspace and pick the channel (default `#new-jobs`). One message per new job.\n3. Edit the JSON body of **Get new ATS jobs** with your own inputs, then activate the workflow.\n\n**Cost:** pay per job delivered; with monitoring on, only new jobs are delivered and charged. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/ats-jobs-api",
+        "content": "## New jobs from Greenhouse, Lever, Ashby and Workday to Slack\n\nEvery morning, get only the NEW job openings of the companies you watch, straight from their ATS (Greenhouse, Lever, Ashby, Workday, SmartRecruiters...), filtered by keyword, posted to Slack. For job seekers, recruiters and sales teams tracking hiring signals.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get new ATS jobs** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Slack** node - connect your Slack workspace and pick the channel (default `#new-jobs`). One message per new job.\n3. Edit the JSON body of **Get new ATS jobs** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/ats-jobs-api",
         "height": 460,
         "width": 460
       },
@@ -40,12 +40,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~ats-jobs-api/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~ats-jobs-api/run-sync-get-dataset-items?maxTotalChargeUsd=1",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"greenhouseBoards\": [\n    \"stripe\",\n    \"airbnb\"\n  ],\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ],\n  \"monitorEnabled\": true,\n  \"maxTotalChargeUsd\": 1\n}",
+        "jsonBody": "{\n  \"greenhouseBoards\": [\n    \"stripe\",\n    \"airbnb\"\n  ],\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ],\n  \"monitorEnabled\": true\n}",
         "options": {
           "timeout": 300000
         }

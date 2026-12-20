@@ -8,14 +8,22 @@
   const path = location.pathname;
   const page = path.includes('/actors/') ? 'listing' : path.includes('/guides/') ? 'guide' :
                path.endsWith('/read-results.html') ? 'demo' : 'index';
+  const kit = path.includes('/sheet-kit/');
+  const tag = (location.search || '').match(/[?&]src=(linkedin|apify|sct|guide|n8n|make)(?:&|$)/)?.[1];
+  const channel = kit && tag ? 'kit:' + tag : page;
   let off = false;
   const send = (slug,event) => {
     if (off || !/^[a-z0-9][a-z0-9-]{1,90}$/.test(slug)) return;
     try {
       fetch(endpoint, {method:'POST', mode:'no-cors', credentials:'omit', referrerPolicy:'no-referrer',
-        redirect:'error', keepalive:true, body:[slug,page,event].join('|')}).catch(()=>{});
+        redirect:'error', keepalive:true, body:[slug,channel,event].join('|')}).catch(()=>{});
     } catch {}
   };
+  if (kit) {
+    const actor = document.getElementById('actor');
+    document.getElementById('file')?.addEventListener('change',()=>{off=true},true);
+    if (actor && tag) send(actor.value,'view');
+  }
   if (page === 'listing') {
     const slug = path.split('/').pop().replace(/\.html$/,'');
     if (slug !== 'index') send(slug,'view');

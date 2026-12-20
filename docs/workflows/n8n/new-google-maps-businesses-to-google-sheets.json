@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## New local businesses from Google Maps to Google Sheets (lead gen)\n\nEvery Monday, find businesses that newly appeared on Google Maps for your searches (e.g. 'dentists in Miami') and add them - name, phone, website, address, rating - to a Google Sheet. Built for agencies that sell to new businesses.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Find new Google Maps businesses** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Find new Google Maps businesses** with your own inputs, then activate the workflow.\n\n**Cost:** pay per new business found; the first monitored run stores a free baseline. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/google-maps-new-business-scraper",
+        "content": "## New local businesses from Google Maps to Google Sheets (lead gen)\n\nEvery Monday, find businesses that newly appeared on Google Maps for your searches (e.g. 'dentists in Miami') and add them - name, phone, website, address, rating - to a Google Sheet. Built for agencies that sell to new businesses.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Find new Google Maps businesses** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Find new Google Maps businesses** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/google-maps-new-business-scraper",
         "height": 460,
         "width": 460
       },
@@ -42,12 +42,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~google-maps-new-business-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~google-maps-new-business-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=2",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searches\": [\n    \"coffee shops in Austin, TX\"\n  ],\n  \"maxPlacesPerSearch\": 50,\n  \"monitorEnabled\": true,\n  \"maxTotalChargeUsd\": 2\n}",
+        "jsonBody": "{\n  \"searches\": [\n    \"coffee shops in Austin, TX\"\n  ],\n  \"maxPlacesPerSearch\": 50,\n  \"monitorEnabled\": true\n}",
         "options": {
           "timeout": 300000
         }

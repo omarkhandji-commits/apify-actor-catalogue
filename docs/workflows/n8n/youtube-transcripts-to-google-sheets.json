@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Save YouTube transcripts to Google Sheets\n\nEvery day, fetch the full transcript of the YouTube videos you list and append it to a Google Sheet - ready for summaries, RAG or content repurposing.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get YouTube transcripts** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get YouTube transcripts** with your own inputs, then activate the workflow.\n\n**Cost:** pay per transcript; see the Actor page for the exact price. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/youtube-transcript-api",
+        "content": "## Save YouTube transcripts to Google Sheets\n\nEvery day, fetch the full transcript of the YouTube videos you list and append it to a Google Sheet - ready for summaries, RAG or content repurposing.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get YouTube transcripts** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get YouTube transcripts** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/youtube-transcript-api",
         "height": 460,
         "width": 460
       },
@@ -39,12 +39,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~youtube-transcript-api/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~youtube-transcript-api/run-sync-get-dataset-items?maxTotalChargeUsd=0.5",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=aircAruvnKk\"\n  ],\n  \"includeSegments\": false,\n  \"maxTotalChargeUsd\": 0.5\n}",
+        "jsonBody": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=aircAruvnKk\"\n  ],\n  \"includeSegments\": false\n}",
         "options": {
           "timeout": 300000
         }

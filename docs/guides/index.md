@@ -7,6 +7,8 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 
 # Guides
 
+**Try a spreadsheet exercise** · [Hiring links](google-jobs-sheets-duplicates.md) · [Offres en français](offres-emploi-google-sheets.md) · [Hotel quotes](hotel-price-comparison-google-sheets.md) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)
+
 **[Check duplicate rows in your CSV](../sheet-kit/)** · Download [102 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
 
 [Job postings](../guides/job-posting-duplicates.html) · [Product prices](../guides/product-price-tracker.html) · [Business locations](../guides/business-list-cleanup.html) · [Customer reviews](../guides/review-analysis.html)

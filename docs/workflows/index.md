@@ -5,15 +5,21 @@ description: "Ready-to-import n8n workflows: YouTube transcripts, Google Maps ne
 
 # Free n8n workflow templates
 
+**Try a spreadsheet exercise** · [Hiring links](../guides/google-jobs-sheets-duplicates.md) · [Offres en français](../guides/offres-emploi-google-sheets.md) · [Hotel quotes](../guides/hotel-price-comparison-google-sheets.md) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)
+
 **[Check duplicate rows in your CSV](../sheet-kit/)** · Download [102 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.
 
 [Job postings](../guides/job-posting-duplicates.html) · [Product prices](../guides/product-price-tracker.html) · [Business locations](../guides/business-list-cleanup.html) · [Customer reviews](../guides/review-analysis.html)
 
 [Practice with a sample CSV](../guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](../workflows/postman/catalogue-read-only.json)
 
-Download a `.json` file, then in n8n: **Workflows → Import from file**. Each template has a yellow *Setup* note:
+Download a `.json` file, then in n8n: **Workflows → Import from file**. Use the *Setup* note where provided and
 add your Apify API token as a Header Auth credential (`Authorization: Bearer YOUR_TOKEN`), connect Google Sheets or
-Slack, edit the input, activate. No token is stored in the files. `maxTotalChargeUsd` caps the cost of every run.
+Slack, edit the input and leave the schedule off until you have checked the workflow. No token is stored in the files.
+
+**Budget update · 20 December 2026.** Each n8n HTTP Request node now sends [maxTotalChargeUsd as an Apify URL parameter](https://docs.apify.com/api/v2/actor-run-sync-get-dataset-items-post). This applies to one call. Loops, multiple nodes and schedules can incur multiple charges. Review the amount on every node before use. Existing imports do not update automatically. Back up your workflow and check the URL and Header Auth settings before enabling it. Live Apify data may cost money. Review third-party fees separately.
+
+The files below are downloadable community examples. The file checks cover structure and budgets. Import and execution in your workspace are separate checks.
 
 | Workflow | File |
 |---|---|

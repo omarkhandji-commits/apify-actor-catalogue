@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## TikTok videos for a keyword to Google Sheets every day\n\nEvery day, search TikTok for your brand or competitor keywords and append the videos to a Google Sheet: caption, video URL, author, views, likes, comments, shares and date. No TikTok login needed.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Search TikTok** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Search TikTok** with your own inputs, then activate the workflow.\n\n**Cost:** pay per video; see the Actor page. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/tiktok-search-scraper",
+        "content": "## TikTok videos for a keyword to Google Sheets every day\n\nEvery day, search TikTok for your brand or competitor keywords and append the videos to a Google Sheet: caption, video URL, author, views, likes, comments, shares and date. No TikTok login needed.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Search TikTok** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Search TikTok** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/tiktok-search-scraper",
         "height": 460,
         "width": 460
       },
@@ -39,12 +39,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~tiktok-search-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~tiktok-search-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=1.0",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"keywords\": [\n    \"your brand\",\n    \"competitor name\"\n  ],\n  \"maxTotalChargeUsd\": 1.0\n}",
+        "jsonBody": "{\n  \"keywords\": [\n    \"your brand\",\n    \"competitor name\"\n  ]\n}",
         "options": {
           "timeout": 300000
         }

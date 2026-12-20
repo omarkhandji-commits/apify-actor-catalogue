@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## HelloFresh recipes under 700 kcal to Google Sheets every tuesday\n\nEvery Tuesday, fetch HelloFresh recipes for your keywords under 700 kcal and 30 minutes, with ingredients, calories and steps, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get HelloFresh recipes** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get HelloFresh recipes** with your own inputs, then activate the workflow.\n\n**Cost:** $2 per 1,000 recipes. `maxTotalChargeUsd` in the body is a hard cap per run.\nActor: https://apify.com/om_kh/hellofresh-recipes-scraper",
+        "content": "## HelloFresh recipes under 700 kcal to Google Sheets every tuesday\n\nEvery Tuesday, fetch HelloFresh recipes for your keywords under 700 kcal and 30 minutes, with ingredients, calories and steps, and append the rows to a Google Sheet.\n\n### Setup (3 minutes)\n1. **Apify token** - create a free account at apify.com and copy your API token (Settings > API & Integrations).\n   In the **Get HelloFresh recipes** node, create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n2. **Google Sheets** node - connect your Google account and paste the URL of an empty sheet. Columns are created from the data automatically.\n3. Edit the JSON body of **Get HelloFresh recipes** with your own inputs, then activate the workflow.\n\n**Cost** · Check current Apify pricing before running. The URL sets maxTotalChargeUsd per API call. Repeated calls can add up.\nActor: https://apify.com/om_kh/hellofresh-recipes-scraper",
         "height": 460,
         "width": 460
       },
@@ -42,12 +42,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/om_kh~hellofresh-recipes-scraper/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/om_kh~hellofresh-recipes-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.5",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searchQueries\": [\n    \"salmon\",\n    \"pasta\"\n  ],\n  \"countries\": [\n    \"us\"\n  ],\n  \"maxCalories\": 700,\n  \"maxTotalTimeMinutes\": 30,\n  \"maxRecipesPerSearch\": 50,\n  \"maxTotalChargeUsd\": 0.5\n}",
+        "jsonBody": "{\n  \"searchQueries\": [\n    \"salmon\",\n    \"pasta\"\n  ],\n  \"countries\": [\n    \"us\"\n  ],\n  \"maxCalories\": 700,\n  \"maxTotalTimeMinutes\": 30,\n  \"maxRecipesPerSearch\": 50\n}",
         "options": {
           "timeout": 300000
         }
