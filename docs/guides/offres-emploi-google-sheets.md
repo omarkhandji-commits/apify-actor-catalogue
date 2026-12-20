@@ -1,4 +1,8 @@
 ---
+layout: exercise
+lang: fr
+alternate: /guides/google-jobs-sheets-duplicates.html
+other_lang: en
 title: "Repérer les offres en double dans Google Sheets avec Google Jobs"
 description: "Un exemple CSV de quatre offres, une formule Google Sheets et deux modèles pour trier les liens de candidature avant de programmer une collecte."
 ---

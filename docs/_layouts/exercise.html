@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% if page.alternate %}<link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}"><link rel="alternate" hreflang="{{ page.other_lang }}" href="{{ page.alternate | absolute_url }}">{% endif %}
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183143;background:#f4f7f4;font:17px/1.64 system-ui,sans-serif}
+nav,main,footer{max-width:830px;margin:auto;padding:20px clamp(16px,4vw,42px)}nav{display:flex;align-items:center;justify-content:space-between;font-weight:700;gap:10px;font-size:.87rem}
+nav span{letter-spacing:.08em;text-transform:uppercase;font-size:.74rem;color:#47656d}
+main{background:white;border-top:5px solid #077368;border-radius:8px;box-shadow:0 6px 22px #152e390d;overflow-wrap:anywhere}
+h1{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.033em}h2{font-size:1.32rem;line-height:1.3;margin:1.8rem 0 .5rem}a{color:#00695d;text-underline-offset:.15em}
+a[href*="sheet-kit/?src"],main p:last-child a[href*="apify.com/om_kh/"]{background:#08695e;color:white;display:inline-block;padding:.6rem 1rem;border-radius:.42rem;font-weight:650;text-decoration:none;margin:.35rem 0}
+pre{background:#102d3a;color:#efffff;border-radius:8px;padding:18px;white-space:pre-wrap;word-break:break-word}code{font: .92em/1.6 ui-monospace,monospace}footer{font-size:.85rem}li{padding-bottom:.6rem}
+</style></head>
+<body><nav><a href="{{ '/' | relative_url }}">om_kh</a><span>{% if page.lang == 'fr' %}Atelier tableur{% else %}Spreadsheet practice{% endif %}</span></nav>
+<main>{{ content }}</main>
+<footer><a href="{{ '/measurement.html' | relative_url }}">{% if page.lang == 'fr' %}Comptage anonyme des clics{% else %}How clicks are counted{% endif %}</a></footer>
+<script defer src="{{ '/events.js' | relative_url }}" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script></body></html>

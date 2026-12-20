@@ -1,4 +1,6 @@
 ---
+layout: exercise
+lang: en
 title: "Compare Google Hotels rates in Google Sheets without counting blanks as zero"
 description: "Use a sample CSV to compare hotel prices for the same stay, handle empty rates and avoid mixing currencies, taxes or cancellation terms."
 ---

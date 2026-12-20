@@ -1,4 +1,8 @@
 ---
+layout: exercise
+lang: en
+alternate: /guides/offres-emploi-google-sheets.html
+other_lang: fr
 title: "How to count unique Google Jobs links in Google Sheets"
 description: "Find repeated Google Jobs application links, separate missing URLs and test a Google Sheets formula on a four-row CSV before scheduling n8n."
 ---
