@@ -521,29 +521,29 @@
     ],
     "previous": [
       {
-        "app_id": "123456789",
+        "app_id": "app-A",
         "rating": "3",
         "text": "The calendar needs a weekly view."
       }
     ],
     "current": [
       {
-        "app_id": "123456789",
+        "app_id": "app-A",
         "rating": "3",
         "text": "The calendar needs a weekly view."
       },
       {
-        "app_id": "123456789",
+        "app_id": "app-A",
         "rating": "5",
         "text": "Weekly reminders work well."
       },
       {
-        "app_id": "123456789",
+        "app_id": "app-A",
         "rating": "2",
         "text": "Search stops after the update."
       },
       {
-        "app_id": "123456789",
+        "app_id": "app-A",
         "rating": "5",
         "text": "Weekly reminders work well."
       }
@@ -1545,29 +1545,29 @@
     "previous": [
       {
         "legal_name": "Atelier Exemple",
-        "company_number": "000000000",
+        "company_number": "company-A",
         "company_status": "active"
       }
     ],
     "current": [
       {
         "legal_name": "Atelier Exemple",
-        "company_number": "000000000",
+        "company_number": "company-A",
         "company_status": "active"
       },
       {
         "legal_name": "Exemple Conseil",
-        "company_number": "000000001",
+        "company_number": "company-B",
         "company_status": "active"
       },
       {
         "legal_name": "Exemple Design",
-        "company_number": "000000002",
+        "company_number": "company-C",
         "company_status": "inactive"
       },
       {
         "legal_name": "Exemple Conseil",
-        "company_number": "000000001",
+        "company_number": "company-B",
         "company_status": "active"
       }
     ]
@@ -3080,29 +3080,29 @@
     "previous": [
       {
         "legal_name": "Example Studio BV",
-        "company_number": "00000000",
+        "company_number": "company-A",
         "company_status": "active"
       }
     ],
     "current": [
       {
         "legal_name": "Example Studio BV",
-        "company_number": "00000000",
+        "company_number": "company-A",
         "company_status": "active"
       },
       {
         "legal_name": "Sample Works BV",
-        "company_number": "00000001",
+        "company_number": "company-B",
         "company_status": "active"
       },
       {
         "legal_name": "Field Labs BV",
-        "company_number": "00000002",
+        "company_number": "company-C",
         "company_status": "inactive"
       },
       {
         "legal_name": "Sample Works BV",
-        "company_number": "00000001",
+        "company_number": "company-B",
         "company_status": "active"
       }
     ]
@@ -4657,7 +4657,7 @@
     "previous": [
       {
         "legal_name": "Harbor Studio Ltd",
-        "business_contacts": "hello@example.org",
+        "business_contacts": "masked-business-A",
         "confidence": "0.92",
         "website": "https://example.org/sample"
       }
@@ -4665,25 +4665,25 @@
     "current": [
       {
         "legal_name": "Harbor Studio Ltd",
-        "business_contacts": "hello@example.org",
+        "business_contacts": "masked-business-A",
         "confidence": "0.92",
         "website": "https://example.org/sample"
       },
       {
         "legal_name": "Field Labs Ltd",
-        "business_contacts": "team@example.org",
+        "business_contacts": "masked-business-B",
         "confidence": "0.77",
         "website": "https://example.org/sample-2"
       },
       {
         "legal_name": "North Studio Ltd",
-        "business_contacts": "mail@example.org",
+        "business_contacts": "masked-business-C",
         "confidence": "0.63",
         "website": "https://example.org/sample-3"
       },
       {
         "legal_name": "Field Labs Ltd",
-        "business_contacts": "team@example.org",
+        "business_contacts": "masked-business-B",
         "confidence": "0.77",
         "website": "https://example.org/sample-2"
       }
@@ -5038,7 +5038,7 @@
     "previous": [
       {
         "title": "Example Studio",
-        "email": "studio@example.org",
+        "email": "masked-contact-A",
         "emailFoundIn": "description",
         "emailVerification": "unverified"
       }
@@ -5046,25 +5046,25 @@
     "current": [
       {
         "title": "Example Studio",
-        "email": "studio@example.org",
+        "email": "masked-contact-A",
         "emailFoundIn": "description",
         "emailVerification": "unverified"
       },
       {
         "title": "Sample Workshop",
-        "email": "team@example.org",
+        "email": "masked-contact-B",
         "emailFoundIn": "description",
         "emailVerification": "unverified"
       },
       {
         "title": "Demo Makers",
-        "email": "mail@example.org",
+        "email": "masked-contact-C",
         "emailFoundIn": "description",
         "emailVerification": "unverified"
       },
       {
         "title": "Sample Workshop",
-        "email": "team@example.org",
+        "email": "masked-contact-B",
         "emailFoundIn": "description",
         "emailVerification": "unverified"
       }

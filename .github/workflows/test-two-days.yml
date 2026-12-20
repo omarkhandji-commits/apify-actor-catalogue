@@ -23,7 +23,7 @@ jobs:
           src=docs/workflows/daily
           dir="$(mktemp -d)"
           chmod 755 "$dir"
-          jq -e '[.nodes[].type] == ["n8n-nodes-base.manualTrigger","n8n-nodes-base.set","n8n-nodes-base.code","n8n-nodes-base.stickyNote"] and .active == false' "$src/two-days.n8n.json"
+          jq -e '[.nodes[].type] == ["n8n-nodes-base.manualTrigger","n8n-nodes-base.set","n8n-nodes-base.code","n8n-nodes-base.code","n8n-nodes-base.stickyNote","n8n-nodes-base.code","n8n-nodes-base.code","n8n-nodes-base.code","n8n-nodes-base.stickyNote"] and .active == false' "$src/two-days.n8n.json"
           jq '.id="dailyCompare0001"' "$src/two-days.n8n.json" > "$dir/test.json"
           docker pull n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04
           docker run --rm --network=none --cap-drop=ALL --security-opt=no-new-privileges \
@@ -56,6 +56,15 @@ jobs:
                       final = value
                   else:
                       continue
+                  payload = value.get('data',value) if isinstance(value,dict) else {}
+                  runs = payload.get('resultData',{}).get('runData',{})
+                  if runs:
+                      def branch(name):
+                          return runs[name][-1]['data']['main'][0][0]
+                      assert branch('Build priority shortlist')['json']['row']==2
+                      assert branch('Queue missing or conflicting data')['json']['row']==3
+                      assert 'decisions' in branch('Prepare a review digest')['binary']
+                      print('All three output branches verified.')
                   item = final[0]['json']
                   assert item['source']=='google-jobs-scraper' and item['fictional'] is True
                   assert item['counts']=={'Seen':1,'Priority':1,'Check':1,'Repeat':1}
