@@ -4,6 +4,8 @@
 
 ## Choosing a tool
 
+- [Practice with a sample CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/postman/catalogue-read-only.json)
+
 - [21 buyer workflows and a cost per usable row calculator](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/choose-a-scraper.html)
 
 ## Every Actor, one page each

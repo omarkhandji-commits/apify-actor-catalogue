@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+[Practice with a sample CSV](guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](workflows/postman/catalogue-read-only.json)
+
 **[Choose a scraper by task](guides/choose-a-scraper.html)** · Try three fictional rows before a run. [Compare the cost per usable row](guides/choose-a-scraper.html#cost) using your own bills.
 
 **[Check five jobs and their application links](guides/best-google-jobs-scraper.html)** · **[Compare five hotels for one stay](guides/best-google-hotels-scraper.html)**

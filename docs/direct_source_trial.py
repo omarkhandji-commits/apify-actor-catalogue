@@ -150,16 +150,61 @@ def collect(mode, target, get=official):
     return {"currentProfiles" if mode == "social" else "currentItems": rows, "monitorEnabled": False}
 
 
+def from_saved(mode, target, exchanges):
+    """Replay authorized API responses in memory. No network fallback."""
+    if not isinstance(exchanges, list):
+        raise ValueError("Expected a list of responses")
+    pending = iter(exchanges)
+
+    def offline(service, path, params, body=None):
+        entry = next(pending, None)
+        if (not isinstance(entry, dict) or set(entry) != {"service", "path", "response"}
+                or entry["service"] != service or entry["path"] != path
+                or not isinstance(entry["response"], dict)):
+            raise ValueError("Missing or mismatched response")
+        return entry["response"]
+
+    batch = collect(mode, target, offline)
+    if list(pending):
+        raise ValueError("Unexpected additional responses")
+    return batch
+
+
+def merge_batches(batches):
+    """Combine pages of the same search. Refuse conflicting snapshots."""
+    unique = {}
+    kind = None
+    for batch in batches:
+        key = "currentProfiles" if "currentProfiles" in batch else "currentItems"
+        if kind not in (None, key) or not batch.get(key):
+            raise ValueError("Incompatible batches")
+        kind = key
+        for row in batch[key]:
+            identity = row.get("profile_id" if key == "currentProfiles" else "id")
+            if not isinstance(identity, str) or not identity.strip():
+                raise ValueError("Missing identifier")
+            if unique.setdefault(identity, row) != row:
+                raise ValueError("Conflicting versions of the same record")
+    if not unique:
+        raise ValueError("No records")
+    return {kind: list(unique.values()), "monitorEnabled": False}
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=sorted(MODES))
     parser.add_argument("target")
     parser.add_argument("output", type=Path)
+    parser.add_argument("--saved", type=Path, nargs="+", help="Local API response files, one per page. Never uses the network.")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Fichier déjà présent.")
     try:
-        payload = collect(args.mode, args.target)
+        if args.saved:
+            payload = merge_batches(from_saved(args.mode, args.target,
+                json.loads(path.read_text(encoding="utf-8-sig"))) for path in args.saved)
+        else:
+            payload = collect(args.mode, args.target)
         with args.output.open("x", encoding="utf-8") as file:
             json.dump(payload, file, ensure_ascii=False, indent=2)
     except Exception as error:

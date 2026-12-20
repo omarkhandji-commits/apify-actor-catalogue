@@ -1,6 +1,32 @@
 # Use your own authorized data in seven Apify workflows
 
-If you already have platform access, try a small local sample before scheduling a monitor. This guide covers the **batch JSON input** of seven Actors. The optional [Python helper](direct_source_trial.py) runs on your computer. It sends requests to the platform you select. It never starts an Apify run or sends credentials to Apify. Existing live searches are unchanged.
+If you already have platform access, try a small local sample before scheduling a monitor. This guide covers the **batch JSON input** of seven Actors. The optional [Python helper](direct_source_trial.py) runs on your computer. In live mode it sends requests to the platform you select. It never starts an Apify run or sends credentials to Apify. Existing live searches are unchanged.
+
+## Replay your own saved responses offline
+
+Use Python 3.10+ and only data you have permission to process. Save this fictional example as `page1.json`. Each file is one ordered list of responses for a single target. Never include tokens, URLs with credentials or request headers.
+
+```json
+[{"service":"x","path":"tweets/search/recent","response":{"data":[{"id":"123","author_id":"11","text":"Example","created_at":"2026-12-01T12:00:00Z"}]}}]
+```
+
+```sh
+python direct_source_trial.py x-keyword "coffee" batch.json --saved page1.json
+```
+
+Add `page2.json` after `page1.json` to combine pages for the same query. The tool compares identifiers and normalized values, skips identical rows and rejects conflicts. It cannot confirm which query produced a saved response. Keep the original pages separate. A new output file is required.
+
+| Mode | Service | Ordered paths, without query strings |
+|---|---|---|
+| x-keyword | x | tweets/search/recent |
+| x-profile | x | users/by/username/HANDLE then users/ID/tweets |
+| reddit-subreddit | reddit | r/COMMUNITY/new |
+| reddit-mentions | reddit | search |
+| reddit-user | reddit | user/HANDLE/submitted |
+| tiktok-profile | tiktok | video/list/ |
+| social | youtube | channels then playlistItems for each channel |
+
+Use actual handles and IDs in paths. Each response is the corresponding JSON body. With `--saved` all processing stays on your computer. An empty result, extra response or missing required path stops the conversion. Review the output before any upload. Running an Actor on Apify can incur charges.
 
 ## Pick one question
 

@@ -5,6 +5,8 @@ description: "Ready-to-import n8n workflows: YouTube transcripts, Google Maps ne
 
 # Free n8n workflow templates
 
+[Practice with a sample CSV](../guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](../workflows/postman/catalogue-read-only.json)
+
 Download a `.json` file, then in n8n: **Workflows → Import from file**. Each template has a yellow *Setup* note:
 add your Apify API token as a Header Auth credential (`Authorization: Bearer YOUR_TOKEN`), connect Google Sheets or
 Slack, edit the input, activate. No token is stored in the files. `maxTotalChargeUsd` caps the cost of every run.

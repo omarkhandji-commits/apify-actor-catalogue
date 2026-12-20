@@ -1,0 +1,87 @@
+---
+layout: null
+title: "Try a sample CSV before choosing an Apify Actor"
+description: "Practice reading job, hotel and YouTube results. Export a sample, handle missing values and reopen it. Find matching Make, n8n and Postman files."
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:#132d36;font:17px/1.55 system-ui,sans-serif}main{max-width:940px;padding:24px 16px 60px;margin:auto}a{color:#075e68;text-underline-offset:4px}nav,.tools,header{display:flex;flex-wrap:wrap;align-items:center;gap:14px}nav{justify-content:space-between;font-size:.91rem}header{justify-content:space-between;margin:22px 0}h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.09;letter-spacing:-.04em;margin:28px 0 12px}h2,h3{margin:0 0 10px;line-height:1.25}p{margin:8px 0 16px}section{margin:18px 0;border:1px solid #cfdfd9;border-radius:18px;background:white;padding:clamp(14px,4vw,30px)}button,select,input{font:inherit;max-width:100%;padding:10px;border-radius:9px;border:1px solid #657d80;background:white;color:inherit}button{cursor:pointer;font-weight:650;background:#075e58;color:white;padding:11px 17px}button:hover{background:#064542}button:disabled{background:#eef2f2;color:#47565d;cursor:default}label{display:block;font-weight:600;margin:13px 0 7px}select{width:100%}strong{color:#085d53}.tag{display:inline-block;border-radius:20px;padding:5px 13px;background:#d6f6dc;font-size:.84rem;font-weight:bold}.steps{display:grid;grid-template-columns:1fr 1fr;gap:22px}small{display:block;color:#425960;margin:8px 0}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere;table-layout:fixed}td,th{text-align:left;padding:10px 6px;border-bottom:1px solid #e1e8e8}th{font-size:.91rem;background:#eff6f4}td:first-child,th:first-child{width:16%}.warn{color:#8f4600;background:#fff6e6}#result,#check{font-weight:600}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c26c02;outline-offset:3px}input[type=checkbox]{width:21px;height:21px;vertical-align:middle}hr{border:none;border-top:1px solid #c8d8d8;margin:24px 0}#timer{font-variant-numeric:tabular-nums}@media(max-width:620px){.steps{grid-template-columns:1fr}body{font-size:16px}td,th{padding:8px 4px}.tools>*{margin:3px 0}}
+</style>
+<script defer src="/apify-actor-catalogue/events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script>
+</head><body><main>
+<nav><a href="../">← om_kh catalogue</a><span class="tag">Free practice · No account</span></nav>
+<h1>Can you use this export?</h1>
+<p>Try three fictional rows before spending money. Pick a result, spot a missing value and reopen the CSV. Your file and answers stay in your browser.</p>
+<section><label for="task">What are you looking for?</label><select id="task"></select>
+<header><button id="start">Start practice</button><span id="timer">Time yourself · No time limit</span></header>
+<noscript>This exercise needs JavaScript. You can still download the Postman collection below.</noscript>
+<div hidden id="exercise">
+<h2 id="question"></h2><p id="context"></p>
+<table aria-label="Three fictional results"><thead id="head"></thead><tbody id="rows"></tbody></table>
+<div class="steps"><div><label for="pick">1. Which row meets the requirement?</label><select id="pick"><option value="">Choose a row</option><option>A</option><option>B</option><option>C</option></select>
+<label for="blank">2. What does the dash (—) mean?</label><select id="blank"><option value="">Choose a meaning</option><option value="zero">Always zero</option><option value="unknown">No value available</option><option value="same">Same as above</option></select></div>
+<div><label for="save">3. Save the three rows</label><button id="save">Download sample CSV</button>
+<label for="file">4. Open that same file here</label><input type="file" id="file" accept=".csv,text/csv" disabled>
+<small>Only use the practice file. If it does not match, select the original download again.</small><p role="status" id="check"></p></div></div>
+<hr><label for="help">Did anyone help you?</label><select id="help"><option value="">Choose an answer</option><option value="no">No, I worked alone</option><option value="yes">Yes, I had help</option></select>
+<header><button id="finish">Check my answers</button><button id="receipt" hidden>Save exercise result</button></header>
+<p id="result" role="status"></p><small>Optional result file contains a random attempt ID, task, elapsed time, assistance and outcome. Share it only if you choose to. A retry is recorded separately.</small>
+</div></section>
+<section><h2>Use this workflow</h2><p id="limit"></p><div class="tools"><a id="actor">Open on Apify ↗</a><a id="n8n" download>n8n template</a><a id="make" download>Make blueprint</a></div>
+<p><small>Check pricing and permissions before enabling a template. Running a live Actor can cost money. The example shows a subset of fields.</small></p>
+<a href="../workflows/postman/catalogue-read-only.json" download>Postman · Inspect 102 input schemas</a><small>Import the collection and send a GET request to see the public default build. No key or Actor run required.</small>
+<a href="choose-a-scraper.html#cost">Estimate cost per usable result</a> · <a href="../read-results.html">Read a full export</a></section>
+<small>Anonymous catalogue click counts may be recorded when you follow an Apify link.</small></main>
+<script>
+const el=id=>document.getElementById(id);
+const tasks=[
+['Hotel prices','google-hotels-scraper','google-hotels-prices','Which stay costs less than $150 including tax?','One night, two adults. All amounts in USD.',['name','pricePerNight','totalPriceWithTaxes'],[['Oak',120,158],['Pine',123,145],['Bay',90,'']],'B','Compare totalPriceWithTaxes for identical dates and occupancy. A base price alone cannot confirm the final total.'],
+['Google Jobs','google-jobs-scraper','google-jobs','Which remote job has an application link?','Look for both a remote flag and a link.',['title','isRemote','applyUrl'],[['Designer',true,''],['Analyst',false,'https://example.org/a'],['Writer',true,'https://example.org/b']],'C','Check the employer link before applying. Some job sources omit salary or application details.'],
+['YouTube comments','youtube-comments-scraper','youtube-comments','Which comment has replies and at least 5 likes?','Likes and replies are separate counts.',['text','likeCount','replyCount'],[['Love this',6,2],['Great',15,0],['How?',9,'']],'A','The comment body follows its original language. Counts can change. A missing count is different from zero.'],
+['ATS job listings','ats-jobs-api','new-jobs-greenhouse-lever-ashby','Which new vacancy is in Boston?','Use the location and the change label together.',['title','location','change_type'],[['Analyst','Boston','unchanged'],['Engineer','Boston','new'],['Writer','','new']],'B','A first observation can mark all rows as new. Compare subsequent snapshots for the same board. A listing link may lead to a job page first.']
+];
+let started, clock, sample, run, receipt, attempts=0;
+const csv=rows=>rows.map(row=>row.join(',')).join('\r\n')+'\r\n';
+function download(name,text){
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));
+ link.download=name+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+}
+function draw(){
+ clearInterval(clock);run=null;el('exercise').hidden=true;el('timer').textContent='Time yourself · No time limit';
+ const [label,slug,base,question,context,fields,rows,answer,limit]=tasks[el('task').selectedIndex];
+ el('start').textContent='Start practice';el('actor').href='https://apify.com/om_kh/'+slug;
+ el('make').href='../workflows/make/'+base+'.make-blueprint.json';
+ el('n8n').href='../workflows/n8n/'+base+'-to-'+(slug==='ats-jobs-api'?'slack':'google-sheets')+'.json';
+ el('limit').textContent=limit;el('question').textContent=question;el('context').textContent=context;
+ function row(parent,items,type){const tr=document.createElement('tr');for(const value of items){
+ const td=document.createElement(type);td.textContent=value===''?'—':String(value);if(value==='')td.className='warn';tr.append(td)}parent.append(tr)}
+ el('head').replaceChildren();el('rows').replaceChildren();row(el('head'),['Row',...fields],'th');
+ rows.forEach((r,i)=>row(el('rows'),['ABC'[i],...r],'td'));sample=csv([fields,...rows]);
+}
+tasks.forEach(t=>el('task').add(new Option(t[0],t[1])));el('task').onchange=draw;draw();
+const elapsed=()=>Math.ceil((performance.now()-started)/1000);
+el('start').onclick=()=>{
+ draw();attempts++;run=crypto.randomUUID();receipt=null;el('exercise').hidden=false;el('receipt').hidden=true;
+ for(const id of ['pick','blank','file','help'])el(id).value='';
+ el('file').disabled=true;el('check').textContent=el('result').textContent='';el('finish').disabled=false;el('start').textContent='Restart';
+ started=performance.now();el('timer').textContent='0 s';clock=setInterval(()=>el('timer').textContent=elapsed()+' s',1000);
+};
+el('save').onclick=()=>{download(el('task').value,sample);el('file').disabled=false};
+el('finish').onclick=async()=>{
+ if(!el('pick').value||!el('blank').value||!el('help').value){el('result').textContent='Answer all three questions first.';return}
+ const current=run, file=el('file').files[0];let match=false;
+ try{match=file&&file.size<4096&&(await file.text()).replace(/\r\n/g,'\n')===sample.replace(/\r\n/g,'\n')}catch{}
+ if(current!==run||receipt)return;
+ if(!match){el('check').textContent='Choose the matching sample CSV and check again.';return}
+ clearInterval(clock);el('finish').disabled=true;const seconds=elapsed();el('timer').textContent=seconds+' s';
+ const correct=el('pick').value===tasks[el('task').selectedIndex][7]&&el('blank').value==='unknown';
+ el('check').textContent='Sample reopened successfully.';
+ el('result').textContent=correct?'Correct. The dash means a value was unavailable.':'Review both conditions and the missing value. Restart to try again.';
+ receipt=csv([['attempt','actor','seconds','help','correct','reopened','try'],[run,el('task').value,seconds,el('help').value,Number(correct),1,attempts]]);
+ el('receipt').hidden=false;
+};
+el('receipt').onclick=()=>download('practice-result',receipt);
+</script></body></html>
