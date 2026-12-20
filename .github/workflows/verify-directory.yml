@@ -48,8 +48,8 @@ jobs:
                   except ValueError:
                       continue
                   if isinstance(value, dict) and 'resultData' in value:
-                  final = value['resultData']['runData']['Find matching tools'][-1]['data']['main'][0]
-              elif isinstance(value, dict) and 'data' in value:
+                      final = value['resultData']['runData']['Find matching tools'][-1]['data']['main'][0]
+                  elif isinstance(value, dict) and 'data' in value:
                       data = value['data']['resultData']['runData']
                       final = data['Find matching tools'][-1]['data']['main'][0]
                   elif isinstance(value, list) and len(value)==102:
