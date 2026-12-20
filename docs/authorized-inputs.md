@@ -2,6 +2,8 @@
 
 If you already have platform access, try a small local sample before scheduling a monitor. This guide covers the **batch JSON input** of seven Actors. The optional [Python helper](direct_source_trial.py) runs on your computer. In live mode it sends requests to the platform you select. It never starts an Apify run or sends credentials to Apify. Existing live searches are unchanged.
 
+[Prepare an existing JSON export for 35 Actors](prepare-batch.html). This separate tool checks your input locally. It does not collect records for you.
+
 ## Replay your own saved responses offline
 
 Use Python 3.10+ and only data you have permission to process. Save this fictional example as `page1.json`. Each file is one ordered list of responses for a single target. Never include tokens, URLs with credentials or request headers.

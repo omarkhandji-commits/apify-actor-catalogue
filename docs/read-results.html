@@ -27,12 +27,13 @@ main,header>div{padding:14px}.panel{padding:14px}label,.flex>*{min-width:0;max-w
 @media(max-width:900px){.flex>label{flex-basis:100%}}
 #quality{border:1px solid #c6ddd6;border-radius:12px;padding:14px;background:#f0f8f5;margin-top:18px}
 #coverage{width:100%;max-width:460px}#totals{font-weight:700;margin:8px 0 0}#quality .hint{margin:4px 0 0}
-</style></head><body><header><div><a href="result-guide.html">← Result guide</a><h1>Read your results</h1>
+#review-help{border-left:4px solid #bf7217;background:#fff7e7;color:#333027;padding:12px 16px;margin:14px 0;overflow-wrap:anywhere}#review-help h3,#review-help p{margin:4px 0}
+</style></head><body><header><div><a href="result-guide.html">← Result guide</a><h1>Read your results</h1><a href="prepare-batch.html">Prepare your own records for 35 Actors</a>
 <p>Choose an Actor, open its full JSON export and save complete rows or rows to review. Your file stays in this tab. No account, upload or extra run is needed.</p></div></header>
 <main><section class="panel"><div class="flex"><label>1. Choose an Actor<select id="actor"></select></label><label>2. Open a JSON file<input type="file" accept="application/json,.json" id="file"></label></div>
 <div id="buttons" class="flex"><button id="demo">Try this Actor’s example</button><button id="clear">Clear file</button><a id="guide" href="result-guide.html">Check field definitions</a></div>
 <p class="hint">Use the complete JSON array from Apify, up to 20 MB. Other export formats may leave out details. For your privacy, only open trusted links in your file.</p><div id="message" role="status"></div></section>
-<section class="panel" id="out" hidden><h2 id="title"></h2><p id="brief"></p><p><a id="store" href="https://apify.com/om_kh">Open this Actor on Apify ↗</a></p>
+<section class="panel" id="out" hidden><h2 id="title"></h2><p id="brief"></p><aside id="review-help" hidden></aside><p><a id="store" href="https://apify.com/om_kh">Open this Actor on Apify ↗</a></p>
 <div class="flex"><label>View<select id="mode"><option value="short">Key results</option><option value="errors">Reported errors</option><option value="raw">All original rows</option></select></label>
 <label>Filter by row type<select id="filter"></select></label>
 <button class="primary" id="download">Save visible columns as CSV</button></div>
@@ -97,6 +98,37 @@ function readRow(s, original){
  if(note)r.resultNote=note;
  return r
 }
+const reviewSteps={
+ "youtube-channel-email-scraper": "Use the channel link or its public website if an email is absent. A hidden address cannot be confirmed. Keep the channel and exclude it from email outreach.",
+ "11st-korea-product-scraper": "Check the seller on the product page. An official-seller badge is not a seller name. Keep the listing out of seller-level comparisons.",
+ "google-trends-scraper": "Compare interest only for successful keywords in the same time range. An unavailable series is not zero interest. Keep failed keywords separate and respect the source limits.",
+ "shopee-product-detail-scraper": "Only compare a verified exact price in the same currency. A price range or a variant without a selected price is not a quote. Check the product page.",
+ "aliexpress-search-scraper": "Use the price if available. Leave missing sales counts out of sales totals. An absent count does not mean zero sales.",
+ "booking-com-reviews-scraper": "Some guests write only a positive or a negative comment. Keep their rating and the words they provided. Skip the blank side in sentiment summaries.",
+ "google-maps-reviews-scraper": "Use a rating without a comment for star averages only. Exclude blank reviews from text and sentiment counts. Do not use the reviewer name as review text.",
+ "instagram-hashtag-scraper": "Hidden likes are unknown. Use visible counts only and state how many posts were included in your average. A visible zero is valid.",
+ "medium-scraper": "Keep the link and title of each accessible article. Review failed URLs separately. A failed request does not establish that an article is missing.",
+ "product-hunt-scraper": "Keep current votes separate from launch-day votes. Check the dated leaderboard before comparing launches. A score is not a vote count.",
+ "reddit-posts-comments-scraper": "A link post may have only a title. Open the permalink for context and keep the title separate from the body. A missing body is not a zero score.",
+ "reddit-user-scraper": "Separate posts from comments first. Keep link-only posts for activity counts and exclude missing bodies from text analysis.",
+ "tiktok-shop-creator-finder": "Check each failed profile separately. A source error does not establish that the creator has no shop or no affiliate activity.",
+ "truth-social-scraper": "Check media links on posts without a caption. Media-only posts still count as activity but cannot be used for text sentiment.",
+ "twitter-x-search-scraper": "Do not sort undated posts by collection time. Open the original post to verify its publication time before using it in a trend.",
+ "youtube-creator-lead-finder": "Separate inaccessible channels from channels with no recent public videos. Compare views only over available videos. A missing subscriber count is not zero."
+};
+function reviewGaps(s,ok,bad,usable){
+ const box=get('review-help'), tip=reviewSteps[s.k];
+ box.replaceChildren();box.hidden=true;
+ if(!tip)return;
+ const gaps=s.check.map(k=>[heading(s,k),ok.filter(row=>!usable(row,k)).length]).filter(p=>p[1]);
+ if(!bad.length&&!gaps.length)return;
+ const h=node('h3','Before you use this export');
+ const p=node('p',gaps.length?gaps.map(([label,n])=>label+' missing or unconfirmed on '+n+' of '+ok.length).join(' · '):'');
+ const issue=bad.length?bad.length+' source error(s) excluded. See Reported errors. ':'';
+ const details=node('p',issue+tip);
+ box.append(h);if(gaps.length)box.append(p);
+ box.append(details);box.hidden=false;
+}
 function compute(){
  let s=selected();empty=0;clean=[];errors=[];get('guide').href='result-guide.html#'+s.k;
  if(!source.length)return;
@@ -152,6 +184,7 @@ function render(){
   if(k!=='business_contacts' && v!==null && typeof v==='object')return false;
   return has(v)&&!['none','null','n/a','undefined','unknown','-','—'].includes(String(v).trim().toLowerCase())
  };
+ reviewGaps(s,clean,errors,usable);
  let notice='';
  if(!rows.length)notice='No rows in this view. Check the source and other views.';
  else if(required.length){

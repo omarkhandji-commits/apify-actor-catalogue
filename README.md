@@ -1,5 +1,9 @@
 # om_kh Apify Actor Catalogue
 
+**[Prepare your own records](https://omarkhandji-commits.github.io/apify-actor-catalogue/prepare-batch.html)** · 35 supported JSON inputs. Check missing fields and conflicting IDs locally. No automatic run.
+
+**Real samples and n8n templates** · [Job salaries and application links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-jobs-scraper.html) · [Hotel totals including tax](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/best-google-hotels-scraper.html). Download three anonymized rows in each guide before connecting Google Sheets.
+
 [Practice with a sample CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/export-check.html) · Check missing values, reopen a file and choose a matching automation. [Postman · 102 read-only schema requests](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/postman/catalogue-read-only.json)
 
 **[Choose a scraper by task](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/choose-a-scraper.html)** · Try three fictional rows before a run. [Compare the cost per usable row](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/choose-a-scraper.html#cost) using your own bills.

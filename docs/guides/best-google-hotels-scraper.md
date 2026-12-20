@@ -15,13 +15,43 @@ A low nightly rate is useful only when the dates, occupancy, currency and fees m
 
 [Try three fictional rows without a run](../read-results.html?demo=1#google-hotels-scraper) · [See the current terms and fields](../actors/google-hotels-scraper.md#in-short) · [Open Google Hotels on Apify](https://apify.com/om_kh/google-hotels-scraper)
 
-**Small test input**
+## Three real results from one public search
+
+**Which stay costs less after tax?** One night in Lisbon, February 9 to 10, 2027, two adults, USD. The December 20, 2026 UTC local test returned five properties. Here are three of those results with the names removed. For property B, the nightly figure was $75.19 and the stay total including taxes was $88.25. That is a $13.06 difference. Compare the total for the same stay, then check cancellation terms and any fees due at the property.
+
+These are recorded search results, not current offers. Prices and room availability can change.
+
+| Property | Guest rating | Nightly USD before tax | Stay total USD incl. tax |
+| --- | --- | --- | --- |
+| A | 4.6 | 130.50 | 146.59 |
+| B | 4.4 | 75.19 | 88.25 |
+| C | 4.3 | 13.86 | 23.24 |
+
+[Download these three rows as CSV](../examples/google-hotels-scraper-sample.csv) · [Check live pricing and run on Apify](https://apify.com/om_kh/google-hotels-scraper)
+
+**Cost of the example.** This search was run locally, with no Apify execution charge. At the December 20, 2026 base rate for a standard Apify search, five results would cost $0.007 including the $0.001 start fee. Two of the five are free under the half-run limit. The other three are $0.002 each. Detailed booking offers, discounts and later rates can change that estimate. Check the live pricing tab before running.
+
+**Reproduce the search**
+
+Replace both dates with a future stay before running. Use the same currency, occupancy and dates for each comparison.
 
 ```json
-{"locations":["Lisbon"],"adults":2,"currency":"USD","maxHotelsPerLocation":5,"flexibleDates":1,"includePrices":false}
+{
+  "locations": [
+    "Lisbon, Portugal"
+  ],
+  "adults": 2,
+  "currency": "USD",
+  "language": "en",
+  "country": "us",
+  "maxHotelsPerLocation": 5,
+  "checkInDate": "2027-02-09",
+  "checkOutDate": "2027-02-10",
+  "includePrices": false
+}
 ```
 
-1. Add your check-in and check-out dates in the form. Confirm the dates on the results and check the price shown on Apify before starting. The first 20 properties are included per run. A $0.001 start fee applies.
+1. Add your check-in and check-out dates in the form. Confirm the dates on the results and check the price shown on Apify before starting. Up to 20 properties are included, limited to half the results rounded down. A $0.001 start fee applies.
 2. Export full JSON and [open it in the local reader](../read-results.html#google-hotels-scraper). Choose **All key fields present** for rows with a property name, nightly rate and currency. Save that selection as CSV. A blank rate is unknown.
 3. Check **Missing or unconfirmed fields** and **Reported errors** separately. For a comparison of booking sites, turn on `includePrices` and review the different rate before running.
 
@@ -73,6 +103,11 @@ Run on 2026-10-17 with both tools, same evening.
 - **A one-off list of hotels:** any tool with a high success rate works.
 
 ## Does it work with n8n, Make or an AI agent?
+
+[Download the n8n workflow for Google Sheets](../workflows/n8n/google-hotels-prices-to-google-sheets.json) · [Inspect the JSON on GitHub](https://github.com/omarkhandji-commits/apify-actor-catalogue/blob/master/docs/workflows/n8n/google-hotels-prices-to-google-sheets.json)
+
+Import the file into n8n and leave scheduling off while you review it. Connect your own header credential inside n8n and choose a test sheet. Set your destination, occupancy and dates before running. Use the same currency for every stay. Recheck taxes and the final booking page. The template sets a $0.50 input limit for **each run**. Review current charges before starting. Never share credentials or include them in exported workflows.
+
 
 Yes, through the Apify API. It also works as an MCP tool: add `om_kh/google-hotels-scraper` at `https://mcp.apify.com`.
 

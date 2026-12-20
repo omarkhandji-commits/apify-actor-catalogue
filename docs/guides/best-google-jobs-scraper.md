@@ -15,13 +15,40 @@ If you are hiring in one city, start with a small search. In the October 17, 202
 
 [Try three fictional rows without a run](../read-results.html?demo=1#google-jobs-scraper) · [See the current terms and fields](../actors/google-jobs-scraper.md#in-short) · [Open Google Jobs on Apify](https://apify.com/om_kh/google-jobs-scraper)
 
-**Small test input**
+## Three real results from one public search
+
+**Can I actually apply?** A December 20, 2026 Apify run returned five distinct results for Data Engineer in New York. Each had a company, description and application URL. Only one destination was confirmed by matching the title. That does not guarantee applications are still open. Four salaries and four posting dates were available. Three rows had both.
+
+Below are three rows from that public search. Employer names, identifiers and tracking links are omitted. Salary values are as reported, not verified compensation.
+
+| Role | Location | Annual salary (USD) | Posted | Application link check |
+| --- | --- | --- | --- | --- |
+| Data Analytics Engineer | New York, NY | 150,000 to 225,000 | Not supplied | Access refused |
+| Data Engineering | New York, NY | 60,000 to 91,500 | 2026-12-15 | Page responded, vacancy unconfirmed |
+| Data Engineer | New York, NY | Not supplied | 2026-12-16 | Matching title found |
+
+[Download these three rows as CSV](../examples/google-jobs-scraper-sample.csv) · [Check live pricing and run on Apify](https://apify.com/om_kh/google-jobs-scraper)
+
+**Cost of the example.** The owner's five-row test recorded $0.00291 in platform usage and no separate result fee. That is not a buyer quote. The scheduled base rate changes on December 20, 2026 at 15:00 UTC from $4 to $8 per 1,000 billable jobs. The Free plan allows up to five free results, capped at half the run rounded down. Five results mean three billable jobs, or $0.012 before the change and $0.024 after it at the base rate. Paid plans have their own rates. Check the live pricing tab before running.
+
+**Reproduce the search**
 
 ```json
-{"queries":["data analyst"],"locations":["Chicago"],"strictLocation":true,"maxJobsPerSearch":5}
+{
+  "queries": [
+    "Data Engineer"
+  ],
+  "locations": [
+    "New York, NY"
+  ],
+  "country": "us",
+  "language": "en",
+  "maxJobsPerSearch": 5,
+  "maxTotalChargeUsd": 0.05
+}
 ```
 
-1. Paste this JSON into the Actor input and check the price on Apify before starting. The free plan includes the first five jobs per run. The $2.50 comparison below is a historical paid-plan figure.
+1. Paste this JSON into the Actor input and check the price on Apify before starting. The free allowance is subject to the half-run limit. The $2.50 comparison below is a historical paid-plan figure.
 2. Export full JSON and [open it in the local reader](../read-results.html#google-jobs-scraper). Choose **All key fields present** to keep rows with a job title, employer and application URL. Download that selection as CSV.
 3. Open each application link and check the location. The reader checks presence only. Use **Missing or unconfirmed fields** to review the rest and **Reported errors** for source failures.
 
@@ -67,6 +94,11 @@ Store figures read on 2026-10-17.
 - **Raw speed on a single page:** johnvc's scraper finished in 25 s, against our 64 s. We read more pages so that every job is in the place you asked for.
 
 ## Does it work with n8n, Make or an AI agent?
+
+[Download the n8n workflow for Google Sheets](../workflows/n8n/google-jobs-to-google-sheets.json) · [Inspect the JSON on GitHub](https://github.com/omarkhandji-commits/apify-actor-catalogue/blob/master/docs/workflows/n8n/google-jobs-to-google-sheets.json)
+
+Import the file into n8n and leave scheduling off while you review it. Connect your own header credential inside n8n and choose a test sheet. Set the job title, city and time zone. Keep only links that lead to the role you need. The example appends rows and can include repeats. The template sets a $0.50 input limit for **each run**. Review current charges before starting. Never share credentials or include them in exported workflows.
+
 
 Yes, through the Apify API. It also works as an MCP tool: add `om_kh/google-jobs-scraper` at `https://mcp.apify.com`.
 
