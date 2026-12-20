@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+[Try the free row reviewer](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/#google-jobs-scraper) · [Get the 102 review and field-mapping pairs](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/review/review-102.zip)
+
 **[Choose a Make or n8n template for any of 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/)** · [Download all 204 starter files](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/starters/all-102.zip)
 
 **Try a spreadsheet exercise** · [Hiring links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/google-jobs-sheets-duplicates.html) · [Offres en français](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/offres-emploi-google-sheets.html) · [Hotel quotes](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/hotel-price-comparison-google-sheets.html) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)

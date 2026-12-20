@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+[Try the free row reviewer](sheet-kit/#google-jobs-scraper) · [Get the 102 review and field-mapping pairs](workflows/review/review-102.zip)
+
 **[Choose a Make or n8n template for any of 102 Actors](workflows/)** · [Download all 204 starter files](workflows/starters/all-102.zip)
 
 **Try a spreadsheet exercise** · [Hiring links](guides/google-jobs-sheets-duplicates.md) · [Offres en français](guides/offres-emploi-google-sheets.md) · [Hotel quotes](guides/hotel-price-comparison-google-sheets.md) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)

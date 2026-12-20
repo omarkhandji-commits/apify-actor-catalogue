@@ -1,0 +1,242 @@
+{
+  "name": "YouTube Comments | Find conversations with follow-up replies",
+  "flow": [
+    {
+      "id": 1,
+      "module": "apify:runActorNew",
+      "version": 1,
+      "mapper": {
+        "actorId": "PTUDdBsz1KMo4v8s1",
+        "runSync": true,
+        "actor_search_type": "store",
+        "maxTotalChargeUsd": "0.50",
+        "inputBodyPTUDdBsz1KMo4v8s1": "{\n  \"videoUrls\": [\n    \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\"\n  ],\n  \"maxVideosPerChannel\": 3,\n  \"maxComments\": 3,\n  \"maxRepliesPerComment\": 3\n}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Review input and cost before running"
+        },
+        "restore": {
+          "expect": {
+            "actorId": {
+              "mode": "chose",
+              "label": "youtube-comments-scraper (om_kh/youtube-comments-scraper)"
+            },
+            "runSync": {
+              "mode": "chose"
+            },
+            "actor_search_type": {
+              "label": "Apify Store Actors"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "actor_search_type",
+            "type": "select",
+            "label": "Search Actors from",
+            "required": true,
+            "validate": {
+              "enum": [
+                "user",
+                "store"
+              ]
+            }
+          },
+          {
+            "name": "runSync",
+            "type": "boolean",
+            "label": "Run synchronously",
+            "required": true
+          },
+          {
+            "name": "actorId",
+            "type": "select",
+            "label": "Actor",
+            "required": true
+          },
+          {
+            "name": "inputBodyPTUDdBsz1KMo4v8s1",
+            "type": "text",
+            "label": "Input JSON",
+            "required": true
+          },
+          {
+            "name": "maxTotalChargeUsd",
+            "type": "number",
+            "label": "Maximum cost per run"
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 2,
+      "module": "apify:fetchDatasetItems",
+      "version": 1,
+      "mapper": {
+        "type": "clean",
+        "limit": "100",
+        "format": "json",
+        "datasetId": "{{1.defaultDatasetId}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Read up to 100 results"
+        },
+        "restore": {
+          "expect": {
+            "type": {
+              "mode": "chose",
+              "label": "Clean"
+            },
+            "format": {
+              "mode": "chose",
+              "label": "JSON"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "datasetId",
+            "type": "text",
+            "label": "Dataset ID",
+            "required": true
+          },
+          {
+            "name": "type",
+            "type": "select",
+            "label": "Data transformation",
+            "required": true,
+            "validate": {
+              "enum": [
+                "clean",
+                "simplified",
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "format",
+            "type": "select",
+            "label": "Format",
+            "required": true,
+            "validate": {
+              "enum": [
+                "json",
+                "csv",
+                "html",
+                "xml",
+                "rss",
+                "xlsx"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "type": "uinteger",
+            "label": "Limit",
+            "validate": {
+              "max": 100000,
+              "min": 1
+            }
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "variables": [
+          {
+            "name": "task",
+            "value": "Find conversations with follow-up replies"
+          },
+          {
+            "name": "field_text",
+            "value": "{{2.text}}"
+          },
+          {
+            "name": "field_likeCount",
+            "value": "{{2.likeCount}}"
+          },
+          {
+            "name": "field_published_at",
+            "value": "{{2.published_at}}"
+          },
+          {
+            "name": "field_url",
+            "value": "{{2.url}}"
+          },
+          {
+            "name": "match_on",
+            "value": "url"
+          },
+          {
+            "name": "comparison_fields",
+            "value": "url={{ifempty(2.url; \"CHECK\")}}"
+          },
+          {
+            "name": "next_step",
+            "value": "Compare comment text, likes and reply counts. A reply count is not a complete export of reply text."
+          },
+          {
+            "name": "review_csv",
+            "value": "https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/#youtube-comments-scraper"
+          }
+        ],
+        "scope": "roundtrip"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Review YouTube Comments fields"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "designer": {
+      "orphans": []
+    },
+    "scenario": {
+      "dlq": false,
+      "slots": null,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false,
+      "freshVariables": false,
+      "autoCommitTriggerLast": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Compare a user's posts and comments — Reddit User",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "connections": {
+    "Test locally": {
+      "main": [
+        [
+          {
+            "node": "Four example rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Four example rows": {
+      "main": [
+        [
+          {
+            "node": "Review Reddit User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Test locally",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "e0045347-2024-5314-99ce-2c74557b3008",
+      "parameters": {}
+    },
+    {
+      "name": "Four example rows",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "id": "08c424b5-9ed2-5f34-93e9-74766d7051a8",
+      "parameters": {
+        "jsCode": "return [{\"kind\": \"post\", \"text\": \"I need a shared calendar.\", \"score\": \"6\", \"url\": \"https://example.org/sample\"}, {\"kind\": \"post\", \"text\": \"This calendar works offline.\", \"score\": \"17\", \"url\": \"https://example.org/sample-2\"}, {\"kind\": \"post\", \"text\": \"How can I share reminders?\", \"score\": \"3\", \"url\": \"https://example.org/sample-3\"}, {\"kind\": \"post\", \"text\": \"I need a shared calendar.\", \"score\": \"6\", \"url\": \"https://example.org/sample\"}].map(json => ({json}));"
+      }
+    },
+    {
+      "name": "Review Reddit User",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        0
+      ],
+      "id": "763d6b01-1cd8-598e-9fc2-73c2f7f0c18f",
+      "parameters": {
+        "jsCode": "// Runs locally. Never fetch, change, drop or merge source records.\nfunction assess(rows, profile) {\n  const seen = new Map(), exact = new Map();\n  const trim = x => String(x ?? '').trim();\n  const numeric = x => trim(x) && /^[-+]?\\d+(\\.\\d+)?$/.test(trim(x)) ? Number(x) : NaN;\n  const web = x => /^https?:\\/\\/[^\\s/?#]+\\.[^\\s/?#]+(?:[/?#]|$)/i.test(trim(x));\n  const truth = x => ['true','yes','1'].includes(trim(x).toLowerCase());\n  return rows.map((r, i) => {\n    const keys = profile.key.map(k => trim(r[k]));\n    const key = JSON.stringify(keys);\n    const signature = JSON.stringify(Object.keys(r).sort().map(k => [k,r[k]]));\n    const result = (group, why, action, other = '') => ({group, why, action, other, row:i+1});\n    const missing = profile.key.filter(k => !trim(r[k]));\n    if (missing.length) {\n      if (profile.kind==='job' && missing.some(k=>/url$/i.test(k)))\n        return result('Check','No link to the vacancy.','Find the original job posting before sharing it.');\n      return result('Check','Missing comparison field: '+missing.join(', '),'Confirm the source before matching.');\n    }\n    if (exact.has(signature)) return result('Repeat','Identical to row '+exact.get(signature),'Skip this copy when counting.',exact.get(signature));\n    exact.set(signature,i+1);\n    if (seen.has(key)) {\n      const first = seen.get(key);\n      const diff = [...new Set([...Object.keys(rows[first-1]),...Object.keys(r)])]\n        .filter(k => JSON.stringify(rows[first-1][k])!==JSON.stringify(r[k]));\n      return result('Compare','Same key, different '+diff.slice(0,4).join(', '),'Compare with row '+first+' before merging.',first);\n    }\n    seen.set(key,i+1);\n    const check = (reason,advice) => result('Check',reason,advice);\n    const focus = (reason,advice) => result('Priority',reason,advice);\n    if (trim(r.error) || ['failed','error','blocked','unavailable'].includes(trim(r.status).toLowerCase()))\n      return check('Source reported an error or unavailable result.','Read the original status. Exclude from totals until verified.');\n    const has = k => profile.cols.includes(k);\n    if (has('applyUrl') || has('jobUrl') || profile.kind==='job') {\n      const field = ['applyUrl','jobUrl','source_url','url'].find(has);\n      if (!field || !web(r[field]) || !trim(r.title)) return check('Missing job title or usable link.','Look up the original vacancy.');\n      if (/closed|removed|expired/i.test(trim(r.change_type))) return check('This role may have closed.','Check the closing date before applying.');\n      return result('Ready','Job title and web link present.','Open the vacancy and confirm it is still accepting applications.');\n    }\n    if (has('pricePerNight')) {\n      if (!(numeric(r.pricePerNight)>0) || !/^[A-Z]{3}$/i.test(trim(r.currency))) return check('No usable nightly rate or currency.','Recheck the quote. Never treat a blank price as zero.');\n      return result('Ready','Nightly rate and currency present.','Match dates, guests, taxes and refund terms before comparing.');\n    }\n    if (has('price_verified') && !truth(r.price_verified)) return check('Unconfirmed price.','Check the product page and selected variant.');\n    if (has('answered') && ['false','no','0'].includes(trim(r.answered).toLowerCase()))\n      return focus('Unanswered question.','Verify facts and draft a response.');\n    if (has('transcript_text') && !trim(r.transcript_text)) return check('No transcript text.','Check the source language and caption availability.');\n    if (has('statusCode') && !(numeric(r.statusCode)>=200 && numeric(r.statusCode)<300)) return check('Capture status outside 2xx.','Verify the original page and screenshot.');\n    if (has('reviewRiskScore') && numeric(r.reviewRiskScore)>0) return focus('Review risk indicators present.','Check the reasons manually. This is not proof of fraud.');\n    if (profile.kind==='review') {\n      const field=['rating','starRating','stars','score'].find(has);\n      if (field && !Number.isFinite(numeric(r[field]))) return check('Missing or nonnumeric rating.','Read the written feedback separately.');\n      if (field && numeric(r[field])>0 && numeric(r[field])<=2) return focus('Rating of two or less.','Read the feedback and check the complaint before responding.');\n    }\n    if (has('averageInterest') && numeric(r.latestInterest)>numeric(r.averageInterest))\n      return focus('Latest interest above this period’s average.','Compare the same region and date range. This is relative interest.');\n    if (has('email') && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(trim(r.email))) return check('No usable email format.','Check the published contact and permission to use it.');\n    const amount=['price','priceLow','price_min_usd','soldPrice','exact_price','sale_price','list_price','unformattedPrice'].find(has);\n    if (amount && !(numeric(r[amount])>0)) return check('Price needs confirmation.','Verify the amount, unit and currency at the source.');\n    const badLink = profile.key.find(k=>/url$/i.test(k)&&!web(r[k]));\n    if (badLink) return check('Unexpected link format in '+badLink+'.','Confirm the source URL.');\n    return result('Ready','Comparison fields present.',profile.note);\n  });\n}\n\nconst profile = {\"cols\": [\"kind\", \"text\", \"score\", \"url\"], \"key\": [\"url\"], \"note\": \"Check kind for the record type. Use title and url for link posts with no written body. A comment can have text without a headline.\", \"kind\": \"general\"};\nconst source = $input.all();\nconst decisions = assess(source.map(item => item.json),profile);\nreturn decisions.map((review,i)=>({json:{review,original:source[i].json},pairedItem:{item:i}}));"
+      }
+    },
+    {
+      "name": "Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -120,
+        -455
+      ],
+      "id": "a4186ca3-354c-5352-a162-8acaac0c0990",
+      "parameters": {
+        "content": "## Compare a user's posts and comments\nCheck kind for the record type. Use title and url for link posts with no written body. A comment can have text without a headline.\n1. Run manually to test four fictional rows, including a repeated row. This workflow makes no external requests.\n2. Inspect review.group, review.why and review.action. Original fields are kept under original. Compare matches only within this batch. Missing fields or a shared key are not proof of a bad result.\n3. For real rows, copy the review node into the matching manual starter after Fetch results from Apify. Review input, cost and credentials first. Alternatively, feed it existing dataset rows, one item per record.\nMatch on url.\nhttps://omarkhandji-commits.github.io/apify-actor-catalogue/actors/reddit-user-scraper.html",
+        "width": 720,
+        "height": 405
+      }
+    }
+  ],
+  "pinData": {}
+}

@@ -1,0 +1,250 @@
+{
+  "name": "Reviews Cleaner Deduplicator | Review complaints before deduplicating feedback",
+  "flow": [
+    {
+      "id": 1,
+      "module": "apify:runActorNew",
+      "version": 1,
+      "mapper": {
+        "actorId": "hqTNbl9XkI2mckhGb",
+        "runSync": true,
+        "actor_search_type": "store",
+        "maxTotalChargeUsd": "0.50",
+        "inputBodyhqTNbl9XkI2mckhGb": "{\n  \"currentReviews\": [\n    {\n      \"reviewId\": \"r1\",\n      \"rating\": 2,\n      \"text\": \"Package arrived late and damaged.\",\n      \"author\": \"Sam\"\n    }\n  ]\n}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Review input and cost before running"
+        },
+        "restore": {
+          "expect": {
+            "actorId": {
+              "mode": "chose",
+              "label": "reviews-cleaner-deduplicator (om_kh/reviews-cleaner-deduplicator)"
+            },
+            "runSync": {
+              "mode": "chose"
+            },
+            "actor_search_type": {
+              "label": "Apify Store Actors"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "actor_search_type",
+            "type": "select",
+            "label": "Search Actors from",
+            "required": true,
+            "validate": {
+              "enum": [
+                "user",
+                "store"
+              ]
+            }
+          },
+          {
+            "name": "runSync",
+            "type": "boolean",
+            "label": "Run synchronously",
+            "required": true
+          },
+          {
+            "name": "actorId",
+            "type": "select",
+            "label": "Actor",
+            "required": true
+          },
+          {
+            "name": "inputBodyhqTNbl9XkI2mckhGb",
+            "type": "text",
+            "label": "Input JSON",
+            "required": true
+          },
+          {
+            "name": "maxTotalChargeUsd",
+            "type": "number",
+            "label": "Maximum cost per run"
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 2,
+      "module": "apify:fetchDatasetItems",
+      "version": 1,
+      "mapper": {
+        "type": "clean",
+        "limit": "100",
+        "format": "json",
+        "datasetId": "{{1.defaultDatasetId}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Read up to 100 results"
+        },
+        "restore": {
+          "expect": {
+            "type": {
+              "mode": "chose",
+              "label": "Clean"
+            },
+            "format": {
+              "mode": "chose",
+              "label": "JSON"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "__IMTCONN__",
+            "type": "account:apify2,apify",
+            "label": "Connection",
+            "required": true
+          }
+        ],
+        "expect": [
+          {
+            "name": "datasetId",
+            "type": "text",
+            "label": "Dataset ID",
+            "required": true
+          },
+          {
+            "name": "type",
+            "type": "select",
+            "label": "Data transformation",
+            "required": true,
+            "validate": {
+              "enum": [
+                "clean",
+                "simplified",
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "format",
+            "type": "select",
+            "label": "Format",
+            "required": true,
+            "validate": {
+              "enum": [
+                "json",
+                "csv",
+                "html",
+                "xml",
+                "rss",
+                "xlsx"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "type": "uinteger",
+            "label": "Limit",
+            "validate": {
+              "max": 100000,
+              "min": 1
+            }
+          }
+        ]
+      },
+      "parameters": {}
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "variables": [
+          {
+            "name": "task",
+            "value": "Review complaints before deduplicating feedback"
+          },
+          {
+            "name": "field_rating",
+            "value": "{{2.rating}}"
+          },
+          {
+            "name": "field_text",
+            "value": "{{2.text}}"
+          },
+          {
+            "name": "field_topic",
+            "value": "{{2.topic}}"
+          },
+          {
+            "name": "field_reviewRiskScore",
+            "value": "{{2.reviewRiskScore}}"
+          },
+          {
+            "name": "field_reviewRiskReasons",
+            "value": "{{2.reviewRiskReasons}}"
+          },
+          {
+            "name": "field_record_id",
+            "value": "{{2.record_id}}"
+          },
+          {
+            "name": "match_on",
+            "value": "record_id"
+          },
+          {
+            "name": "comparison_fields",
+            "value": "record_id={{ifempty(2.record_id; \"CHECK\")}}"
+          },
+          {
+            "name": "next_step",
+            "value": "Compare text, topic and rating. Similar wording alone does not prove two reviews describe the same transaction."
+          },
+          {
+            "name": "review_csv",
+            "value": "https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/#reviews-cleaner-deduplicator"
+          }
+        ],
+        "scope": "roundtrip"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Review Reviews Cleaner Deduplicator fields"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "designer": {
+      "orphans": []
+    },
+    "scenario": {
+      "dlq": false,
+      "slots": null,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false,
+      "freshVariables": false,
+      "autoCommitTriggerLast": true
+    }
+  }
+}

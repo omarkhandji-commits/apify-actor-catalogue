@@ -49,6 +49,12 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <h1>{{ page.title | escape }}</h1>
 <p>{{ page.description | escape }}</p>
 <div class="actions">{% if site.data.copy_inputs contains slug %}<a href="../guides/copy-inputs.html#{{ slug }}">Copy example input</a>{% endif %}<a class="run" href="https://apify.com/om_kh/{{ slug }}">Open on Apify ↗</a><a href="#in-short">Pricing &amp; inputs</a><a href="../read-results.html#{{ slug }}">Read my export</a></div>
+<div class="actions" style="margin:12px 0">
+<a href="../sheet-kit/#{{ slug }}"><b>Preview the review with sample rows →</b></a>
+<a href="../workflows/review/n8n/{{ slug }}.json" download>n8n row review ↓</a>
+<a href="../workflows/review/make/{{ slug }}.json" download>Make field mapping ↓</a>
+</div>
+<small>Review matching rows and missing keys locally, or try the n8n example without an API key. Make maps fields from a live run and can use credits per item.</small>
 <div class="actions" id="automation">
 <a class="run" href="../workflows/starters/make/{{ slug }}.json" download>Make ↓</a>
 <a class="run" href="../workflows/starters/n8n/{{ slug }}.json" download>n8n ↓</a>
