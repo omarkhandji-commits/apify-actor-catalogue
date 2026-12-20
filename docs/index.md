@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+**[Choose a Make or n8n template for any of 102 Actors](workflows/)** · [Download all 204 starter files](workflows/starters/all-102.zip)
+
 **Try a spreadsheet exercise** · [Hiring links](guides/google-jobs-sheets-duplicates.md) · [Offres en français](guides/offres-emploi-google-sheets.md) · [Hotel quotes](guides/hotel-price-comparison-google-sheets.md) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)
 
 **[Check duplicate rows in your CSV](sheet-kit/)** · Download [102 free spreadsheet templates](sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.

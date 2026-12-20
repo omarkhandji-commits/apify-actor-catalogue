@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+**[Choose a Make or n8n template for any of 102 Actors](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/)** · [Download all 204 starter files](https://omarkhandji-commits.github.io/apify-actor-catalogue/workflows/starters/all-102.zip)
+
 **Try a spreadsheet exercise** · [Hiring links](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/google-jobs-sheets-duplicates.html) · [Offres en français](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/offres-emploi-google-sheets.html) · [Hotel quotes](https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/hotel-price-comparison-google-sheets.html) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)
 
 **[Check duplicate rows in your CSV](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/)** · Download [102 free spreadsheet templates](https://omarkhandji-commits.github.io/apify-actor-catalogue/sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.

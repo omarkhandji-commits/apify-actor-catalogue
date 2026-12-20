@@ -49,6 +49,12 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <h1>{{ page.title | escape }}</h1>
 <p>{{ page.description | escape }}</p>
 <div class="actions">{% if site.data.copy_inputs contains slug %}<a href="../guides/copy-inputs.html#{{ slug }}">Copy example input</a>{% endif %}<a class="run" href="https://apify.com/om_kh/{{ slug }}">Open on Apify ↗</a><a href="#in-short">Pricing &amp; inputs</a><a href="../read-results.html#{{ slug }}">Read my export</a></div>
+<div class="actions" id="automation">
+<a class="run" href="../workflows/starters/make/{{ slug }}.json" download>Make ↓</a>
+<a class="run" href="../workflows/starters/n8n/{{ slug }}.json" download>n8n ↓</a>
+<a href="../workflows/">How to import</a>
+</div>
+<small>Free downloads for this Actor. Check the example input and price before running. Live runs may cost money.</small>
 </section>
 <section class="preview">
 <h2>{{ sample.q | escape }}</h2>

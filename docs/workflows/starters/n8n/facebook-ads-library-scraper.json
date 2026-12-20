@@ -1,0 +1,71 @@
+{
+  "name": "Run facebook-ads-library-scraper manually with Apify",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "connections": {
+    "Start manually": {
+      "main": [
+        [
+          {
+            "node": "Fetch results from Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Start manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "69424cc4-85c0-5a24-ac7e-05926cd152c3",
+      "parameters": {}
+    },
+    {
+      "name": "Fetch results from Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        340,
+        0
+      ],
+      "id": "33474baf-436a-5498-85cb-d4710f47c5c8",
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/om_kh~facebook-ads-library-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.50",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"pageNames\": [\n    \"Nike\"\n  ]\n}",
+        "options": {
+          "timeout": 300000
+        }
+      }
+    },
+    {
+      "name": "Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -120,
+        -455
+      ],
+      "id": "a4186ca3-354c-5352-a162-8acaac0c0990",
+      "parameters": {
+        "content": "## Run facebook-ads-library-scraper manually\n1. In the HTTP node, select a Header Auth credential. Set name to Authorization and value to Bearer followed by a space and your Apify token. Never paste your token in the URL or workflow JSON.\n2. Replace the example JSON with authorized inputs. Review the current price at https://apify.com/om_kh/facebook-ads-library-scraper before starting. A run can cost money. The URL requests a USD 0.50 limit for one call. The limit can reduce or prevent results.\n3. Execute manually and inspect the output items. No matches can mean no rows. If the call times out, check Apify before retrying. No scheduling or storage is included. Add your own destination if needed.",
+        "width": 720,
+        "height": 405
+      }
+    }
+  ],
+  "pinData": {}
+}
