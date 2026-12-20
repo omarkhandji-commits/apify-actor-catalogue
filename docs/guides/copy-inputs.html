@@ -1,0 +1,109 @@
+---
+layout: null
+title: "Eight Apify JSON input examples for reviews, jobs, captions and shopping"
+description: "Copy example inputs for YouTube, Google Maps, Google Trends, LinkedIn, TikTok, AliExpress, Amazon and Zillow. Preview result fields before running an Actor."
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f5;color:#133141;font:17px/1.55 system-ui,sans-serif}main{max-width:990px;margin:auto;padding:24px 16px 55px}nav,.actions,.jump{display:flex;gap:12px;align-items:center;flex-wrap:wrap}nav{justify-content:space-between}a{color:#076454;text-underline-offset:3px}h1,h2{line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(34px,5vw,52px);margin:32px 0 16px;max-width:21ch}h2{margin:6px 0 12px;font-size:28px}header p{max-width:75ch}.jump a,button,.go{border-radius:9px;padding:9px 14px;background:white;border:1px solid #bbd3ca;font-weight:650;font-size:.92rem;text-decoration:none}button{cursor:pointer;color:#075647}a:hover,button:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid #cf640e;outline-offset:3px}
+article{padding:clamp(16px,3vw,30px);background:white;margin:24px 0;border:1px solid #cfded9;border-radius:18px;scroll-margin-top:12px}article:target{border-color:#077565}.grid{display:grid;gap:16px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}pre{margin:0;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;background:#103344;color:#e3fff3;font:14px/1.55 monospace;border-radius:12px}.tag{font-size:13px;font-weight:750;letter-spacing:.06em;color:#076454;text-transform:uppercase}aside{background:#eff6f4;border-radius:12px;padding:18px;overflow-wrap:anywhere}dl{margin:8px 0 0}dt{color:#49616a;font-size:14px}dd{margin:0 0 7px;font-weight:600}.actions{margin-top:15px}.go{color:white;background:#076454}small{display:block;margin-top:14px;color:#415965}@media(max-width:670px){.grid{grid-template-columns:1fr}}
+</style></head><body><main id="top"><nav><a href="../index.html">← Actor catalogue</a><a href="../read-results.html">Read an export</a></nav>
+<header><h1>Start with a question. Copy the input.</h1><p>Pick a task, copy its JSON and open the Actor on Apify. Switch Input to JSON and replace the example with data you have permission to use.</p>
+<p><strong>Nothing runs here.</strong> Check the current price, any supplier fees and spending limits on Apify before you start. Source availability and the number of results can vary.</p></header><div class="jump"><a href="#youtube-transcript-api">YouTube captions</a><a href="#google-maps-reviews-scraper">Google Maps reviews</a><a href="#google-trends-scraper">Google Trends</a><a href="#linkedin-jobs-scraper">LinkedIn jobs</a><a href="#tiktok-profile-scraper">TikTok profiles</a><a href="#aliexpress-search-scraper">AliExpress</a><a href="#amazon-product-search-scraper">Amazon search</a><a href="#zillow-listings-scraper">Zillow listings</a></div><article id="youtube-transcript-api"><div class="tag">YouTube captions</div><h2>Export subtitles from a captioned video</h2><p>Replace the video link. Check that captions are public. Select SRT for subtitles, WebVTT for web players or chunks for search. Missing captions can leave you without a transcript.</p>
+<div class="grid"><pre>{
+  &quot;videos&quot;: [
+    &quot;https://www.youtube.com/watch?v=aircAruvnKk&quot;
+  ],
+  &quot;outputFormats&quot;: [
+    &quot;srt&quot;,
+    &quot;vtt&quot;,
+    &quot;chunks&quot;
+  ],
+  &quot;includeSegments&quot;: true
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Studio tour</dd><dt>Language</dt><dd>en</dd><dt>Word Count</dt><dd>7</dd><dt>Caption text</dt><dd>Today we explore a small design studio.</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/youtube-transcript-api">Open YouTube captions on Apify ↗</a><a href="../actors/youtube-transcript-api.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.94 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="google-maps-reviews-scraper"><div class="tag">Google Maps reviews</div><h2>Read five reviews for one location</h2><p>Paste a public place link you are allowed to use. Check both stars and review text. A rating can have no written comment.</p>
+<div class="grid"><pre>{
+  &quot;placeUrls&quot;: [
+    &quot;https://www.google.com/maps/place/?q=place_id:ChIJN1t_tDeuEmsRUsoyG83frY4&quot;
+  ],
+  &quot;maxReviewsPerPlace&quot;: 5,
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Stars</dt><dd>5</dd><dt>Text</dt><dd>Easy wheelchair access.</dd><dt>Published</dt><dd>2026-12-04T09:00:00Z</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/google-maps-reviews-scraper">Open Google Maps reviews on Apify ↗</a><a href="../actors/google-maps-reviews-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.67 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="google-trends-scraper"><div class="tag">Google Trends</div><h2>Compare interest in two search terms</h2><p>Replace the two phrases. Keep the same 90-day period when comparing them. An unavailable series is different from a score of zero.</p>
+<div class="grid"><pre>{
+  &quot;searchTerms&quot;: [
+    &quot;chatgpt&quot;,
+    &quot;claude ai&quot;
+  ],
+  &quot;timeRange&quot;: &quot;past_90_days&quot;,
+  &quot;compare&quot;: true,
+  &quot;includeRegions&quot;: true
+}</pre><aside><b>Illustrative result</b><dl><dt>Keyword</dt><dd>desk lamp</dd><dt>Status</dt><dd>ok</dd><dt>Average interest</dt><dd>62</dd><dt>Latest</dt><dd>73</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/google-trends-scraper">Open Google Trends on Apify ↗</a><a href="../actors/google-trends-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.41 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="linkedin-jobs-scraper"><div class="tag">LinkedIn jobs</div><h2>Find five data engineering roles</h2><p>Change the role and location. Follow each source link to check availability. A salary can be missing when the employer omits it.</p>
+<div class="grid"><pre>{
+  &quot;keywords&quot;: [
+    &quot;data engineer&quot;
+  ],
+  &quot;location&quot;: &quot;United States&quot;,
+  &quot;maxJobsPerSearch&quot;: 5,
+  &quot;includeDetails&quot;: true,
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Product designer</dd><dt>Company</dt><dd>Harbor Studio</dd><dt>Job</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/linkedin-jobs-scraper">Open LinkedIn jobs on Apify ↗</a><a href="../actors/linkedin-jobs-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.68 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="tiktok-profile-scraper"><div class="tag">TikTok profiles</div><h2>Review public posts from one profile</h2><p>Change the public handle. Compare posts with similar publication dates. A single profile can return many videos. Check result limits first.</p>
+<div class="grid"><pre>{
+  &quot;profiles&quot;: [
+    &quot;nike&quot;
+  ],
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Open source</dt><dd>example.org/sample</dd><dt>Views</dt><dd>24800</dd><dt>Comments</dt><dd>118</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/tiktok-profile-scraper">Open TikTok profiles on Apify ↗</a><a href="../actors/tiktok-profile-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.62 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="aliexpress-search-scraper"><div class="tag">AliExpress</div><h2>Shortlist five product offers</h2><p>Edit the product name and check the destination before comparing prices. Shipping, tax and product variants can change the final cost.</p>
+<div class="grid"><pre>{
+  &quot;searchTerms&quot;: [
+    &quot;phone case&quot;
+  ],
+  &quot;maxProductsPerSearch&quot;: 5,
+  &quot;includeSponsored&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Bike bell</dd><dt>Price (USD)</dt><dd>8.5</dd><dt>Sold</dt><dd>185</dd><dt>Open source</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/aliexpress-search-scraper">Open AliExpress on Apify ↗</a><a href="../actors/aliexpress-search-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.28 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="amazon-product-search-scraper"><div class="tag">Amazon search</div><h2>Compare listings for a standing desk</h2><p>Paste an Amazon search URL. Compare the same ASIN over two checks to assess price changes. One search URL may return many billable products.</p>
+<div class="grid"><pre>{
+  &quot;searchUrls&quot;: [
+    &quot;https://www.amazon.com/s?k=standing+desk&quot;
+  ],
+  &quot;includePriceChanges&quot;: true,
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Title</dt><dd>Travel mug</dd><dt>ASIN</dt><dd>B00DEMO002</dd><dt>Reviews count</dt><dd>48</dd><dt>Open source</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/amazon-product-search-scraper">Open Amazon search on Apify ↗</a><a href="../actors/amazon-product-search-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.57 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article>
+<article id="zillow-listings-scraper"><div class="tag">Zillow listings</div><h2>Compare homes in one map area</h2><p>Replace the link with a filtered search copied from Zillow. Check the map area and result limits before you run. A first snapshot alone cannot establish a price drop.</p>
+<div class="grid"><pre>{
+  &quot;searchUrls&quot;: [
+    &quot;https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-98.0%2C%22east%22%3A-97.5%2C%22south%22%3A30.1%2C%22north%22%3A30.5%7D%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%7D%2C%22isListVisible%22%3Atrue%7D&quot;
+  ],
+  &quot;monitorEnabled&quot;: false
+}</pre><aside><b>Illustrative result</b><dl><dt>Name</dt><dd>12 Example Lane</dd><dt>Unformatted price</dt><dd>325000</dd><dt>Beds</dt><dd>3</dd><dt>Source url</dt><dd>example.org/sample</dd></dl><small>Fictional values, independent of the example input.</small></aside></div>
+<div class="actions"><button type="button" hidden>Copy JSON</button><a class="go" href="https://apify.com/om_kh/zillow-listings-scraper">Open Zillow listings on Apify ↗</a><a href="../actors/zillow-listings-scraper.html">Read the guide</a><a href="#top">All tasks ↑</a></div>
+<small>Input checked against version 0.1.62 on 20 December 2026. No live results or costs verified here.</small><span aria-live="polite"></span></article><small>Anonymous totals count visits and clicks to Apify. <a href="../measurement.html">How counting works</a></small></main>
+<script>
+for (const article of document.querySelectorAll('article')) {
+ const button=article.querySelector('button'), status=article.querySelector('span'), box=article.querySelector('pre');
+ button.hidden=false;
+ button.onclick=async()=>{
+  try{await navigator.clipboard.writeText(box.textContent);status.textContent='Copied. Paste into the JSON input on Apify.'}
+  catch{const range=document.createRange();range.selectNodeContents(box);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Example selected. Use Copy on your device.'}
+ }
+}
+</script>
+<script defer src="../events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script></body></html>

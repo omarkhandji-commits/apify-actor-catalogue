@@ -1,5 +1,7 @@
 # om_kh Apify Actor Catalogue
 
+**[Copy a ready-to-edit JSON example](guides/copy-inputs.html)** · Preview eight tasks, from YouTube subtitles and Google Maps reviews to job searches and product comparisons.
+
 **[Prepare your own records](prepare-batch.html)** · 35 supported JSON inputs. Check missing fields and conflicting IDs locally. No automatic run.
 
 **Real samples and n8n templates** · [Job salaries and application links](guides/best-google-jobs-scraper.html) · [Hotel totals including tax](guides/best-google-hotels-scraper.html). Download three anonymized rows in each guide before connecting Google Sheets.
