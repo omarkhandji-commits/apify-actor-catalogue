@@ -71,7 +71,7 @@ No. A website may be missing from the listing. Verify before using the directory
 |---|---|
 | **You give** | A search and a place, such as `dentist` in `Montreal` |
 | **We do** | Search Google Maps and read each business, and compare with your last run |
-| **You get** | One row per place: name, category, rating, review count, address, phone, website, opening status, coordinates, place ID and link, plus every field the supplier returns (`source_data`) |
+| **You get** | Up to 180 places per run with `maxPlaces` (default 10, about 60 per search query, 3 queries). One row per place: name, category, rating, review count, address, phone, website, opening status, coordinates, place ID and link, plus every field the supplier returns (`source_data`) |
 | **It costs** | $0.92 per 1,000 places + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `kaix/google-maps-places-scraper` that this robot runs for you, at its own price (about $0.08 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key or sign in to Google |
 | **What others don't do** | Monitor mode tells you whether a business is still open or has closed or reopened, how its rating is trending, and when its hours or review pace change, instead of a plain list of places. |
@@ -82,6 +82,7 @@ No. A website may be missing from the listing. Verify before using the directory
 |---|---|---|
 | `placeUrls` | array | Google Maps URLs for the business(es) or competitors to track. |
 | `searchQueries` | array | Alternative to placeUrls: search terms, e.g. "coffee shop" combined with a location. |
+| `maxPlaces` | integer | Total places for all search queries together. Default 10, up to 180. |
 | `locationQuery` | string | City/region to search in, e.g. "Montreal, Canada". |
 | `currentPlaces` | array | Bring your own place records (e.g. from a prior Google Maps scraper run) instead of fetching them. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
