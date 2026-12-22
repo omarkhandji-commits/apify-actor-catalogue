@@ -18,7 +18,7 @@ Video transcript API for LLMs and RAG: YouTube videos or whole channels to JSON 
 | **You give** | YouTube video links or IDs, channels or playlist links (up to 5,000 videos per run), as a batch run, a live HTTP call or an AI agent tool |
 | **We do** | Read YouTube's own captions, human-written first, in the language you choose |
 | **You get** | JSON per video: the full text and timestamped segments, ready for summaries, search or AI |
-| **It costs** | $2.50 per 1,000 transcripts: 100 videos = **$0.25**, + $0.001 per run. Videos without captions are never charged; the first result of every run is free |
+| **It costs** | $2.50 per 1,000 transcripts: 100 videos = **$0.25**, + $0.001 per run. Videos without captions are never charged; up to the first 1 result of every run is free, never more than half of the run |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
 | **What others don't do** | Splits the transcript by the video's own chapters (chapter_title, start, end, text per chapter), so you can summarise or embed one section at a time. Also timestamped segments and RAG chunks; failed videos never charged. |
 

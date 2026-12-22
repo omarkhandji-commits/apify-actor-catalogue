@@ -1,13 +1,13 @@
 ---
 title: "Quora Search Scraper - Questions, Answers, Views by Keyword"
-description: "Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $2.50/1K questions and answers, $0.50/1K from 16 Dec."
+description: "Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $0.50/1K questions and answers."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Quora Search Scraper - Questions, Answers, Views by Keyword
 
-Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $2.50/1K questions and answers, $0.50/1K from 16 Dec.
+Quora search scraper: question, URL, answer text, author, views and date by keyword, or only the unanswered questions, most followed first. JSON, CSV, Excel or API. No login. For audience research, content ideas and SEO. $0.50/1K questions and answers.
 
 **Run it on Apify:** [https://apify.com/om_kh/quora-scraper](https://apify.com/om_kh/quora-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Quora search scraper: question, URL, answer text, author, views and date by keyw
 | **You give** | Keywords |
 | **We do** | Search Quora for questions and answers |
 | **You get** | One row per question or answer: title, text, author, views, shares, comments, date and link, plus every field the supplier returns (`source_data`). **Added by us:** a questions mode that flags questions nobody has answered yet (`unanswered`) and puts them first, most followed first |
-| **It costs** | $2.50 per 1,000 questions and answers today, $0.50 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.18 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/quora-scraper` that this robot runs for you, at its own price (about $0.80 per 1,000 results + $0.005 per run start). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.50 per 1,000 questions and answers + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `blackfalcondata/quora-scraper` that this robot runs for you, at its own price (about $0.80 per 1,000 results + $0.005 per run start). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Quora or post answers |
 
 ## Input fields

@@ -1,13 +1,13 @@
 ---
 title: "Indeed Jobs Scraper API - Descriptions, Post Dates"
-description: "Indeed jobs scraper API: listings for any title or location with full description and post date, plus salary as numbers (min, max, currency, period), remote / hybrid / on-site, contract type and skills. JSON, CSV, Excel or API. No login. $0.30/1K jobs, $0.25/1K from 16 Dec."
+description: "Indeed jobs scraper API: listings for any title or location with full description and post date, plus salary as numbers (min, max, currency, period), remote / hybrid / on-site, contract type and skills. JSON, CSV, Excel or API. No login. $0.25/1K jobs."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Indeed Jobs Scraper API - Descriptions, Post Dates
 
-Indeed jobs scraper API: listings for any title or location with full description and post date, plus salary as numbers (min, max, currency, period), remote / hybrid / on-site, contract type and skills. JSON, CSV, Excel or API. No login. $0.30/1K jobs, $0.25/1K from 16 Dec.
+Indeed jobs scraper API: listings for any title or location with full description and post date, plus salary as numbers (min, max, currency, period), remote / hybrid / on-site, contract type and skills. JSON, CSV, Excel or API. No login. $0.25/1K jobs.
 
 **Run it on Apify:** [https://apify.com/om_kh/indeed-jobs-scraper](https://apify.com/om_kh/indeed-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Indeed jobs scraper API: listings for any title or location with full descriptio
 | **You give** | A job title or keyword and a location |
 | **We do** | Search Indeed and read each listing |
 | **You get** | One row per job: title, full description, posting date, urgent-hire and high-volume flags, and the link, plus every field the supplier returns (`source_data`). **Added by us:** salary as numbers (min, max, currency, period, per-year equivalent), remote / hybrid / on-site, contract type and the skills named in the description |
-| **It costs** | **$0.30 per 1,000 jobs today, $0.25 per 1,000 from 16 December 2026** + $0.001 per run. Optional scheduled monitoring: +$0.05 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `valig/indeed-jobs-scraper` that this robot runs for you, at its own price (about $0.10 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$0.25 per 1,000 jobs** + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `valig/indeed-jobs-scraper` that this robot runs for you, at its own price (about $0.10 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Indeed or apply to jobs |
 
 ## Input fields

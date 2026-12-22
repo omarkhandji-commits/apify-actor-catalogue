@@ -22,12 +22,6 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
 | **What others don't do** | Prefers human-written captions over auto-generated ones, can ask YouTube for a machine translation, returns SRT/VTT and RAG chunks, and never charges videos without captions. |
 
-## One run for several videos
-
-Paste several links into `videos` in a single run. For example, try `{"videos":["aircAruvnKk","dQw4w9WgXcQ"],"maxTotalChargeUsd":0.002}`. At the base rate on a paid plan, this budget covers one transcript. If the first video has no captions, the next can still be tried. On a discounted plan, your own rate applies.
-
-Use one link per video. A watch link and a short link to the same video produce at most one row. Missing captions cost $0. Check the number of rows in the dataset before retrying. If `RUN_SUMMARY.json` shows `BUDGET_EXHAUSTED`, some videos may not have been tried.
-
 ## Input fields
 
 | Field | Type | What it does |
@@ -46,7 +40,7 @@ Use one link per video. A watch link and a short link to the same video produce 
 | `translateTo` | string | Experimental: asks YouTube for its own machine translation into this language code (fr, es, pt-BR...). |
 | `outputFormats` | array | Add ready-to-use formats to every transcript: 'srt' and 'vtt' subtitle files as text, and 'chunks' (about 250-word passages with start and end times, ready to embed for RAG). |
 | `proxyConfiguration` | object | YouTube blocks datacenter IPs, so this Actor routes through a proxy. Default: `{"useApifyProxy": true}`. |
-| `maxTotalChargeUsd` | number | Optional spending limit in USD. The lower of this and the platform limit applies. |
+| `maxTotalChargeUsd` | number | Spending limit in USD. |
 | `youtube_url` | string | Same as one entry of `videos` (field name used by other YouTube transcript Actors). |
 | `videoUrl` | string | Same as one entry of `videos`. |
 | `channel_url` | string | Same as one entry of `channels`. |

@@ -18,7 +18,7 @@ Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 pe
 | **You give** | Channels (`@name` or link), playlists or single video links, mixed |
 | **We do** | List the channel's or playlist's videos, newest first, and read YouTube's own captions for each |
 | **You get** | One row per video: the full transcript as clean text, with timestamped lines if you want them |
-| **It costs** | $5 per 1,000 transcripts until 21 December 2026, then **$1 per 1,000**: a 100-video channel = **$0.50** now, **$0.10** from 21 December, + $0.001 per run. Videos without captions are never charged; the first result of every run is free. `maxVideos` (default 50, up to 5,000) decides how far back it goes. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$1 per 1,000** transcripts: a 100-video channel = **$0.10**, + $0.001 per run. Videos without captions are never charged; the first result of every run is free. `maxVideos` (default 50, up to 5,000) decides how far back it goes. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
 | **What others don't do** | Takes a whole channel or playlist, up to 5,000 videos per run, with timestamped text, SRT and VTT, RAG chunks and date filters. |
 

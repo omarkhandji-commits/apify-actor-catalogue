@@ -1,13 +1,13 @@
 ---
 title: "eBay Sold Listing Prices Scraper - Sold Price, Date, Title"
-description: "eBay sold listing prices scraper: scrape completed eBay sales for any search: sold price, shipping, condition, sale date, listing type and URL. Real sale prices, not asking prices. Monitor mode flags new sales and price moves, with the lowest price seen. $10/1K listings, $2/1K from 16 Dec."
+description: "eBay sold listing prices scraper: scrape completed eBay sales for any search: sold price, shipping, condition, sale date, listing type and URL. Real sale prices, not asking prices. Monitor mode flags new sales and price moves, with the lowest price seen. $2/1K listings."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # eBay Sold Listing Prices Scraper - Sold Price, Date, Title
 
-eBay sold listing prices scraper: scrape completed eBay sales for any search: sold price, shipping, condition, sale date, listing type and URL. Real sale prices, not asking prices. Monitor mode flags new sales and price moves, with the lowest price seen. $10/1K listings, $2/1K from 16 Dec.
+eBay sold listing prices scraper: scrape completed eBay sales for any search: sold price, shipping, condition, sale date, listing type and URL. Real sale prices, not asking prices. Monitor mode flags new sales and price moves, with the lowest price seen. $2/1K listings.
 
 **Run it on Apify:** [https://apify.com/om_kh/ebay-sold-listings-scraper](https://apify.com/om_kh/ebay-sold-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ eBay sold listing prices scraper: scrape completed eBay sales for any search: so
 | **You give** | eBay searches |
 | **We do** | Read eBay's completed (sold) listings, and compare with your last run |
 | **You get** | One row per sale: title, sold price, shipping, total, sale date, condition, listing type, best offer accepted, seller and feedback, item ID and link |
-| **It costs** | $10 per 1,000 sold listings today, $2 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.30 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `caffein.dev/ebay-sold-listings` that this robot runs for you, at its own price (about $4 per 1,000 results), so about **$14 per 1,000 in total today ($6 from 16 December 2026)**. The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 sold listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `caffein.dev/ebay-sold-listings` that this robot runs for you, at its own price (about $4 per 1,000 results), so about **$6 per 1,000 in total**. The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to eBay, buy or bid. These are real sale prices, not asking prices |
 | **What others don't do** | Watches a search for new sold listings and sold-price moves, with the size of each move and whether it is the lowest price seen so far. Monitor mode returns only what changed since your last run. |
 

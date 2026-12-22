@@ -1,13 +1,13 @@
 ---
 title: "YouTube Business Email Scraper - Bio, Website, Videos $10/1K"
-description: "YouTube business email scraper and extractor for influencer outreach: creator emails from the bio, website, link page, latest videos, Steam and podcast pages. MX-checked, disposable flagged, no login. Found on 23-61% of channels in our tests. $4/1K emails, $10 from 20 Dec 2026."
+description: "YouTube business email scraper and extractor for influencer outreach: creator emails from the bio, website, link page, latest videos, Steam and podcast pages. MX-checked, disposable flagged, no login. Found on 23-61% of channels in our tests. $10/1K emails."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Business Email Scraper - Bio, Website, Videos $10/1K
 
-YouTube business email scraper and extractor for influencer outreach: creator emails from the bio, website, link page, latest videos, Steam and podcast pages. MX-checked, disposable flagged, no login. Found on 23-61% of channels in our tests. $4/1K emails, $10 from 20 Dec 2026.
+YouTube business email scraper and extractor for influencer outreach: creator emails from the bio, website, link page, latest videos, Steam and podcast pages. MX-checked, disposable flagged, no login. Found on 23-61% of channels in our tests. $10/1K emails.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-email-scraper](https://apify.com/om_kh/youtube-channel-email-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -24,7 +24,7 @@ Check `emailSource` alongside `emailFoundIn` before using a contact. A blank ema
 | **You give** | YouTube @handles, channel links, or a keyword such as `home workout`, optionally in another language (`es`, `fr`, `de`…) and for channels created in a date window |
 | **We do** | Read the channel bio, the creator's own website and link-in-bio page, their latest video descriptions, their Steam game page and their podcast feed, then check that the email's domain can receive mail |
 | **You get** | One row per channel: the public email, where it was found, subscribers, country, social links, website, last upload date and average views of the latest videos. How many channels have a public email depends on the niche: 61% in our four-niche test of 2026-11-03 (36 of 59), 47% on `cooking channel` and 23% on `fitness coach` on 2026-12-10 (100 and 30 channels). Small channels and coaches often keep it only behind YouTube's button |
-| **It costs** | $0.50 per 1,000 channels checked + $4 per 1,000 emails found ($10 per 1,000 from 20 December 2026), + $0.001 per run. 1,000 channels with 250 emails = **$1.50**, **$3.00** from 20 December 2026 (plus the run fee). The first 10 results of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.50 per 1,000 channels checked + $10 per 1,000 emails found, + $0.001 per run. 1,000 channels with 250 emails = **$3.00** (plus the run fee). The first 10 results of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to YouTube, solve CAPTCHAs, or read the email hidden behind YouTube's "View email address" button (those channels are flagged with `hasHiddenEmail`) |
 | **What others don't do** | Looks for the email in six places: the bio, the creator's website, link-in-bio pages, latest video descriptions, Steam and podcast pages, then checks the mailbox exists (MX). Hidden-email channels are flagged, never bypassed. |
 

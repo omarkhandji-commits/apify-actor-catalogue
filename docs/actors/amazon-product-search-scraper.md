@@ -1,13 +1,13 @@
 ---
 title: "Amazon Search Results Scraper - Price, Rating, Listing"
-description: "Scrape Amazon search results or category pages: title, ASIN, price, rating, reviews, image and URL, plus new products and each price change since your last run. JSON, CSV, Excel or API. No login. Price research and product discovery. $10 per 1,000 products, $1.57 from 16 Dec 2026."
+description: "Scrape Amazon search results or category pages: title, ASIN, price, rating, reviews, image and URL, plus new products and each price change since your last run. JSON, CSV, Excel or API. No login. Price research and product discovery. $1.57 per 1,000 products."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Search Results Scraper - Price, Rating, Listing
 
-Scrape Amazon search results or category pages: title, ASIN, price, rating, reviews, image and URL, plus new products and each price change since your last run. JSON, CSV, Excel or API. No login. Price research and product discovery. $10 per 1,000 products, $1.57 from 16 Dec 2026.
+Scrape Amazon search results or category pages: title, ASIN, price, rating, reviews, image and URL, plus new products and each price change since your last run. JSON, CSV, Excel or API. No login. Price research and product discovery. $1.57 per 1,000 products.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-product-search-scraper](https://apify.com/om_kh/amazon-product-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Scrape Amazon search results or category pages: title, ASIN, price, rating, revi
 | **You give** | Keywords or Amazon category links |
 | **We do** | Read Amazon's search results |
 | **You get** | One row per product: title, ASIN, brand, rating, review count, monthly sales, Amazon's Choice, stock, fastest delivery, category path, features, the product's spec table as columns (`productOverview_Brand`, `attributes_Color`...), its best-seller rank in each category (`bestsellerRanks_<category>`), link and image, plus every field the supplier returns (`source_data`). **Added by us:** in monitor mode, only the new products since your last run, and each product's price change against the last run |
-| **It costs** | $10 per 1,000 products today, $1.57 per 1,000 from 16 December 2026 + $0.001 per run. Optional scheduled monitoring: +$0.12 per check today, $0.005 from 16 December 2026 (one-off runs never pay it). Apify also bills the supplier Actor `junglee/Amazon-crawler` that this robot runs for you, at its own price (about $5 per 1,000 results). The first 10 results of every run are free of this robot's fee. Products re-delivered because they moved (only when you ask for them) cost the same per result. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.57 per 1,000 products + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `junglee/Amazon-crawler` that this robot runs for you, at its own price (about $5 per 1,000 results). The first 10 results of every run are free of this robot's fee. Products re-delivered because they moved (only when you ask for them) cost the same per result. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Amazon or buy anything |
 
 ## Input fields

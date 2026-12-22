@@ -1,13 +1,13 @@
 ---
 title: "Google Trends Data Scraper - Interest, Regions, $2/1K"
-description: "Google Trends data scraper that does not time out: 100% of runs succeeded in the last 30 days. Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run."
+description: "Google Trends data scraper that does not time out: all 141 runs succeeded (30 days to 14 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Trends Data Scraper - Interest, Regions, $2/1K
 
-Google Trends data scraper that does not time out: 100% of runs succeeded in the last 30 days. Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run.
+Google Trends data scraper that does not time out: all 141 runs succeeded (30 days to 14 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-trends-scraper](https://apify.com/om_kh/google-trends-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
