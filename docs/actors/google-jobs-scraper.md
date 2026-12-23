@@ -28,7 +28,7 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 |---|---|---|
 | `queries` | array | Job titles or keywords: 'data analyst', 'registered nurse', 'python developer remote' (up to 50 with locations). Default: `["data analyst"]`. |
 | `startUrls` | array | Paste Google or Google Jobs search links (the address bar after searching 'nurse jobs Chicago' on Google). |
-| `locations` | array | Cities, states or countries: 'Chicago', 'Texas', 'London'. Default: `["Chicago"]`. |
+| `locations` | array | Cities, states or countries: 'Chicago', 'Texas', 'London'. Leave empty to search the whole country. Default: `["Chicago"]`. |
 | `radiusKm` | integer | Asks Google to search within this distance of each location, 1 to 300 km. |
 | `strictLocation` | boolean | Google sometimes adds jobs from other places. Default: `true`. |
 | `maxJobsPerSearch` | integer | 1 to 140. Default: `50`. |
