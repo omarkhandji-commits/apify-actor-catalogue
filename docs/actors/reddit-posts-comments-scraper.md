@@ -169,3 +169,11 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~reddit-posts-comments-scraper/
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/reddit-posts-comments-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Reddit Keyword Search Scraper - Posts, Comments, Upvotes](https://apify.com/om_kh/reddit-posts-comments-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

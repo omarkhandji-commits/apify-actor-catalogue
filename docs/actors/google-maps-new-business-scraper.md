@@ -157,3 +157,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-maps-new-business-scrap
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-maps-new-business-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [New Business Leads - New Google Maps Listings by City](https://apify.com/om_kh/google-maps-new-business-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

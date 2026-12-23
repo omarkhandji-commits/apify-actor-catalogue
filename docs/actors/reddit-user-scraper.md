@@ -166,3 +166,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~reddit-user-scraper/run-sync-g
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/reddit-user-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Reddit User Scraper API - Posts, Comments, Upvotes, Flair](https://apify.com/om_kh/reddit-user-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

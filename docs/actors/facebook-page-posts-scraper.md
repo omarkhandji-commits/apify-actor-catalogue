@@ -151,3 +151,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~facebook-page-posts-scraper/ru
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/facebook-page-posts-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Facebook Page Posts Scraper - Likes, Comments, Date](https://apify.com/om_kh/facebook-page-posts-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

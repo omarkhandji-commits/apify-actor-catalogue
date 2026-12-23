@@ -138,3 +138,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-hotels-scraper/run-sync
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-hotels-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](https://apify.com/om_kh/google-hotels-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

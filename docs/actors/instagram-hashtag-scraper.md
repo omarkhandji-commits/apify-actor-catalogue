@@ -156,3 +156,11 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~instagram-hashtag-scraper/run-
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/instagram-hashtag-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Instagram Hashtag Media Scraper - Images, Likes, Captions](https://apify.com/om_kh/instagram-hashtag-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.

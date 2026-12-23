@@ -117,3 +117,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~aliexpress-search-scraper/run-
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/aliexpress-search-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [AliExpress Scraper](https://apify.com/om_kh/aliexpress-search-scraper).
+
+## Nothing found
+
+A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
