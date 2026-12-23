@@ -26,7 +26,7 @@ Lever jobs API: jobs from any jobs.lever.co board, or search 200+ Lever companie
 
 | Field | Type | What it does |
 |---|---|---|
-| `leverCompanies` | array | Lever company handles - the  in jobs.lever.co/. Default: `["spotify", "netflix"]`. |
+| `leverCompanies` | array | Lever company handles - the  in jobs.lever.co/. Default: `["spotify", "veeva"]`. |
 | `searchAllCompanies` | boolean | Search over 20,000 open roles at more than 200 companies without giving any company: set at least one keyword, title word or location. Default: `false`. |
 | `includeDescription` | boolean | Add the full job description (plain text), salary, contract type, workplace type and apply link when the system publishes them, plus facts read from the text: years of experience, skills, visa sponsorship, degree. Default: `true`. |
 | `descriptionFormat` | string | HTML adds description_html with the posting's own formatting. Default: `"text"`. |
@@ -109,8 +109,8 @@ from apify_client import ApifyClient
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/lever-jobs-api").call(run_input={
     "leverCompanies": [
-        "spotify",
-        "netflix"
+        "palantir",
+        "veeva"
     ]
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -122,7 +122,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~lever-jobs-api/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"leverCompanies": ["spotify", "netflix"]}'
+  -d '{"leverCompanies": ["palantir", "veeva"]}'
 ```
 
 ## Use it from an AI agent (MCP)

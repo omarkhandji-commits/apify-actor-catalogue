@@ -10,7 +10,7 @@
         "runSync": true,
         "actor_search_type": "store",
         "maxTotalChargeUsd": "0.50",
-        "inputBodyiqYYJMj3XxN5z8Cwq": "{\n  \"companyDomains\": [\n    \"stripe.com\"\n  ],\n  \"greenhouseBoards\": [\n    \"stripe\"\n  ],\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"smartRecruitersCompanies\": [\n    \"Visa\"\n  ],\n  \"ripplingCompanies\": [\n    \"rippling\"\n  ],\n  \"workdayCareerUrls\": [\n    \"https://redhat.wd5.myworkdayjobs.com/jobs\"\n  ],\n  \"personioCompanies\": [\n    \"personio\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ]\n}"
+        "inputBodyiqYYJMj3XxN5z8Cwq": "{\n  \"companyDomains\": [\n    \"stripe.com\"\n  ],\n  \"greenhouseBoards\": [\n    \"stripe\"\n  ],\n  \"leverCompanies\": [\n    \"palantir\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"smartRecruitersCompanies\": [\n    \"Visa\"\n  ],\n  \"ripplingCompanies\": [\n    \"rippling\"\n  ],\n  \"workdayCareerUrls\": [\n    \"https://redhat.wd5.myworkdayjobs.com/jobs\"\n  ],\n  \"personioCompanies\": [\n    \"personio\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ]\n}"
       },
       "metadata": {
         "designer": {

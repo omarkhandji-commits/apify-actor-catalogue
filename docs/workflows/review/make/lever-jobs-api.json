@@ -10,7 +10,7 @@
         "runSync": true,
         "actor_search_type": "store",
         "maxTotalChargeUsd": "0.50",
-        "inputBody3Pe0tDnjH6BSIR5ec": "{\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"maxJobs\": 3\n}"
+        "inputBody3Pe0tDnjH6BSIR5ec": "{\n  \"leverCompanies\": [\n    \"palantir\"\n  ],\n  \"maxJobs\": 3\n}"
       },
       "metadata": {
         "designer": {

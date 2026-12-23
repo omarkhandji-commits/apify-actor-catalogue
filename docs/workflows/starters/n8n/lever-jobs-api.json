@@ -45,7 +45,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"maxJobs\": 3\n}",
+        "jsonBody": "{\n  \"leverCompanies\": [\n    \"palantir\"\n  ],\n  \"maxJobs\": 3\n}",
         "options": {
           "timeout": 300000
         }

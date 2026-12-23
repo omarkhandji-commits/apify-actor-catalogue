@@ -10,7 +10,7 @@
         "runSync": true,
         "actor_search_type": "store",
         "maxTotalChargeUsd": "1",
-        "inputBodyiqYYJMj3XxN5z8Cwq": "{\n    \"greenhouseBoards\": [\n        \"stripe\",\n        \"airbnb\"\n    ],\n    \"leverCompanies\": [\n        \"spotify\"\n    ],\n    \"ashbyBoards\": [\n        \"ramp\"\n    ],\n    \"keywords\": [\n        \"engineer\"\n    ],\n    \"monitorEnabled\": true\n}"
+        "inputBodyiqYYJMj3XxN5z8Cwq": "{\n    \"greenhouseBoards\": [\n        \"stripe\",\n        \"airbnb\"\n    ],\n    \"leverCompanies\": [\n        \"palantir\"\n    ],\n    \"ashbyBoards\": [\n        \"ramp\"\n    ],\n    \"keywords\": [\n        \"engineer\"\n    ],\n    \"monitorEnabled\": true\n}"
       },
       "metadata": {
         "designer": {

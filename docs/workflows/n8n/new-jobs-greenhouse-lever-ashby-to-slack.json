@@ -45,7 +45,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"greenhouseBoards\": [\n    \"stripe\",\n    \"airbnb\"\n  ],\n  \"leverCompanies\": [\n    \"spotify\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ],\n  \"monitorEnabled\": true\n}",
+        "jsonBody": "{\n  \"greenhouseBoards\": [\n    \"stripe\",\n    \"airbnb\"\n  ],\n  \"leverCompanies\": [\n    \"palantir\"\n  ],\n  \"ashbyBoards\": [\n    \"ramp\"\n  ],\n  \"keywords\": [\n    \"engineer\"\n  ],\n  \"monitorEnabled\": true\n}",
         "options": {
           "timeout": 300000
         }

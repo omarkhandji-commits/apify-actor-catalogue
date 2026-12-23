@@ -78,7 +78,7 @@ No. Search results change. Save the query, retrieval date and video link with ea
 | `currentItems` | array | Optional: pass records you already have instead of fetching them from YouTube. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "YouTube public endpoints (first-party)", "authori`. |
-| `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
+| `monitorEnabled` | boolean | The first monitored run saves a baseline and delivers no rows. An item published more than 7 days before your previous run is not counted as new. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 
 ## Example output
