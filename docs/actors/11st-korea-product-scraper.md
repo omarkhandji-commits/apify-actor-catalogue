@@ -106,3 +106,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~11st-korea-product-scraper/run
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/11st-korea-product-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [11st (11번가) Korea Product Scraper - Prices, Sales $0.90/1K](https://apify.com/om_kh/11st-korea-product-scraper).
+
+## Unrelated results
+
+The unrelated products 11st shows when nothing matches are left out and not charged.

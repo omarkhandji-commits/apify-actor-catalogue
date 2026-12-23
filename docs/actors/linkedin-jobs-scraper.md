@@ -120,3 +120,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~linkedin-jobs-scraper/run-sync
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/linkedin-jobs-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [LinkedIn Job Search Scraper - Salaries, Descriptions](https://apify.com/om_kh/linkedin-jobs-scraper).
+
+## Unrelated results
+
+A keyword search where no result mentions any of your words is reported as not found and not charged.
