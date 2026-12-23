@@ -78,7 +78,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=aircAruvnKk\"\n  ],\n  \"maxVideosPerChannel\": 3\n}",
+        "jsonBody": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\"\n  ],\n  \"maxVideosPerChannel\": 3\n}",
         "options": {
           "timeout": 300000
         }

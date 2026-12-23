@@ -21,7 +21,7 @@ Call the **YouTube Transcript API** Actor on Apify with a list of video URLs. It
 ```json
 {
   "videos": [
-    "https://www.youtube.com/watch?v=aircAruvnKk"
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   ],
   "outputFormats": [
     "chunks",
@@ -40,7 +40,7 @@ from apify_client import ApifyClient
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/youtube-transcript-api").call(run_input={
     "videos": [
-        "https://www.youtube.com/watch?v=aircAruvnKk"
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
     ],
     "outputFormats": [
         "chunks",
@@ -56,7 +56,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~youtube-transcript-api/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"videos": ["https://www.youtube.com/watch?v=aircAruvnKk"], "outputFormats": ["chunks", "srt"]}'
+  -d '{"videos": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ"], "outputFormats": ["chunks", "srt"]}'
 ```
 
 ## What you get

@@ -10,7 +10,7 @@
         "runSync": true,
         "actor_search_type": "store",
         "maxTotalChargeUsd": "0.50",
-        "inputBodyuYwSjVTaP7RDop8UH": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=aircAruvnKk\"\n  ],\n  \"maxVideosPerChannel\": 3,\n  \"maxVideosPerSearch\": 3\n}"
+        "inputBodyuYwSjVTaP7RDop8UH": "{\n  \"videos\": [\n    \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\"\n  ],\n  \"maxVideosPerChannel\": 3,\n  \"maxVideosPerSearch\": 3\n}"
       },
       "metadata": {
         "designer": {

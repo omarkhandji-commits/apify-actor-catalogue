@@ -15,7 +15,7 @@ The fastest path: one video in, clean text out, free.
 ```bash
 curl "https://api.apify.com/v2/actor-tasks/om_kh~youtube-transcript-single-video/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -X POST -H "Content-Type: application/json" \
-  -d '{"videos": ["https://www.youtube.com/watch?v=aircAruvnKk"], "maxTotalChargeUsd": 0}'
+  -d '{"videos": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ"], "maxTotalChargeUsd": 0}'
 ```
 
 Need a raw caption/subtitle track instead of prose text? Same free tier, different output shape: [YouTube Subtitles Scraper](https://apify.com/om_kh/youtube-transcript-scraper).

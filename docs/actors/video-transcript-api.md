@@ -26,7 +26,7 @@ Video transcript API for LLMs and RAG: YouTube videos or whole channels to JSON 
 
 | Field | Type | What it does |
 |---|---|---|
-| `videos` | array | Video URLs or IDs. Default: `["https://www.youtube.com/watch?v=aircAruvnKk", "https://you`. |
+| `videos` | array | Video URLs or IDs. Default: `["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://you`. |
 | `channels` | array | Transcribe a whole channel: channel links, @handles, channel IDs or playlist links. |
 | `maxVideosPerChannel` | integer | Per channel or playlist. Default: `10`. |
 | `maxVideos` | integer | Total ceiling for the run, up to 5,000. |
@@ -114,7 +114,7 @@ from apify_client import ApifyClient
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/video-transcript-api").call(run_input={
     "videos": [
-        "https://www.youtube.com/watch?v=aircAruvnKk",
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
         "https://youtu.be/dQw4w9WgXcQ"
     ],
     "proxyConfiguration": {
@@ -130,7 +130,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~video-transcript-api/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"videos": ["https://www.youtube.com/watch?v=aircAruvnKk", "https://youtu.be/dQw4w9WgXcQ"], "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"videos": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/dQw4w9WgXcQ"], "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Use it from an AI agent (MCP)
