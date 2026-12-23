@@ -166,6 +166,22 @@
       "parameters": {}
     },
     {
+      "id": 4,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{2.matches}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 450,
+          "y": 150,
+          "name": "One row per match"
+        }
+      }
+    },
+    {
       "id": 3,
       "module": "google-sheets:addRow",
       "version": 2,
@@ -182,12 +198,12 @@
           "0": "1688-reverse-image-product-finder",
           "1": "{{1.defaultDatasetId}}",
           "2": "{{formatDate(now; \"YYYY-MM-DD HH:mm:ss\"; \"UTC\")}}",
-          "3": "{{2.title_en}}",
-          "4": "{{2.price_min_usd}}",
-          "5": "{{2.price_max_usd}}",
-          "6": "{{2.moq}}",
-          "7": "{{2.supplierName}}",
-          "8": "{{2.product_url}}",
+          "3": "{{4.title_en}}",
+          "4": "{{4.price_range.price_min_usd}}",
+          "5": "{{4.price_range.price_max_usd}}",
+          "6": "{{4.price_range.moq}}",
+          "7": "{{4.supplier.name}}",
+          "8": "{{4.product_url}}",
           "9": "{{2.input_image_url}}"
         }
       },

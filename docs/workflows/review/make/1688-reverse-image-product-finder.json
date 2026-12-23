@@ -166,6 +166,22 @@
       "parameters": {}
     },
     {
+      "id": 4,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{2.matches}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 450,
+          "y": 150,
+          "name": "One row per match"
+        }
+      }
+    },
+    {
       "id": 3,
       "module": "util:SetVariables",
       "version": 1,
@@ -178,27 +194,27 @@
           },
           {
             "name": "field_title_en",
-            "value": "{{2.title_en}}"
+            "value": "{{4.title_en}}"
           },
           {
             "name": "field_price_min_usd",
-            "value": "{{2.price_min_usd}}"
+            "value": "{{4.price_range.price_min_usd}}"
           },
           {
             "name": "field_price_max_usd",
-            "value": "{{2.price_max_usd}}"
+            "value": "{{4.price_range.price_max_usd}}"
           },
           {
             "name": "field_moq",
-            "value": "{{2.moq}}"
+            "value": "{{4.price_range.moq}}"
           },
           {
             "name": "field_supplierName",
-            "value": "{{2.supplierName}}"
+            "value": "{{4.supplier.name}}"
           },
           {
             "name": "field_product_url",
-            "value": "{{2.product_url}}"
+            "value": "{{4.product_url}}"
           },
           {
             "name": "field_input_image_url",
@@ -210,7 +226,7 @@
           },
           {
             "name": "comparison_fields",
-            "value": "product_url={{ifempty(2.product_url; \"CHECK\")}}"
+            "value": "product_url={{ifempty(4.product_url; \"CHECK\")}}"
           },
           {
             "name": "next_step",
