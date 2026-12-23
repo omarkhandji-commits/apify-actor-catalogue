@@ -40,7 +40,7 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 | `excludeTitleKeywords` | array | Drop jobs whose TITLE has any of these words (e.g. senior, intern, manager), even if the description mentions them. |
 | `excludeCompanies` | array | Drop jobs from these companies (part of the name is enough). |
 | `excludeAgencies` | boolean | Drop jobs posted by staffing or recruitment agencies for a client. Default: `false`. |
-| `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Default: `false`. |
+| `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Same title, company and location = same job. Default: `false`. |
 | `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
 | `includeDescription` | boolean | Turn off for lighter rows. Default: `true`. |
 | `country` | string | Two-letter country code of the Google Jobs market: us, gb, ca, au, in, de, fr... Default: `"us"`. |
