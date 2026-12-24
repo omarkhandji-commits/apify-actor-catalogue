@@ -172,3 +172,5 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~youtube-transcript-scraper/run
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/youtube-transcript-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [YouTube Subtitle Scraper - Captions, SRT, Timestamps](https://apify.com/om_kh/youtube-transcript-scraper).
+
+Each row also has `timestamped_text`, one readable line per segment, such as `[04:05] sentence`.
