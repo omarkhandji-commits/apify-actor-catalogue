@@ -1,13 +1,13 @@
 ---
 title: "Polymarket & Kalshi API - Prediction Market Odds"
-description: "Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1/1K markets, $3 from Dec 19."
+description: "Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $3/1K markets."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Polymarket & Kalshi API - Prediction Market Odds
 
-Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $1/1K markets, $3 from Dec 19.
+Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $3/1K markets.
 
 **Run it on Apify:** [https://apify.com/om_kh/kalshi-polymarket-scraper](https://apify.com/om_kh/kalshi-polymarket-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

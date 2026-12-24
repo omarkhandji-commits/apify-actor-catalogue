@@ -23,7 +23,7 @@ Tracking mentions of a keyword or brand across Reddit, Hacker News, Stack Overfl
 | [Hacker News Scraper](https://apify.com/om_kh/hacker-news-scraper) | Developer-community link/comment threads by keyword | $0.19 per 1,000 stories and comments + $0.001 per run |
 | [Stack Overflow Scraper](https://apify.com/om_kh/stack-overflow-scraper) | Q&A-style developer discussion by tag | $2 per 1,000 questions + $0.001 per run |
 | [Product Hunt Scraper](https://apify.com/om_kh/product-hunt-scraper) | Compare launch rankings and reported vote counts by day or topic | $1 per 1,000 launches + $0.001 per run |
-| [Google News API](https://apify.com/om_kh/google-news-scraper) | Searches, topic sections, local news; up to 5,000 articles per search, publisher's own link, picture and summary; no API key | $0.002 per article ($0.003 from Nov 12) |
+| [Google News API](https://apify.com/om_kh/google-news-scraper) | Searches, topic sections, local news; up to 5,000 articles per search, publisher's own link, picture and summary; no API key | $0.003 per article |
 
 ## Telling the siblings apart
 

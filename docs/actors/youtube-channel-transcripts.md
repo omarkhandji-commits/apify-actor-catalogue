@@ -1,13 +1,13 @@
 ---
 title: "YouTube Channel Transcripts Scraper - Every Video to Text"
-description: "Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 per run, for RAG and LLM datasets: timestamped text, SRT, VTT, RAG chunks, date filters. Videos without captions never billed. API and MCP. $5 per 1,000 transcripts, $1 from Dec 21."
+description: "Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 per run, for RAG and LLM datasets: timestamped text, SRT, VTT, RAG chunks, date filters. Videos without captions never billed. API and MCP. $1 per 1,000 transcripts."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Channel Transcripts Scraper - Every Video to Text
 
-Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 per run, for RAG and LLM datasets: timestamped text, SRT, VTT, RAG chunks, date filters. Videos without captions never billed. API and MCP. $5 per 1,000 transcripts, $1 from Dec 21.
+Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 per run, for RAG and LLM datasets: timestamped text, SRT, VTT, RAG chunks, date filters. Videos without captions never billed. API and MCP. $1 per 1,000 transcripts.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-transcripts](https://apify.com/om_kh/youtube-channel-transcripts) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
