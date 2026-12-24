@@ -50,7 +50,7 @@ No. A complaint can be a request for support. Review the linked post and count o
 | **You give** | Keywords, hashtags or X search queries |
 | **We do** | Search X (Twitter), then clean and check every post |
 | **You get** | One row per post: text, link, author, likes, reposts, replies and date, as JSON, CSV or Excel, plus every field the supplier returns (`source_data`). **Added by us:** a buying signal on every post (looking for a tool, leaving a competitor, complaining) with a short plain-English reason |
-| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.25 per 1,000), so about **$0.57 per 1,000 in total**. The first 10 results of every run are free of this robot's fee |
+| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.15 per 1,000), so about **$0.47 per 1,000 in total**. The first 10 results of every run are free of this robot's fee |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields
