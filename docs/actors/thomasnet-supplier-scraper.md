@@ -28,7 +28,7 @@ Verify US industrial suppliers against ThomasNet: legal name, address, year esta
 |---|---|---|
 | `companyNames` | array | Company names to verify against ThomasNet. Default: `["Boeing"]`. |
 | `supplierUrls` | array | ThomasNet supplier profile URLs, if you have them. |
-| `keywords` | array | Secondary: product or service keywords, if you don't have exact company names. |
+| `keywords` | array | Product or service keywords. Each one lists up to 20 matching suppliers. |
 | `includeContacts` | boolean | Look for a public business email on the supplier's own website, in addition to the phone number ThomasNet lists. Default: `false`. |
 | `maxResults` | integer | Stop after this many suppliers. Default: `20`. |
 | `monitorEnabled` | boolean | On later runs with the same Monitor ID, deliver only suppliers not seen before. Default: `false`. |
