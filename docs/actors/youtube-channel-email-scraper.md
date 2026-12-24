@@ -120,3 +120,5 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~youtube-channel-email-scraper/
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/youtube-channel-email-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [YouTube Business Email Scraper - Bio, Website, Videos $10/1K](https://apify.com/om_kh/youtube-channel-email-scraper).
+
+Sponsor addresses are left out: affiliate links and other sites' legal pages do not count as the creator's contact.
