@@ -18,7 +18,7 @@ Turning YouTube video content into text — for search, summarization, RAG pipel
 
 | Actor | Best for | Pricing |
 |---|---|---|
-| [YouTube Transcript Scraper](https://apify.com/om_kh/youtube-transcript-api) | Single videos or whole channels (up to 500 videos each, date range), with views, likes, upload date and channel subscribers | **$2 per 1,000 transcripts** at the base rate. 100 delivered transcripts cost $0.20. No captions, no charge. |
+| [YouTube Transcript Scraper](https://apify.com/om_kh/youtube-transcript-api) | Single videos or whole channels (up to 500 videos each, date range), with views, likes, upload date and channel subscribers | **$2 per 1,000 transcripts** at the base rate. 100 delivered transcripts cost $0.20. No captions, no transcript charge. From 8 January 2027, each run also costs $0.001 to start. |
 | [Video Transcript API](https://apify.com/om_kh/video-transcript-api) | Same transcript, structured for RAG/agent pipelines | $2.50 per 1,000 transcripts: 100 videos = **$0.25**, + $0.001 per run |
 | [YouTube Subtitles Scraper](https://apify.com/om_kh/youtube-transcript-scraper) | Raw caption/subtitle track instead of prose text | $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run |
 | [YouTube Channel Transcripts](https://apify.com/om_kh/youtube-channel-transcripts) | Transcripts for ~15 recent videos on a channel in one run | $1 per 1,000 transcripts + $0.001 per run |
