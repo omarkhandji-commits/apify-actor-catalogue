@@ -15,7 +15,7 @@ Polymarket & Kalshi API: prediction-market odds in one table: implied probabilit
 
 | | |
 |---|---|
-| **You give** | Topics (elections, the Fed, crypto, sports...) or nothing, for the biggest markets |
+| **You give** | Topics (elections, the Fed, crypto, sports...), Kalshi tickers (`KXFED`), or nothing, for what trades most right now |
 | **We do** | Read Kalshi and Polymarket |
 | **You get** | One row per market: implied probability, yes price, bid / ask, spread, 24-hour move, volume, liquidity, open interest, close time, resolution rules, No price, resolved outcome, resolution source, event and token IDs, bid / ask size; options: live order book, daily price history up to 30 days, the same market on the other exchange with the price gap |
 | **It costs** | $3 per 1,000 markets + $0.001 per run. A daily snapshot of 200 markets for a month = **$18**. The first 20 rows of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
@@ -30,7 +30,7 @@ Polymarket & Kalshi API: prediction-market odds in one table: implied probabilit
 | `platforms` | array | Kalshi, Polymarket or both (default). Default: `["kalshi", "polymarket"]`. |
 | `status` | string | Open markets (default), resolved ones for back-testing, or both. Default: `"active"`. |
 | `maxMarkets` | integer | 1 to 1,000. Default: `100`. |
-| `category` | string | Optional, e.g. Economics, Politics, Elections, Crypto, Sports (Kalshi category / Polymarket tag). |
+| `category` | string | Optional: Economics, Politics, Elections, Crypto, Sports, Entertainment, Climate and Weather, Science and Technology, Financials or Companies. |
 | `minVolume` | number | Optional: skip markets with less total traded volume (Kalshi contracts / Polymarket USD). Default: `1000`. |
 | `sortBy` | string | 24h volume (default), total volume, liquidity or closing soonest. Default: `"volume24h"`. |
 | `includeOrderbook` | boolean | Add an orderbook object to each market (YES side): the best bids and asks with their size, read live from Kalshi and the Polymarket CLOB. Default: `false`. |
