@@ -20,7 +20,7 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 | **You get** | One row per job: title, company, location, posted date, job type, salary split into min / max / period when published, description and every "Apply on" link. In our test: salary as numbers on 16 of 30 jobs, posted date on 23 of 30 |
 | **It costs** | $8 per 1,000 jobs on the free plan; paid plans $6.80 to $4.40, no start fee. Free plan: 5 jobs free on every run. A search Google cannot answer costs nothing. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Return more than a few hundred jobs per search (split by city for more), work in every country (see the country list under Tips and limits), or invent a salary the employer did not publish |
-| **What others don't do** | Salary as numbers and yearly pay, every apply link, and an only-new-jobs mode that returns just the jobs you have not seen. |
+| **What others don't do** | In our test of 24 December 2026 (20 jobs, 4 scrapers), it gave a salary as numbers on 13 jobs; the three others gave 0, 8 and 9. Hourly and yearly pay are put on the same yearly scale. |
 
 ## Input fields
 
@@ -57,7 +57,8 @@ A row as shown in the Actor's README:
   "status": "ok",
   "title": "Data Business Systems Analyst",
   "companyName": "Kemper",
-  "jobId": "\nO7fIRI6fLFuHPOR7AAAAAA==\nXBRX1njWoDQAAAAAAAAAAA\nyrcpCkrlsxkAAAAAAAAAAA\nhJp4MkyBDi4AAAAAAAAAAA\n34ii14s47VYAAAAAAAAAAA\nfzQArKreRggAAAAAAAA...",
+  "jobId": "O7fIRI6fLFuHPOR7AAAAAA==",
+  "jobKey": "8e2da0c007b0ff78",
   "applyLinks": [
     {
       "source": "builtinchicago.org",

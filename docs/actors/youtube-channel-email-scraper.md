@@ -26,7 +26,7 @@ Check `emailSource` alongside `emailFoundIn` before using a contact. A blank ema
 | **You get** | One row per channel: the public email, where it was found, subscribers, country, social links, website, last upload date and average views of the latest videos. How many channels have a public email depends on the niche: 61% in our four-niche test of 2026-11-03 (36 of 59), 47% on `cooking channel` and 23% on `fitness coach` on 2026-12-10 (100 and 30 channels). Small channels and coaches often keep it only behind YouTube's button |
 | **It costs** | $0.50 per 1,000 channels checked + $10 per 1,000 emails found, + $0.001 per run. 1,000 channels with 250 emails = **$3.00** (plus the run fee). The first 10 results of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to YouTube, solve CAPTCHAs, or read the email hidden behind YouTube's "View email address" button (those channels are flagged with `hasHiddenEmail`) |
-| **What others don't do** | Looks for the email in six places: the bio, the creator's website, link-in-bio pages, latest video descriptions, Steam and podcast pages, then checks the mailbox exists (MX). Hidden-email channels are flagged, never bypassed. |
+| **What others don't do** | Looks for the email in six places: the bio, the creator's website, link-in-bio pages, latest video descriptions, Steam and podcast pages, then checks that the email's domain can receive mail (MX). Hidden-email channels are flagged, never bypassed. |
 
 ## Input fields
 
