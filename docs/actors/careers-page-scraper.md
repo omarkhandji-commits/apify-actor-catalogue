@@ -19,7 +19,7 @@ Company careers page scraper: paste company websites, get every open job with re
 | **We do** | Find which hiring system sits behind each careers page and read that system's official public feed |
 | **You get** | One row per open job: title, company, location, department, posted date, salary when published (with `has_salary` and a readable `salary_text` such as "USD 248,000-310,000 per year"), apply link, full description, plus facts read from the text (years of experience, skills, remote or office, visa) |
 | **It costs** | **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans). A company with 35 open roles costs about $0.09. The first 3 jobs of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
-| **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday is capped at 200 roles per company |
+| **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday (NVIDIA, LEGO) is read up to 200 roles per company, without description, and its anti-robot check can cut a reading short or refuse it: nothing is charged then. Newer Eightfold sites (Starbucks): the 200 newest roles, or up to 2,000 when you set `maxJobsPerCompany` above 200; SmartRecruiters stops at 100 and Oracle at 1,000 |
 | **What others don't do** | Finds the applicant tracking system behind any company website by itself (122 systems), so you paste a site, not a board. |
 
 ## Input fields
@@ -60,6 +60,7 @@ Company careers page scraper: paste company websites, get every open job with re
 | `onlyCompanies` | array | With "search all companies": keep only jobs of companies whose name contains one of these words. |
 | `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Default: `false`. |
 | `maxJobs` | integer | Stop after this many jobs in total (0 = no cap). Default: `0`. |
+| `maxJobsPerCompany` | integer | Keep at most this many jobs of each company, so one big employer cannot use up the whole run. Default: `1000`. |
 | `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
 | `includeDescription` | boolean | Add the full job description (plain text), salary, contract type, workplace type and apply link when the company's ATS publishes them (Greenhouse, Lever, Ashby). Default: `true`. |
 | `includeCompanyProfile` | boolean | Add each company's industry, employee count, size band (1-10 ... 10,001+), headquarters and founding year, from Wikidata by the company's website. Default: `true`. |
@@ -112,7 +113,8 @@ run = client.actor("om_kh/careers-page-scraper").call(run_input={
         "stripe.com",
         "figma.com",
         "notion.so"
-    ]
+    ],
+    "maxJobsPerCompany": 1000
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
@@ -123,7 +125,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~careers-page-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"companyDomains": ["stripe.com", "figma.com", "notion.so"]}'
+  -d '{"companyDomains": ["stripe.com", "figma.com", "notion.so"], "maxJobsPerCompany": 1000}'
 ```
 
 ## Use it from an AI agent (MCP)
