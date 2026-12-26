@@ -44,7 +44,7 @@ Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit pri
 | `minDiscountPercent` | number | Keep only products at least this much below their was-price (50 = half price or better). |
 | `inStockOnly` | boolean | Skip products Coles marks as unavailable. Default: `false`. |
 | `includeSponsored` | boolean | Coles mixes paid placements into search results. Default: `true`. |
-| `includeDetails` | boolean | Opens every product page for its barcode (EAN), ingredients, allergens, dietary tags, storage, country of origin, dimensions and the full nutrition table. Default: `false`. |
+| `includeDetails` | boolean | Opens every product page for its barcode (EAN), ingredients, allergens (contained and traces, as two lists), dietary tags, storage, country of origin, dimensions and the full nutrition table. Default: `false`. |
 | `maxTotalChargeUsd` | number | The run stops before it would spend more than this. Default: `1`. |
 
 ## Example output
@@ -54,27 +54,31 @@ A row as shown in the Actor's README:
 ```json
 {
   "status": "ok",
-  "productId": "1902465",
-  "name": "(hidden here)",
-  "brand": "Pauls",
-  "size": "2L",
-  "description": "PAULS ZYMIL LACTOSE FREE LOW FAT MILK 2L",
-  "url": "https://www.coles.com.au/product/pauls-zymil-lactose-free-low-fat-milk-2l-1902465",
-  "imageUrl": "https://cdn.productimages.coles.com.au/productimages/1/1902465.jpg",
-  "price": 5.95,
-  "wasPrice": 6.9,
+  "input_ref": "milk",
+  "productId": "9274050",
+  "name": "Vanilla Malt Flavoured Milk",
+  "brand": "Oak",
+  "size": "600mL",
+  "description": "OAK VANILLA MALT FLAVOURED MILK 600 ML",
+  "url": "https://www.coles.com.au/product/oak-vanilla-malt-flavoured-milk-600ml-9274050",
+  "imageUrl": "https://cdn.productimages.coles.com.au/productimages/9/9274050.jpg",
+  "price": 3.0,
+  "currency": "AUD",
+  "wasPrice": 3.95,
   "savings": 0.95,
-  "savingsPercent": 13.8,
-  "unitPrice": 2.98,
+  "savingsPercent": 24.1,
+  "isHalfPrice": false,
+  "unitPrice": 5.0,
   "unitMeasure": "1l",
-  "unitPriceText": "$2.98/ 1L",
+  "unitPriceText": "$5.00/ 1L",
   "isWeighted": false,
   "isOnSpecial": true,
   "promotionType": "SPECIAL",
+  "promotionText": "save $0.95",
   "onlineOnlySpecial": false,
   "isAvailable": true,
   "availabilityType": "InStoreAndOnline",
-  "availableQuantity": 147,
+  "availableQuantity": 1,
   "purchaseLimit": 20,
   "promotionalLimit": 12,
   "ageRestricted": false,
@@ -82,21 +86,17 @@ A row as shown in the Actor's README:
   "isFeatured": true,
   "category": "Milk",
   "department": "Dairy, Eggs & Fridge",
-  "aisle": "Specialty Milk",
+  "aisle": "Flavoured Milk",
   "categoryId": "8881800",
   "categories": [
     {
       "department": "Dairy, Eggs & Fridge",
       "category": "Milk",
-      "aisle": "Specialty Milk",
+      "aisle": "Flavoured Milk",
       "categoryId": "8881800",
-      "aisleId": "8881805"
-    },
-    {
-      "department": "Health & Dietary",
-      "category": "Free From",
-      "aisle": "Dairy & Lactose Free",
-      "categoryId": "674114623",
+      "aisleId": "8881804"
+    }
+  ],
   ...
 ```
 
