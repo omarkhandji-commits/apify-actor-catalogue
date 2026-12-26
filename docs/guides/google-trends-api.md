@@ -9,7 +9,7 @@ description: "Unofficial Google Trends API: interest over time, average, peak, %
 
 ## Is there a Google Trends API?
 
-Google has no public, self-serve Google Trends API for most developers. The **Google Trends Scraper** Actor gives you the same data as JSON: for each keyword, the 0–100 interest timeline, average, peak, latest value, trend direction and % change, the top 15 regions, top and rising related queries (including **Breakout**), plus today's **Trending now** searches for any country. $0.002 per keyword, first 3 results of every run free.
+Google has no public, self-serve Google Trends API for most developers. The **Google Trends Scraper** Actor gives you the same data as JSON: for each keyword, the 0–100 interest timeline, average, peak, latest value, trend direction and % change, up to 60 regions, top and rising related queries (including **Breakout**), plus today's **Trending now** searches for any country. $0.002 per keyword, first 3 results of every run free.
 
 **Try it:** [Google Trends Scraper on Apify](https://apify.com/om_kh/google-trends-scraper) — click *Try for free*, the input is prefilled.
 
@@ -70,12 +70,14 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-trends-scraper/run-sync
 ## What you get
 
 - `keyword`
+- `summary` (the trend in one plain sentence)
 - `averageInterest`
 - `peakInterest`
 - `peakDate`
 - `latestInterest`
 - `trendDirection` (rising / falling / stable)
 - `changePct`
+- `recentChangePct`
 - `timeline`
 - `topRegions`
 - `relatedQueriesRising`
@@ -84,13 +86,13 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-trends-scraper/run-sync
 
 ## Price
 
-$0.002 per keyword, $0.001 per trending search, no start fee. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
+$0.002 per keyword, $0.001 per trending search, $0.001 per run. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 
 - SEO and content calendars — find rising queries early
 - Product and market research across countries
-- Daily trend alerts with the news behind each trend
+- Daily trend alerts: turn on `onlyNewTrends` to skip what you already received (Google gives news links for about 10 trends per country)
 - Let an AI agent check whether a topic is growing
 
 ## From an AI agent (MCP)
@@ -104,7 +106,7 @@ The agent sends the same JSON input and gets the rows back.
 No. Google Trends values are relative (0–100 for the period and place), exactly like the website.
 
 **Can I compare keywords on one scale?**  
-Yes, set `compare: true`; keywords are grouped by 5 like on trends.google.com.
+Yes, set `compare: true`; any number of keywords is put on one scale. Google compares 5 at a time; longer lists are linked through your first keyword.
 
 **Does it need a Google account?**  
 No.
@@ -116,5 +118,5 @@ No.
 - [Google Search Results Scraper - Rankings, SERP, Position](https://apify.com/om_kh/google-search-results-scraper)
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a Google Trends API?", "acceptedAnswer": {"@type": "Answer", "text": "Google has no public, self-serve Google Trends API for most developers. The Google Trends Scraper Actor gives you the same data as JSON: for each keyword, the 0–100 interest timeline, average, peak, latest value, trend direction and % change, the top 15 regions, top and rising related queries (including Breakout), plus today's Trending now searches for any country. $0.002 per keyword, first 3 results of every run free."}}, {"@type": "Question", "name": "Are the values search volumes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google Trends values are relative (0–100 for the period and place), exactly like the website."}}, {"@type": "Question", "name": "Can I compare keywords on one scale?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, set `compare: true`; keywords are grouped by 5 like on trends.google.com."}}, {"@type": "Question", "name": "Does it need a Google account?", "acceptedAnswer": {"@type": "Answer", "text": "No."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a Google Trends API?", "acceptedAnswer": {"@type": "Answer", "text": "Google has no public, self-serve Google Trends API for most developers. The Google Trends Scraper Actor gives you the same data as JSON: for each keyword, the 0–100 interest timeline, average, peak, latest value, trend direction and % change, up to 60 regions, top and rising related queries (including Breakout), plus today's Trending now searches for any country. $0.002 per keyword, first 3 results of every run free."}}, {"@type": "Question", "name": "Are the values search volumes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google Trends values are relative (0–100 for the period and place), exactly like the website."}}, {"@type": "Question", "name": "Can I compare keywords on one scale?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, set `compare: true`; any number of keywords is put on one scale. Google compares 5 at a time; longer lists are linked through your first keyword."}}, {"@type": "Question", "name": "Does it need a Google account?", "acceptedAnswer": {"@type": "Answer", "text": "No."}}]}
 </script>
