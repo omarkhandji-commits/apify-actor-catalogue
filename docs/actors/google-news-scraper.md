@@ -1,13 +1,13 @@
 ---
 title: "Google News Scraper - Headlines, Source, Date, API"
-description: "Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $3 per 1,000 articles."
+description: "Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $1.50 per 1,000 articles."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google News Scraper - Headlines, Source, Date, API
 
-Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $3 per 1,000 articles.
+Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $1.50 per 1,000 articles.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-news-scraper](https://apify.com/om_kh/google-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -52,7 +52,7 @@ Compare the publisher URLs and headlines. Multiple articles can repeat one annou
 | **You give** | Searches (a brand, a company, a person, a topic), Google News sections, or cities for local news |
 | **We do** | Read Google News' own feeds and, on request, the publisher's page |
 | **You get** | One row per article: headline, publisher, publication date and link; option: the publisher's own link, picture, summary and author |
-| **It costs** | **$3 per 1,000 articles**, no start fee. A search with no result costs nothing; the first result of every run is free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$1.50 per 1,000 articles**, no start fee. A search with no result costs nothing; the first result of every run is free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Give the full article text. Above 100 articles a search is cut into date windows (one day at the smallest) |
 | **What others don't do** | Gives the publisher's own link, not a Google redirect, with up to 5,000 articles per search in any country and language, with no API key. |
 

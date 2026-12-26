@@ -1,13 +1,13 @@
 ---
-title: "Google Trends Data Scraper - Interest, Regions, $2/1K"
-description: "Google Trends data scraper that does not time out: all 225 runs succeeded (30 days to 25 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run."
+title: "Google Trends Data Scraper - Interest, Regions, $1/1K"
+description: "Google Trends data scraper that does not time out: all 225 runs succeeded (30 days to 25 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $1 per 1,000 keywords + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
-# Google Trends Data Scraper - Interest, Regions, $2/1K
+# Google Trends Data Scraper - Interest, Regions, $1/1K
 
-Google Trends data scraper that does not time out: all 225 runs succeeded (30 days to 25 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $2 per 1,000 keywords + $0.001 per run.
+Google Trends data scraper that does not time out: all 225 runs succeeded (30 days to 25 Dec 2026). Interest over time, % change, breakout queries, interest by country, region, city and metro, YouTube and News, Trending now. Up to 1,000 keywords per run. $1 per 1,000 keywords + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-trends-scraper](https://apify.com/om_kh/google-trends-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -18,7 +18,7 @@ Google Trends data scraper that does not time out: all 225 runs succeeded (30 da
 | **You give** | Keywords (any number compared on one scale), one or several countries, dates and a source (Search, YouTube, News, Images, Shopping); or a country for Trending now |
 | **We do** | Read Google Trends |
 | **You get** | Interest over time, average, peak and change, rising and breakout queries, interest by country, region, city and metro; or every Trending now search with volume, growth and category |
-| **It costs** | $2 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run. The first 3 results of every run are free; a keyword Google cannot return is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run. The first 3 results of every run are free; a keyword Google cannot return is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Give search volumes for keywords: Google Trends values are relative (0 to 100) |
 | **Good to know** | On 25 December 2026, 10 keywords took 19 seconds here and 46 to 94 seconds on three other Google Trends Actors (same keywords, same minute). Every row also says the trend in one plain sentence. |
 
@@ -133,4 +133,4 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-trends-scraper/run-sync
 
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-trends-scraper` as a tool.
 
-Full documentation, pricing and the latest changes: [Google Trends Data Scraper - Interest, Regions, $2/1K](https://apify.com/om_kh/google-trends-scraper).
+Full documentation, pricing and the latest changes: [Google Trends Data Scraper - Interest, Regions, $1/1K](https://apify.com/om_kh/google-trends-scraper).

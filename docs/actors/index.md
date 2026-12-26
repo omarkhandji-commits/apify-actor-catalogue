@@ -26,7 +26,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Booking.com Reviews Scraper - Score, Text, Guest Name](booking-com-reviews-scraper.md) — $1 per 1,000 reviews, no start fee
 - [Business Email Finder API - Verify, Score, Confidence](vigia-lead-quality-api.md) — $0.01 per verified lead + $0.001 per run
 - [Civitai Scraper - AI Models, Downloads, LoRAs $0.35/1K](civitai-scraper.md) — **$0.35 per 1,000 models** + $0.001 per run
-- [Coles Scraper - Australia Prices, Specials, Barcodes](coles-australia-scraper.md) — $3 per 1,000 products, with or without details (since 10 December 2026; before that $1 without details), no start fee
+- [Coles Scraper - Australia Prices, Specials, Barcodes](coles-australia-scraper.md) — $3 per 1,000 products, with or without details; from 10 January 2027, $1 per 1,000 without details; no start fee
 - [Company Careers Page Scraper - Jobs from Any Career Site](careers-page-scraper.md) — **$2.50 per 1,000 jobs** + $0.005 per run ($2.13 to $1.38 on paid plans)
 - [Craigslist Classifieds Scraper - Listings, Prices, Photos](craigslist-scraper.md) — $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run
 - [eBay Sold Listing Prices Scraper - Sold Price, Date, Title](ebay-sold-listings-scraper.md) — $2 per 1,000 sold listings + $0.001 per run
@@ -46,10 +46,10 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $8 per 1,000 jobs on the free plan; paid plans $6.80 to $4.40, no start fee
 - [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $0.92 per 1,000 places + $0.001 per run
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee
-- [Google News Scraper - Headlines, Source, Date, API](google-news-scraper.md) — **$3 per 1,000 articles**, no start fee
+- [Google News Scraper - Headlines, Source, Date, API](google-news-scraper.md) — **$1.50 per 1,000 articles**, no start fee
 - [Google Play Scraper](google-play-store-scraper.md) — $0.14 per 1,000 apps and $0.10 per 1,000 reviews, no start fee
 - [Google Search Results Scraper](google-search-results-scraper.md) — **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run
-- [Google Trends Data Scraper - Interest, Regions, $2/1K](google-trends-scraper.md) — $2 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run
+- [Google Trends Data Scraper - Interest, Regions, $1/1K](google-trends-scraper.md) — $1 per 1,000 keyword rows, $1 per 1,000 Trending now searches, + $0.001 per run
 - [Greenhouse Jobs Scraper - Title, Location, Salary API](greenhouse-jobs-api.md) — $1.50 per 1,000 jobs + $0.001 per run
 - [Hacker News Data Scraper - Stories, Comments, Points](hacker-news-scraper.md) — $0.19 per 1,000 stories and comments + $0.001 per run
 - [HelloFresh Recipes Scraper - Ingredients, Calories $2/1K](hellofresh-recipes-scraper.md) — $2 per 1,000 recipes + $0.001 per run
@@ -62,7 +62,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Instagram Profile Posts Scraper - Reels, Captions, Views](instagram-profile-scraper.md) — $1 per 1,000 posts + $0.001 per run
 - [JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU](seek-jobstreet-jobs-scraper.md) — $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run
 - [Lever.co Jobs API - Title, Location, Department, Salary](lever-jobs-api.md) — $1.50 per 1,000 jobs + $0.001 per run
-- [LinkedIn Ads Library Scraper - Impressions, Targeting](linkedin-ad-library-scraper.md) — $2 per 1,000 ads on the free plan ($1.70 to $1.10 on paid plans), no start fee
+- [LinkedIn Ads Library Scraper - Impressions, Targeting](linkedin-ad-library-scraper.md) — $1 per 1,000 ads on the free plan ($0.85 to $0.55 on paid plans), no start fee
 - [LinkedIn Company Info Scraper - Employee Count, Size, HQ](linkedin-company-scraper.md) — $3 per 1,000 companies + $0.001 per run
 - [LinkedIn Job Search Scraper - Salaries, Descriptions](linkedin-jobs-scraper.md) — $0.35 per 1,000 jobs, no start fee, no monitoring fee
 - [Medium Scraper - Articles, Full Text, Tags $2/1K](medium-scraper.md) — $2 per 1,000 articles + $0.001 per run
@@ -105,7 +105,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [YouTube Channel Transcripts Scraper - Every Video to Text](youtube-channel-transcripts.md) — **$1 per 1,000** transcripts: a 100-video channel = **$0.10**, + $0.001 per run
 - [YouTube Comments & Replies Scraper - Playlists $0.40/1K](youtube-comments-scraper.md) — **$0.40 per 1,000 comments** + $0.001 per run
 - [YouTube Creator Lead Finder - Views, Niche, Email](youtube-creator-lead-finder.md) — $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run
-- [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$1.50 per 1,000 videos** + $0.001 per run
+- [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$1.50 per 1,000 videos** ($0.50 from 4 January 2027) + $0.001 per run
 - [YouTube Search Scraper API - Videos, Views, $0.50/1K](vigia-youtube-search-monitor.md) — **$0.50 per 1,000 videos** + $0.001 per run
 - [YouTube Subtitle Scraper - Captions, SRT, Timestamps](youtube-transcript-scraper.md) — $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run
 - [YouTube Transcript Scraper - Full Text, Timestamps, Language](youtube-transcript-api.md) — **$2 per 1,000 transcripts** (since 13 December 2026; it was $1)

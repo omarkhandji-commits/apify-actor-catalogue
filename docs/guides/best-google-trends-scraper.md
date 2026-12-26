@@ -24,7 +24,7 @@ Store figures read on 2026-12-25. Prices are the free-plan prices.
 | data_xplorer / Google Trends Fast Scraper | 816 | 4.9 (4 reviews) | 99.8% | $0.025 per run + $2 per 1,000 results |
 | scrapesage / Google Trends Scraper | 449 | — | 99.5% | $4 per 1,000 keywords |
 | khadinakbar / Google Trends Scraper | 69 | — | 98.9% | $3 per 1,000 results |
-| **om_kh / Google Trends Scraper** | 5 | — | **100%** (215 runs) | $2 per 1,000 keywords, $1 per 1,000 trending searches, $0.001 per run |
+| **om_kh / Google Trends Scraper** | 5 | — | **100%** (215 runs) | $1 per 1,000 keywords, $1 per 1,000 trending searches, $0.001 per run |
 
 ## Head to head, same 10 keywords
 
