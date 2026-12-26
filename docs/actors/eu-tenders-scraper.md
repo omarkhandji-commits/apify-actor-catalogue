@@ -20,7 +20,7 @@ TED Europa tenders scraper: EU public tenders from TED, the official EU journal:
 | **You get** | One row per notice: open calls with deadline, estimated value, buyer email, documents and submission links; contract awards with the winning companies, their emails and the contract value |
 | **It costs** | $1.50 per 1,000 notices + $0.001 per run. The first 20 notices of every run are free; a query TED rejects is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Cover tenders below the EU thresholds (those are on each country's own portal), or return more than 15,000 notices per query |
-| **What others don't do** | EU tenders with awards and winners next to open calls, with optional AI summary. |
+| **What you also get** | The TED codes in plain words, the date to ask to take part when there is no tender date, winners with phone and website, optional AI summary. |
 
 ## Input fields
 
@@ -33,11 +33,14 @@ TED Europa tenders scraper: EU public tenders from TED, the official EU journal:
 | `procedureTypes` | array | Keep only these procedures. |
 | `contractNatures` | array | Keep only these kinds of contract. |
 | `minValue` | integer | Keep only notices whose estimated or awarded value is at least this amount. |
+| `maxValue` | integer | Keep only notices whose estimated or awarded value is at most this amount. |
 | `noticeKind` | string | Open calls for tenders, contract awards (with winners), planned (prior information), or all. Default: `"all"`. |
-| `onlyOpenDeadlines` | boolean | Keep only calls whose submission deadline is today or later. Default: `false`. |
+| `onlyOpenDeadlines` | boolean | Keep only calls you can still answer: the date to submit the tender, or to ask to take part, is today or later. Default: `false`. |
+| `publishedLastDays` | integer | 1 = published today, 7 = the last 7 days. |
 | `publishedAfter` | string | YYYY-MM-DD. |
 | `publishedBefore` | string | YYYY-MM-DD. |
 | `language` | string | Preferred language for titles and descriptions when available (otherwise the original language). Default: `"en"`. |
+| `includeLotDetails` | boolean | Adds two lists to each notice: lots (number, title, estimated value) and winnerDetails (name, country, city, company ID, email, phone, website). Default: `false`. |
 | `maxNotices` | integer | Newest first, 1 to 15,000. Default: `100`. |
 | `customQuery` | string | A TED expert query that replaces the filters above, e.g. FT~"cloud" AND buyer-country IN (FRA) AND publication-date>=20260901. |
 | `analyzeWithAi` | boolean | Add an ai object to each notice: plain summary, deliverables, and a 0-100 fit score with a recommended action when you describe your company below. Default: `false`. |
@@ -54,37 +57,50 @@ A row as shown in the Actor's README:
 ```json
 {
   "status": "ok",
-  "noticeId": "735326-2026",
-  "title": "Germany – IT services: consulting, software development, Internet and support – KI-Prototypenentwicklung",
-  "description": "Das Jobcenter Neue Wege Kreis Bergstraße ist Eigenbetrieb des Kreis Bergstraße. Es führt für den Kreis das Förderprojekt KI_Hub Kommunal...",
+  "input_ref": "901402-2026",
+  "noticeId": "901402-2026",
+  "title": "Germany – IT services: consulting, software development, Internet and support – Einführung On-Premise KI-Plattform",
+  "category": "IT services: consulting, software development, Internet and support",
+  "description": "Einführung einer On-Premise KI-Plattform inkl. Hardware-Infrastruktur und anschließende Erweiterung um spezifische KI-Anwendungsfälle...",
   "noticeType": "cn-standard",
-  "procedureType": "open",
+  "noticeTypeLabel": "Call for tenders",
+  "isCorrection": false,
+  "procedureType": "neg-w-call",
+  "procedureLabel": "Negotiated, with a call: ask to take part first",
   "contractNature": "services",
-  "publicationDate": "2026-10-23",
-  "deadline": "2026-11-23",
-  "buyerName": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
+  "publicationDate": "2026-12-24",
+  "deadline": "2027-01-25",
+  "deadlineTime": "10:00",
+  "deadlineFor": "ask to take part",
+  "daysLeft": 30,
+  "buyerName": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
   "buyerCountry": "DEU",
-  "buyerCity": "Heppenheim",
+  "buyerCountryName": "Germany",
+  "buyerCity": "Rubenow",
+  "buyerPostCode": "17509",
+  "buyerPhone": "(hidden here)",
   "buyerEmail": "(hidden here)",
-  "buyerWebsite": "https://www.neue-wege.org",
-  "estimatedValue": 88235.29,
+  "buyerWebsite": "https://www.ewn-gmbh.de",
+  "estimatedValue": 784000.0,
   "estimatedValueCurrency": "EUR",
-  "totalValue": 88235.29,
+  "totalValue": 784000.0,
   "totalValueCurrency": "EUR",
+  "contractDuration": "48 months",
+  "isFrameworkAgreement": false,
+  "lotCount": 1,
   "cpvCodes": [
-    "72000000"
+    "72000000",
+    "30200000",
+    "48211000"
   ],
   "placeOfPerformance": [
-    "DE715",
+    "DE80N",
     "DEU"
   ],
-  "documentsUrl": "https://www.had.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a163043be1-4c0979b5cbac8ea1",
-  "submissionUrl": "https://www.had.de",
-  "noticeUrl": "https://ted.europa.eu/en/notice/-/detail/735326-2026",
-  "pdfUrl": "https://ted.europa.eu/en/notice/735326-2026/pdf",
-  "query": "(FT~\"software\") AND buyer-country IN (FRA DEU) AND notice-type IN (cn-standard cn-social cn-desg qu-sy subco) AND publication-date>=20260923",
-  "totalMatching": 919
-}
+  "placeCities": [
+    "Rubenow"
+  ],
+  ...
 ```
 
 ## Run it from Python
