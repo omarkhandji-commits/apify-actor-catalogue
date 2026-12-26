@@ -101,6 +101,7 @@ A row as shown in the Actor's README:
   "contains_digital_created_media": false,
   "contains_sensitive_content": false,
   "end_date": 1792998000,
+  "ends_at": "2026-10-26T07:00:00Z",
   "gated_type": "ELIGIBLE",
   "hide_data_status": "NONE",
   "is_aaa_eligible": false,
@@ -126,7 +127,6 @@ A row as shown in the Actor's README:
     "initiator - Nike"
   ],
   "snapshot_cta_text": "Shop now",
-  "snapshot_cta_type": "SHOP_NOW",
   ...
 ```
 

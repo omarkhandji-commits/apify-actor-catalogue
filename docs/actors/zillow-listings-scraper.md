@@ -1,13 +1,13 @@
 ---
 title: "Zillow Scraper API - Listings, Zestimate, Price Cuts, ZIP"
-description: "Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, tax value, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included."
+description: "Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, price per sqft, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Zillow Scraper API - Listings, Zestimate, Price Cuts, ZIP
 
-Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, tax value, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included.
+Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, price per sqft, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included.
 
 **Run it on Apify:** [https://apify.com/om_kh/zillow-listings-scraper](https://apify.com/om_kh/zillow-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -17,8 +17,8 @@ Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, ba
 |---|---|
 | **You give** | Zillow search links, ZIP codes or cities |
 | **We do** | Read the listings, and compare with your last run |
-| **You get** | One row per listing: address, price, beds, baths, area, lot size, status, days on Zillow, Zestimate, rent Zestimate, tax value, open house, broker and photos, with new listings and price cuts flagged, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.30 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `scrapesmith/zillow-scraper` that this robot runs for you, at its own price (about $0.60 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **You get** | One row per listing: address, price, beds, baths, area, lot size, status, days on Zillow, Zestimate, rent Zestimate, price per square foot, open house, broker and photos (empty when Zillow does not show them), with new listings and price cuts flagged, plus every field the supplier returns (`source_data`) |
+| **It costs** | $0.30 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `deepmine/zillow-scraper` that this robot runs for you, at its own price (about $0.89 per 1,000 results). If it returns nothing, `lergassy/zillow-scraper` is asked instead (about $1.30 per 1,000). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Zillow or contact agents |
 | **What others don't do** | Flags new listings, price cuts (with the percentage) and homes going pending or sold, and tells you when a price is the lowest seen for that home. Monitor mode returns only what changed since your last run. |
 
@@ -40,50 +40,50 @@ A row as shown in the Actor's README:
 
 ```json
 {
-  "product_id": "29435237",
-  "name": "(hidden here)",
+  "product_id": "29430368",
+  "name": "208 W Garrett Run, Austin, TX 78753",
+  "price": 195000.0,
   "currency": "USD",
   "in_stock": true,
   "home_status": "FOR_SALE",
-  "source_url": "https://www.zillow.com/homedetails/1117-Gatehouse-Dr-Austin-TX-78753/29435237_zpid/",
+  "source_url": "https://www.zillow.com/homedetails/208-W-Garrett-Run-Austin-TX-78753/29430368_zpid/",
   "source": "zillow",
-  "zip_query": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-98.0%2C%22east%...",
-  "zpid": "29435237",
-  "address": "1117 Gatehouse Dr, Austin, TX 78753",
-  "addressStreet": "1117 Gatehouse Dr",
-  "addressCity": "Austin",
-  "addressState": "TX",
-  "addressZipcode": "78753",
-  "unformattedPrice": 361000,
-  "zestimate": 366000,
-  "rentZestimate": 2453,
+  "zip_query": "https://www.zillow.com/homes/for_sale/?searchQueryState=...",
+  "photo": "https://photos.zillowstatic.com/fp/0c0e314b42d0fa0ff4bc615d28e575f1-p_e.jpg",
+  "address": "208 W Garrett Run, Austin, TX 78753",
+  "priceUsd": 195000,
+  "pricePerSqft": 154,
+  "status": "For sale",
+  "listingSubType": "For sale by agent",
   "beds": 3,
   "baths": 2,
-  "area": 1387,
-  "homeType": "SINGLE_FAMILY",
-  "homeStatus": "FOR_SALE",
-  "statusText": "Active",
+  "livingArea": 1268,
+  "lotSize": 8342,
+  "homeType": "Single family",
+  "zestimate": 193100,
+  "rentZestimate": 1840,
   "daysOnZillow": 0,
-  "isFeatured": false,
-  "isForeclosure": false,
-  "latitude": 30.385963,
-  "longitude": -97.66011,
-  "detailUrl": "https://www.zillow.com/homedetails/1117-Gatehouse-Dr-Austin-TX-78753/29435237_zpid/",
-  "imgSrc": "https://photos.zillowstatic.com/fp/0b13c8e0ba3d8edc327ed404ffb9834a-p_e.jpg",
-  "photos": [
-    "https://photos.zillowstatic.com/fp/0b13c8e0ba3d8edc327ed404ffb9834a-p_e.jpg",
-    "https://photos.zillowstatic.com/fp/db87942ec25692ef055906346fa19730-p_e.jpg"
-  ],
-  "brokerName": "Austin Bee Realty",
-  "hasOpenHouse": true,
-  "openHouseDate": "2026-10-25T13:00:00",
-  "livingArea": 1387,
-  "lotSize": 0.35109999999999997,
-  "has3DModel": false,
+  "has3dTour": false,
   "hasVideo": false,
-  "isZillowOwned": false,
-  "isShowcaseListing": false,
-  "isFeaturedListing": false,
+  "brokerName": "All City Real Estate Ltd. Co",
+  "photos": [
+    "https://photos.zillowstatic.com/fp/0c0e314b42d0fa0ff4bc615d28e575f1-p_e.jpg",
+    "https://photos.zillowstatic.com/fp/3c318ec7804cc360f6d4d54712b1577d-p_e.jpg"
+  ],
+  "photoCount": 27,
+  "propertyUrl": "https://www.zillow.com/homedetails/208-W-Garrett-Run-Austin-TX-78753/29430368_zpid/",
+  "street": "208 W Garrett Run",
+  "city": "Austin",
+  "state": "TX",
+  "zipcode": "78753",
+  "latitude": 30.368814,
+  "longitude": -97.68911,
+  "zpid": "29430368",
+  "scrapedAt": "2026-12-26T08:07:40Z",
+  "taxAssessedValue": 290257,
+  "addressStreet": "208 W Garrett Run",
+  "addressCity": "Austin",
+  "addressState": "TX",
   ...
 ```
 

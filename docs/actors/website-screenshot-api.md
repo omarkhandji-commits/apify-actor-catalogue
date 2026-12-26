@@ -20,7 +20,7 @@ Website screenshot generator API: full-page or viewport PNG, JPEG or PDF of any 
 | **You get** | One row per page: a public link to the PNG, JPEG or PDF file, the final URL, HTTP status, page title and load time |
 | **It costs** | $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB). The first 5 screenshots of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to sites. Very long pages are cut at 12,000 pixels |
-| **What others don't do** | Hides cookie banners, blocks ads and loads lazy images before the shot, and pages it refuses to capture are free. |
+| **What you also get** | Consent walls hidden, empty ad boxes closed, lazy images loaded, the real page height, and a clear mark when a long page was cut. Pages that a site refuses are free. |
 
 ## Input fields
 
@@ -35,8 +35,8 @@ Website screenshot generator API: full-page or viewport PNG, JPEG or PDF of any 
 | `format` | string | File type. Default: `"png"`. |
 | `quality` | integer | 10 to 100. Default: `80`. |
 | `darkMode` | boolean | Ask the site for its dark theme (prefers-color-scheme: dark). Default: `false`. |
-| `hideCookieBanners` | boolean | Hide the consent pop-ups of the common consent tools. Default: `true`. |
-| `blockAds` | boolean | Drop requests to common ad and tracking networks. Default: `true`. |
+| `hideCookieBanners` | boolean | Hide consent pop-ups and cookie walls, and unlock the page behind them. Default: `true`. |
+| `blockAds` | boolean | Drop requests to common ad and tracking networks, and close the empty boxes they leave. Default: `true`. |
 | `scrollToBottom` | boolean | Scroll down the page before a full-page capture so images that load on scroll appear. Default: `true`. |
 | `delayAfterScrolling` | integer | Wait this long after scrolling to the bottom, before the capture. 0 to 300,000. Default: `0`. |
 | `waitUntilNetworkIdleAfterScroll` | boolean | After scrolling, wait until the page stops loading (lazy images, feeds) before the capture. Default: `false`. |

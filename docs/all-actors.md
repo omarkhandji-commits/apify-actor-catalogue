@@ -99,7 +99,7 @@ The complete list of **102 public Actors**, with what each one returns and its c
 | Actor | What you get | Price |
 |---|---|---|
 | [Redfin Search Scraper - Homes for Sale, Prices, Photos](https://apify.com/om_kh/redfin-scraper) | Search Redfin homes for sale by city or ZIP. Compare beds, baths, square feet, asking price and price per square foot against the area median. Check photos, HOA fees and days on market where available. No login to Redfin. $0.40 per 1,000 homes + $0.001 per run. | **$0.40 per 1,000 homes**, + $0.001 per run |
-| [Zillow Scraper API - Listings, Zestimate, Price Cuts, ZIP](https://apify.com/om_kh/zillow-listings-scraper) | Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, tax value, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included. | $0.30 per 1,000 listings + $0.001 per run |
+| [Zillow Scraper API - Listings, Zestimate, Price Cuts, ZIP](https://apify.com/om_kh/zillow-listings-scraper) | Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, baths, area, lot size, status, Zestimate, rent Zestimate, price per sqft, broker. Monitor mode flags new listings, price cuts, sold homes. No login. $0.30/1K listings. All supplier fields included. | $0.30 per 1,000 listings + $0.001 per run |
 
 ## SEO & trends
 
