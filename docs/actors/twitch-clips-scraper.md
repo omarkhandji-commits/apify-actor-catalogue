@@ -1,13 +1,13 @@
 ---
 title: "Twitch Clips Scraper - Clips, View Counts, Creator Names"
-description: "Scrape Twitch clips for any channel or game: clip title, URL, creator, view count, duration, game and creation date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login. Built for esports research, creator discovery and highlight curation. $1/1K clips."
+description: "Scrape Twitch clips for any channel or game: clip title, URL, creator, views, duration, game, date and link to the full video. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login. Built for esports research, creator discovery and highlight curation. $1/1K clips."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Twitch Clips Scraper - Clips, View Counts, Creator Names
 
-Scrape Twitch clips for any channel or game: clip title, URL, creator, view count, duration, game and creation date. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login. Built for esports research, creator discovery and highlight curation. $1/1K clips.
+Scrape Twitch clips for any channel or game: clip title, URL, creator, views, duration, game, date and link to the full video. Export to JSON, CSV or Excel, or call it from the API, n8n or Make. No login. Built for esports research, creator discovery and highlight curation. $1/1K clips.
 
 **Run it on Apify:** [https://apify.com/om_kh/twitch-clips-scraper](https://apify.com/om_kh/twitch-clips-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -15,17 +15,20 @@ Scrape Twitch clips for any channel or game: clip title, URL, creator, view coun
 
 | | |
 |---|---|
-| **You give** | Twitch channels or games |
+| **You give** | Twitch channels or games, the period and how many clips you want |
 | **We do** | Read their clips |
-| **You get** | One row per clip: title, link, creator, game, view count, length, clipper and date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 clips + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/twitch-scraper` that this robot runs for you, at its own price (about $3.45 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **You get** | One row per clip, most viewed first: title, link, creator, game, view count, length, clipper, date, language, the channel's follower count and the link to the full video at the right second, plus every field the supplier returns (`source_data`) |
+| **It costs** | $1 per 1,000 clips + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `topapi/twitch-scraper` that this robot runs for you, at its own price (about $0.45 per 1,000 results), so about **$1.45 per 1,000 in total**. If it returns nothing for a channel, `automation-lab/twitch-scraper` is asked instead (about $3.45 per 1,000). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Twitch or download the videos |
 
 ## Input fields
 
 | Field | Type | What it does |
 |---|---|---|
-| `channels` | array | Twitch channel usernames to monitor for new clips. |
+| `channels` | array | Twitch channel names or links. |
+| `games` | array | Games or Twitch categories, as Twitch writes them, for example Minecraft or Just Chatting. |
+| `period` | string | Clips made in this period. Default: `"week"`. |
+| `maxClips` | integer | The most clips to return for each channel or game, most viewed first. Default: `20`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
