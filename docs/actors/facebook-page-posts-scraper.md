@@ -70,7 +70,7 @@ Not necessarily. Only posts returned by the provider are included. Check the pub
 |---|---|---|
 | `pageUrls` | array | Full public Facebook page URLs to monitor for new posts. |
 | `maxResults` | integer | How many results to read for each page: 1 to 300. Default: `15`. |
-| `fastMode` | boolean | On: usually 7 to 20 seconds for up to 25 posts, with video views and plays, hashtags and the top comment. Default: `false`. |
+| `fastMode` | boolean | On: about 25 to 30 seconds for 25 posts, with video views and plays, hashtags and the top comment. Default: `false`. |
 | `onlyPostsNewerThan` | string | A date like 2026-01-01, or a period like 2 weeks or 3 months. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
