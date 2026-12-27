@@ -13,7 +13,7 @@ Use the **11st Korea Product Scraper**. Give it search words in Korean or Englis
 (ranking, popular, lowest price, highest price, best selling, most reviews, newest) and an optional price range in won.
 It returns one row per unique product: price in won, list price, discount, brand, seller, sales count, rating, review
 count, delivery text, sold-out, "11st lowest price" and "30-day low" flags, image and link. Ads are flagged or removed.
-$4 per 1,000 products, the first 10 of every run free. No login, no Korean proxy to set up.
+$0.90 per 1,000 products + $0.001 per run, the first 10 of every run free. No login, no Korean proxy to set up.
 
 **Try it:** [11st Korea Product Scraper on Apify](https://apify.com/om_kh/11st-korea-product-scraper) — click *Try for free*, the input is prefilled.
 
@@ -90,7 +90,7 @@ Real row, read on 15 October 2026 (search 선크림, sort best selling):
 
 ## Price
 
-$0.004 per product ($4 per 1,000), no start fee, first 10 products of every run free. Searches with no product and 11st
+$0.90 per 1,000 products + $0.001 per run, first 10 products of every run free. Searches with no product and 11st
 outages are never charged. Paid Apify plans get lower tier prices.
 
 ## Questions
