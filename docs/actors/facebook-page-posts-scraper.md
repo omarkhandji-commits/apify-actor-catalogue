@@ -61,7 +61,7 @@ Not necessarily. Only posts returned by the provider are included. Check the pub
 | **You give** | Public Facebook page links |
 | **We do** | Read the page's posts |
 | **You get** | One row per post: text, link, date, reactions by type, comments, shares, video length, page followers and engagement rate, plus every field the supplier returns (`source_data`). **Added by us:** engagement per post (reactions + comments + shares) and its rate against the page's followers |
-| **It costs** | $2.33 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `memo23/facebook-page-posts-scraper` that this robot runs for you, at its own price (about $0.99 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.33 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor that this robot runs for you, at its own price: `memo23/facebook-page-posts-scraper` (about $0.99 per 1,000 results), or `topapi/facebook-page-posts-scraper` in fast mode (about $1.20 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook or read private profiles and groups |
 
 ## Input fields
@@ -70,6 +70,7 @@ Not necessarily. Only posts returned by the provider are included. Check the pub
 |---|---|---|
 | `pageUrls` | array | Full public Facebook page URLs to monitor for new posts. |
 | `maxResults` | integer | How many results to read for each page: 1 to 300. Default: `15`. |
+| `fastMode` | boolean | On: usually 7 to 20 seconds for up to 25 posts, with video views and plays, hashtags and the top comment. Default: `false`. |
 | `onlyPostsNewerThan` | string | A date like 2026-01-01, or a period like 2 weeks or 3 months. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
@@ -134,7 +135,8 @@ client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/facebook-page-posts-scraper").call(run_input={
     "pageUrls": [
         "https://www.facebook.com/nike"
-    ]
+    ],
+    "fastMode": true
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
@@ -145,7 +147,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~facebook-page-posts-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"pageUrls": ["https://www.facebook.com/nike"]}'
+  -d '{"pageUrls": ["https://www.facebook.com/nike"], "fastMode": true}'
 ```
 
 ## Use it from an AI agent (MCP)
