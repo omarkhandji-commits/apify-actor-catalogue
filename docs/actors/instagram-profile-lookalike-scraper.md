@@ -53,7 +53,7 @@ No. Related profiles are candidates. Open their recent content to check the subj
 | **You give** | One Instagram profile |
 | **We do** | Find accounts similar to it and measure each one |
 | **You get** | One row per similar account: followers, following, posts, business flag, verified badge, category, bio, e-mails and social links written in the bio, every bio link, profile photo, website, engagement rate, median recent likes and last post date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.007 per profile + $0.0008 per recent post + $0.001 per run. Apify also bills the supplier Actor `apify/instagram-scraper` that this robot runs for you, at its own price (about $2.70 per 1,000 results). An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.007 per profile + $0.0008 per recent post + $0.001 per run. Apify also bills the two supplier Actors this robot runs for you: `apify/instagram-scraper` (about $2.70 per 1,000 profiles) and, to find the similar accounts, `deepmine/instagram-similar-accounts` (about $0.39 per 1,000), at their own prices. An item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Instagram or read private accounts |
 | **What others don't do** | Each similar account comes with followers, engagement rate, bio contact and verification level, not just a username. Monitor mode returns only new lookalikes. |
 
@@ -61,9 +61,10 @@ No. Related profiles are candidates. Open their recent content to check the subj
 
 | Field | Type | What it does |
 |---|---|---|
-| `usernames` | array | Instagram usernames or full profile URLs. Default: `["nasa"]`. |
+| `seedForLookalike` | string | One Instagram username. Default: `"natgeo"`. |
+| `maxResults` | integer | The most profiles this run returns, all included. Default: `25`. |
+| `usernames` | array | Instagram usernames or full profile URLs to read as they are, without looking for similar accounts. |
 | `profileUrls` | array | Full Instagram profile URLs, if you have them instead of bare usernames. |
-| `seedForLookalike` | string | One username whose Instagram-suggested similar accounts should also be fetched. |
 | `lookalikeDepth` | integer | How many levels of similar accounts to expand from the seed. Default: `1`. |
 | `includeRecentPosts` | boolean | Attach each profile's recent posts (likes, comments, date). Default: `false`. |
 | `recentPostsCount` | integer | How many recent posts to attach per profile, when enabled. Default: `12`. |
@@ -113,9 +114,8 @@ from apify_client import ApifyClient
 
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/instagram-profile-lookalike-scraper").call(run_input={
-    "usernames": [
-        "nasa"
-    ]
+    "seedForLookalike": "natgeo",
+    "maxResults": 10
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
@@ -126,7 +126,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~instagram-profile-lookalike-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"usernames": ["nasa"]}'
+  -d '{"seedForLookalike": "natgeo", "maxResults": 10}'
 ```
 
 ## Use it from an AI agent (MCP)

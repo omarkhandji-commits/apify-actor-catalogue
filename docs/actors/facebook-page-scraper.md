@@ -74,7 +74,7 @@ A row as shown in the Actor's README:
   "facebookId": "100044541544829",
   "record_id": "facebook:nike",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New since the last check (a first run returns every item as new)."
 }
 ```
 

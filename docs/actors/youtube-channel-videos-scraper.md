@@ -118,7 +118,7 @@ A row as shown in the Actor's README:
   "url": "https://www.youtube.com/watch?v=AoN1K4c7VKE",
   "record_id": "AoN1K4c7VKE",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New since the last check (a first run returns every item as new)."
 }
 ```
 

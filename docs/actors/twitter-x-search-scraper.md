@@ -50,7 +50,7 @@ No. A complaint can be a request for support. Review the linked post and count o
 | **You give** | Keywords, hashtags or X search queries |
 | **We do** | Search X (Twitter), then clean and check every post |
 | **You get** | One row per post: text, link, author, likes, reposts, replies and date, as JSON, CSV or Excel, plus every field the supplier returns (`source_data`). **Added by us:** a buying signal on every post (looking for a tool, leaving a competitor, complaining) with a short plain-English reason |
-| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.15 per 1,000), so about **$0.47 per 1,000 in total**. The first 10 results of every run are free of this robot's fee |
+| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.15 per 1,000), so about **$0.47 per 1,000 in total**. When that supplier is busy, a second one (`apidojo/tweet-scraper`, about $0.40 per 1,000) answers instead, so about $0.72 in total. The first 10 results of every run are free of this robot's fee |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields
@@ -58,9 +58,11 @@ No. A complaint can be a request for support. Review the linked post and count o
 | Field | Type | What it does |
 |---|---|---|
 | `keywords` | array | Brand, product or keyword phrases to monitor across X/Twitter search. |
+| `maxResults` | integer | How many results to read for each search: 1 to 500. Default: `20`. |
+| `sortBy` | string | Newest first, top posts, or both without duplicates. Default: `"Latest"`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

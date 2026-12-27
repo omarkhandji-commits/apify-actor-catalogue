@@ -26,9 +26,13 @@ Indeed jobs scraper API: listings for any title or location with full descriptio
 | Field | Type | What it does |
 |---|---|---|
 | `jobQueries` | array | Job titles, roles, or company names to monitor on Indeed. |
+| `maxResults` | integer | How many results to read for each search: 1 to 1,000. Default: `50`. |
+| `country` | string | Which Indeed site to search. Default: `"us"`. |
+| `location` | string | For example London, Texas, 75001 or remote. |
+| `postedWithinDays` | string | Only jobs published in this period. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

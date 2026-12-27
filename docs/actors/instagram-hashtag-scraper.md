@@ -74,9 +74,10 @@ No. A public tag can be used by anyone. Check the content and any available part
 | Field | Type | What it does |
 |---|---|---|
 | `hashtags` | array | Hashtags to monitor (with or without the # sign). Default: `["yourbrand", "campaignhashtag"]`. |
+| `maxResults` | integer | How many results to read for each hashtag: 1 to 300. Default: `25`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

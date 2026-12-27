@@ -27,6 +27,7 @@ Bulk-download Glassdoor employee reviews for any company: rating, sub-ratings, p
 | Field | Type | What it does |
 |---|---|---|
 | `companies` | array | Paste the company's Glassdoor reviews URL (e.g. https://www.glassdoor.com/Reviews/Google-Reviews-E9079.htm): this uses a source that costs about $0.05 per 1,000 reviews. |
+| `maxResults` | integer | How many of the newest reviews to get for each Glassdoor reviews URL (1 to 500). Default: `20`. |
 | `currentReviews` | array | Skip the chained fetch and pass review data directly (no upstream call, no fetch fee). |
 | `previousReviews` | array | Prior-run reviews; used to compute the delta when not in persistent monitor mode. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |

@@ -25,12 +25,13 @@ Scrape Amazon search results or category pages: title, ASIN, price, rating, revi
 
 | Field | Type | What it does |
 |---|---|---|
-| `searchUrls` | array | Amazon search or category URLs to monitor for new products. |
+| `searchUrls` | array | Plain words such as standing desk (searched on amazon.com), or the link of an Amazon search or category page in any country. |
+| `maxResults` | integer | How many results to read for each search: 1 to 100. Default: `15`. |
 | `includePriceChanges` | boolean | With monitoring on: besides the new products, also deliver products already seen whose price changed by at least the percentage below. Default: `false`. |
 | `minPriceChangePct` | number | Used with the option above: a product is delivered again when its price moved by at least this percentage. Default: `5`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

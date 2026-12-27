@@ -58,8 +58,8 @@ A row as shown in the Actor's README:
     "pescatarian"
   ],
   "difficulty": 2,
-  "prepTimeMinutes": 40,
-  "totalTimeMinutes": 10,
+  "prepTimeMinutes": 10,
+  "totalTimeMinutes": 40,
   "ratingsCount": 0,
   "favorites": 0,
   "servings": 2,

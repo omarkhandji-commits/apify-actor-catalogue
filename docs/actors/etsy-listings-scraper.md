@@ -82,7 +82,7 @@ A row as shown in the Actor's README:
   "scrapedAt": "2026-10-26T18:12:33Z",
   "record_id": "1016875279",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New listing at 31.50 USD."
 }
 ```
 

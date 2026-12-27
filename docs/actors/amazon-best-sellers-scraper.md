@@ -26,11 +26,12 @@ Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, review
 | Field | Type | What it does |
 |---|---|---|
 | `categoryUrls` | array | Amazon Best Sellers category URLs to monitor for new entrants. |
+| `maxResults` | integer | How many results to read for each category: 1 to 100. Default: `20`. |
 | `includeRankMovers` | boolean | With monitoring on: besides the new entrants, also deliver products already seen whose rank moved by at least the number of places below. Default: `false`. |
 | `minRankMove` | integer | Used with the option above: a product is delivered again when it moved up or down by at least this many places. Default: `3`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

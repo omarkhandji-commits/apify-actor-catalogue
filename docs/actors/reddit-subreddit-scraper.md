@@ -35,10 +35,14 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | Field | Type | What it does |
 |---|---|---|
 | `subreddits` | array | Subreddit names to watch (with or without the r/ prefix), e.g. 'SaaS' or 'r/startups'. |
-| `includeComments` | boolean | Return Reddit comments as well as posts. Default: `false`. |
+| `maxResults` | integer | How many results to read for each subreddit: 1 to 500. Default: `15`. |
+| `sortBy` | string | Newest first, hot, top or rising. Default: `"new"`. |
+| `timeRange` | string | Used only with the Top order. Default: `"month"`. |
+| `includeComments` | boolean | Return the comments under each post as well. Default: `false`. |
+| `maxCommentsPerPost` | integer | Used when comments are on: how many comments to read under each post, 1 to 100. Default: `2`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

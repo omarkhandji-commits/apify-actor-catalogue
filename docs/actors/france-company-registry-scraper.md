@@ -28,8 +28,8 @@ French company registry API (Sirene): look up a name or SIREN, or search 26M com
 |---|---|---|
 | `companyNames` | array | Company names to verify against the French Sirene registry. Default: `["Danone"]`. |
 | `sirenNumbers` | array | SIREN registration numbers, if you have them instead of names. |
-| `includeOfficers` | boolean | Reserved for future use pending live schema confirmation. Default: `false`. |
-| `includeFilings` | boolean | Reserved for future use pending live schema confirmation. Default: `false`. |
+| `includeOfficers` | boolean | Kept for older integrations: officers are always delivered. Default: `false`. |
+| `includeFilings` | boolean | Kept for older integrations: this register does not publish the list of filings. Default: `false`. |
 | `includeFinancialHistory` | boolean | Add up to 10 years of filed accounts per company: revenue, net income, EBITDA, EBIT, gross margin, debt, liquidity and equity ratios, customer and supplier credit days. Default: `true`. |
 | `searchQuery` | string | Search the whole register by name, address or director: boulangerie Lyon, Bernard Arnault. |
 | `department` | string | Two-digit code: 75 Paris, 69 Rhône, 13 Bouches-du-Rhône. |

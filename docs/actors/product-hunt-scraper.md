@@ -70,9 +70,10 @@ The following keys also appeared in our test. A different search or source may o
 | Field | Type | What it does |
 |---|---|---|
 | `targets` | array | Each target is either 'daily' (today's leaderboard) or a Product Hunt topic slug: artificial-intelligence, developer-tools, productivity, saas, marketing, design-tools, no-code, fintech, web3, social-media, e-commerce, analytics,…. Default: `["daily"]`. |
+| `maxResults` | integer | How many results to read for each target: 1 to 100. Default: `30`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

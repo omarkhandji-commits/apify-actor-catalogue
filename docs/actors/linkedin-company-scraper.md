@@ -122,7 +122,7 @@ A row as shown in the Actor's README:
   "searchInput": "Stripe",
   "record_id": "linkedin:Stripe",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New since the last check (a first run returns every item as new)."
 }
 ```
 

@@ -27,6 +27,7 @@ Bulk-download G2 reviews for any software product: rating, title, review text, e
 | Field | Type | What it does |
 |---|---|---|
 | `productUrls` | array | G2 product page URLs to monitor for new reviews. |
+| `maxResults` | integer | How many of the newest reviews to get for each product (1 to 200). Default: `10`. |
 | `currentReviews` | array | Skip the chained fetch and pass review data directly. |
 | `previousReviews` | array | Reviews from the prior run; used to identify new feedback when not using persistent monitor mode. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |

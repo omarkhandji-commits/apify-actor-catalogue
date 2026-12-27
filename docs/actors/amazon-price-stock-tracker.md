@@ -78,7 +78,7 @@ A row as shown in the Actor's README:
   "source": "shopify",
   "record_id": "allbirds-slipper:41268090306640",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New listing at 75.00."
 }
 ```
 

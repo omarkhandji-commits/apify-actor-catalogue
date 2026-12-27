@@ -80,10 +80,14 @@ No. Look for a concrete request or stated problem. A sentiment label is a review
 | Field | Type | What it does |
 |---|---|---|
 | `keywords` | array | Brand, product, or competitor keywords to monitor across Reddit posts. |
-| `includeComments` | boolean | Return Reddit comments as well as posts. Default: `false`. |
+| `maxResults` | integer | How many results to read for each keyword: 1 to 500. Default: `15`. |
+| `sortBy` | string | Newest first, or the best match for your words. Default: `"new"`. |
+| `timeRange` | string | Only posts from this period. Default: `"all"`. |
+| `includeComments` | boolean | Return the comments under each post as well. Default: `false`. |
+| `maxCommentsPerPost` | integer | Used when comments are on: how many comments to read under each post, 1 to 100. Default: `2`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

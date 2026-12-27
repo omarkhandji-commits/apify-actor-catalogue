@@ -27,6 +27,8 @@ eBay sold listing prices scraper: scrape completed eBay sales for any search: so
 | Field | Type | What it does |
 |---|---|---|
 | `searchKeywords` | array | Search keywords (e.g. a product name) to monitor eBay sold listings for. |
+| `maxResults` | integer | How many recent sold listings to get for each keyword (1 to 500). Default: `50`. |
+| `ebaySite` | string | Which eBay to search. Default: `"ebay.com"`. |
 | `currentProducts` | array | Skip the chained fetch and pass listing data directly. |
 | `previousProducts` | array | Prior-run records; used to compute changes when not in persistent monitor mode. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
@@ -76,7 +78,7 @@ A row as shown in the Actor's README:
   "bidCount": 14,
   "record_id": "117473877410",
   "change_type": "new",
-  "why_it_matters": "A tracked item changed."
+  "why_it_matters": "New listing at 365.00 USD."
 }
 ```
 

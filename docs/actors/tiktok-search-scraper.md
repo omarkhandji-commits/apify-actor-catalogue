@@ -27,9 +27,12 @@ TikTok keyword search scraper: scrape TikTok search results for any keyword: cap
 | Field | Type | What it does |
 |---|---|---|
 | `keywords` | array | Brand, product or keyword phrases to monitor across TikTok search. Default: `["your brand", "competitor name"]`. |
+| `maxResults` | integer | How many results to read for each search: 1 to 500. Default: `20`. |
+| `sortBy` | string | TikTok's own order, newest, most viewed or most liked. Default: `"relevance"`. |
+| `postedWithin` | string | Only videos from this period. Default: `"allTime"`. |
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
+| `sources` | array | Kept for older integrations. You can ignore it. |
 | `monitorEnabled` | boolean | The first monitored run saves a baseline and delivers no rows (the monitoring check fee still applies). An item published more than 7 days before your previous run is not counted as new. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 

@@ -106,9 +106,10 @@ Keep it blank. A missing value does not establish that nobody saw the post.
 | Field | Type | What it does |
 |---|---|---|
 | `handles` | array | X/Twitter handles to monitor for new posts (with or without the @ sign). |
+| `maxResults` | integer | How many results to read for each profile: 1 to 500. Default: `20`. |
 | `currentItems` | array | Skip the chained fetch and pass posts directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained X/Twitter actor", "authorization": "publi`. |
+| `sources` | array | Kept for older integrations. Default: `[{"name": "Chained X/Twitter actor", "authorization": "publi`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
 
