@@ -60,7 +60,7 @@ No. An active ad or a long run does not prove performance. This example shows cr
 |---|---|
 | **You give** | Facebook page names |
 | **We do** | Read the advertiser's ads in Meta's public Ad Library |
-| **You get** | One row per ad: text, headline, call to action, landing page, format, platforms (Facebook, Instagram...), impressions band, page likes and dates, plus every field the supplier returns (`source_data`) |
+| **You get** | One row per ad: text, headline, call to action, landing page, format, platforms (Facebook, Instagram...), impressions band, page likes and dates, a direct link to the ad in Meta's library, plus every field the supplier returns (`source_data`) |
 | **It costs** | $1.95 per 1,000 ads + $0.001 per run. Optional scheduled monitoring: +$0.006 per check (one-off runs never pay it). Apify also bills the supplier Actor `jmlp/meta-ad-library-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook |
 | **What others don't do** | Monitor mode compares each run with the last one: new ads, edited creatives, ads that stopped, and a long-running ad flag (a likely winner), instead of a one-off dump. |
@@ -89,6 +89,7 @@ A row as shown in the Actor's README:
   "landing_url": "https://www.nike.com.br/busca?term=initiator",
   "is_active": true,
   "start_date": "2026-08-14T07:00:00Z",
+  "ad_library_url": "https://www.facebook.com/ads/library/?id=1077427058038979",
   "ad_archive_id": "1077427058038979",
   "page_id": "15087023444",
   "has_user_reported": "(hidden here)",
@@ -126,7 +127,6 @@ A row as shown in the Actor's README:
     "initiator - Nike",
     "initiator - Nike"
   ],
-  "snapshot_cta_text": "Shop now",
   ...
 ```
 

@@ -17,7 +17,7 @@ Compare two ad-creative snapshots and get back only what changed: new ads, edite
 |---|---|
 | **You give** | Two snapshots of your own ad records (before and after) |
 | **We do** | Compare them and keep only what changed |
-| **You get** | One row per change: new ad, edited copy, swapped landing page or dropped ad, with the advertiser, headline, landing page and why it matters |
+| **You get** | One row per change: new ad, edited copy, swapped landing page or dropped ad. An edited ad says which field changed (`changed_fields`) and what it said before (`previous_values`) |
 | **It costs** | $2 per 1,000 changed ads + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Fetch ads from Facebook: you bring the records (for that, use our Facebook Ads Library Scraper) |
 | **What others don't do** | Compares two snapshots of ad creatives and returns only what changed: new ads, edited copy or landing page, and ads that stopped. Long-running ads are flagged as likely winners. |
@@ -44,11 +44,16 @@ A row as shown in the Actor's README:
   "headline": "50% off today",
   "landing_url": "https://example.com/sale",
   "record_id": "123",
-  "creative_fingerprint": "3684e372abdc2c956df96e4f75a823c482bb5b236be448fa742ae825312e485f",
-  "change_type": "new",
+  "change_type": "changed",
+  "changed_fields": [
+    "headline"
+  ],
+  "previous_values": {
+    "headline": "30% off today"
+  },
   "runs_seen": 0,
   "long_running_creative": false,
-  "why_it_matters": "Competitor launched a new ad — see what they're pushing."
+  "why_it_matters": "Competitor changed an ad's headline — a signal they're iterating."
 }
 ```
 

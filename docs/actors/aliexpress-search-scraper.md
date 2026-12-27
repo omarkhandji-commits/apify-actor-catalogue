@@ -25,10 +25,10 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 |---|---|
 | **You give** | Search words (`phone case`) or AliExpress search links |
 | **We do** | Read AliExpress search results, logged out, with your price, rating and order filters |
-| **You get** | One row per product (up to 3,000 per search): the seller's real price, list price, discount, rating, units sold when disclosed, Choice flag, delivery estimate and badges, with ads flagged |
+| **You get** | One row per product (up to 3,000 per search): the seller's own price, the price displayed on the page, list price, discount, rating, units sold when disclosed, Choice flag, delivery days and dates when shown, badges, with ads flagged |
 | **It costs** | $1.50 per 1,000 products, + $0.001 per run. The first 10 products of every run are free; searches with no product and AliExpress outages are not charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Open product pages, so there are no variants and no reviews |
-| **What others don't do** | Returns the seller's real price, not the new-shopper teaser price, and flags sponsored results, so the numbers match what a normal buyer pays. |
+| **What others don't do** | Gives the seller's own price next to the displayed promotional price, and flags sponsored results, so a one-time deal does not distort your price research. |
 
 ## Input fields
 
@@ -38,8 +38,8 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | `searchUrls` | array | Paste AliExpress search links (aliexpress.com/w/wholesale-...html); the search words are read from the link. |
 | `maxProductsPerSearch` | integer | Unique products per search (repeats removed). Default: `100`. |
 | `sortBy` | string | The AliExpress sort orders. Default: `"best_match"`. |
-| `minPrice` | number | Only products whose seller price is at or above this. |
-| `maxPrice` | number | Only products whose seller price is at or below this. |
+| `minPrice` | number | Only products whose seller price (price, not displayedPrice) is at or above this. |
+| `maxPrice` | number | Only products whose seller price (price, not displayedPrice) is at or below this. |
 | `minRating` | number | Only products rated at least this (0 to 5). |
 | `minOrders` | integer | Only products sold at least this many times. |
 | `includeSponsored` | boolean | Keep the products AliExpress shows as ads. Default: `true`. |

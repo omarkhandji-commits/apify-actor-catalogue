@@ -45,7 +45,7 @@ The tracker builds a history from your observations. A first price is a baseline
 |---|---|
 | **You give** | Amazon ASINs or Shopify product links |
 | **We do** | Read each product's current price and stock, and compare with your last run |
-| **You get** | One row per product: name, price, in stock or not, store, link, and what changed (price drop, restock), plus every field the supplier returns (`source_data`) |
+| **You get** | One row per product: name, price, in stock or not, store, link, and what changed (price drop, restock). Shopify rows add the price before discount, discount %, photo, brand, product type and SKU when the store publishes them, plus every field the supplier returns (`source_data`) |
 | **It costs** | **$0.50 per 1,000 products** ($0.0005 each), no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `delicious_zebu/amazon-product-details-scraper` that this robot runs for you, at its own price ($2.50 per 1,000 products on the free plan, $1.50 on paid plans). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Amazon or buy anything. A price history builds up only if you run it on a schedule |
 | **What others don't do** | Amazon and Shopify products in the same run. Monitor mode builds the price history for you: price drops and rises with the percentage, back in stock, out of stock, and whether the price is the lowest ever seen. |
@@ -70,15 +70,23 @@ A row as shown in the Actor's README:
 
 ```json
 {
-  "product_id": "allbirds-slipper:41268090306640",
-  "name": "(hidden here)",
-  "price": 75,
-  "in_stock": true,
-  "source_url": "https://allbirds.com/products/allbirds-slipper",
+  "product_id": "mens-golf-dasher-blizzard-burnt-olive:41271028416592",
+  "name": "Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole) — 8",
+  "price": 105.0,
+  "currency": "USD",
+  "in_stock": false,
+  "source_url": "https://allbirds.com/products/mens-golf-dasher-blizzard-burnt-olive",
   "source": "shopify",
-  "record_id": "allbirds-slipper:41268090306640",
+  "compare_at_price": 150.0,
+  "discount_pct": 30,
+  "on_sale": true,
+  "image_url": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12456_26Q1_Golf-Dasher-Blizzard-Burnt-Olive-Medium-Gm_PDP_LEFT_b0afba41-32ae-4837-8cd2-0458cac0c22b.png?v=1765238044",
+  "brand": "Allbirds",
+  "product_type": "Shoes",
+  "sku": "A12457M080",
+  "record_id": "mens-golf-dasher-blizzard-burnt-olive:41271028416592",
   "change_type": "new",
-  "why_it_matters": "New listing at 75.00."
+  "why_it_matters": "New listing at 105.00."
 }
 ```
 

@@ -43,9 +43,9 @@ No. It checks the mail setup for the domain. Confirm the evidence and whether yo
 
 | | |
 |---|---|
-| **You give** | Company domains or names |
-| **We do** | Find and verify business emails for each company |
-| **You get** | One row per company: verified business emails with a confidence score, mail-server check, role type and the source where each was found |
+| **You give** | Company website addresses (up to 100 per run) |
+| **We do** | Read the page you give, then up to 3 contact, about or support pages of the same site, and check that the domain can receive mail |
+| **You get** | One row per company, with up to 20 business emails found on its site: a confidence score, mail-server check, role type and the source where each was found |
 | **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; the first 5 of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Send emails for you |
 | **What others don't do** | Verified emails with a confidence score, MX check, role type and evidence source, and you are charged only for verified leads. |
@@ -54,7 +54,7 @@ No. It checks the mail setup for the domain. Confirm the evidence and whether yo
 
 | Field | Type | What it does |
 |---|---|---|
-| `websiteUrls` | array | Optional HTTP(S) URLs. |
+| `websiteUrls` | array | Company websites or contact pages, up to 100 per run. |
 | `candidates` | array | Optional pre-collected candidates. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Customer CRM export", "authorization": "customer_`. |
 | `monitorEnabled` | boolean | On the first monitored run, This Actor saves a free baseline. Default: `false`. |
@@ -79,7 +79,8 @@ A row as shown in the Actor's README:
       "isDeliverable": true,
       "isDisposable": false,
       "isRoleAccount": false,
-      "isSafeToSend": true
+      "isSafeToSend": true,
+      "source_url": "https://basecamp.com"
     }
   ],
   "confidence": 0.9

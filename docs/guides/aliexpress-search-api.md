@@ -1,6 +1,6 @@
 ---
 title: "AliExpress Search API — Real Seller Prices, Units Sold, Ratings"
-description: "Get AliExpress products for any keyword with the seller's real price (not the new-shopper teaser), units sold, rating, photos, free shipping and delivery estimate, as JSON or CSV. Tested against the most-used scraper."
+description: "Get AliExpress products for any keyword with the seller's own price and the price displayed on the page, units sold, rating, photos, free shipping and delivery estimate, as JSON or CSV. Tested against the most-used scraper."
 ---
 
 [← All guides](index.md) · [All Actors](../all-actors.md)
@@ -11,13 +11,14 @@ description: "Get AliExpress products for any keyword with the seller's real pri
 
 Use the **AliExpress Search Scraper**. Give it keywords or AliExpress search links, pick a sort (best match, most
 orders, price low or high) and optional filters (price range in USD, minimum rating, minimum units sold). It returns
-one row per unique product with the **seller's real price**, list price, discount, rating, units sold, Choice flag,
-delivery estimate and badges such as "Lowest price in 90 days", with ads flagged or removed. Up to 3,000 products per
-search. $3 per 1,000 products, the first 10 of every run free. No login.
+one row per unique product with the **seller's own price**, the **price displayed on the page**, list price, discount, rating, units sold, Choice flag,
+delivery days and dates when shown, and badges such as "Lowest price in 90 days", with ads flagged or removed. Up to 3,000 products per
+search. $1.50 per 1,000 products + $0.001 per run, the first 10 of every run free. No login.
 
 Why "real price": AliExpress shows logged-out visitors a one-time new-shopper deal on many products (on 15 October
-2026, 40-55% of "phone case" results showed $0.33 to $1.09 teasers). This Actor returns the seller's normal price in
-`price` and the teaser apart in `newShopperPrice`.
+2026, 40-55% of "phone case" results showed $0.33 to $1.09 teasers). This Actor returns the seller's own price, before
+AliExpress promotions, in `price`, and the price shown on the page in `displayedPrice`. That second one can be a deal kept for
+new shoppers; when AliExpress says so, it is also in `newShopperPrice`.
 
 **Try it:** [AliExpress Search Scraper on Apify](https://apify.com/om_kh/aliexpress-search-scraper) — click *Try for free*, the input is prefilled.
 
@@ -29,11 +30,11 @@ the shown price returns that teaser. Measured on 2026-10-17 on "wireless earbuds
 | | AliExpress Search Scraper (om_kh) | kawsar AliExpress Search Scraper (most used, 1,677 users) |
 |---|---|---|
 | Prices that are new-shopper teasers | **0** (teaser kept in `newShopperPrice`) | **19 of 48**, 16 under $2 |
-| Median price | **$13.25** | $4.43 |
+| Median price | **$13.25** (seller's own price) | $4.43 (displayed price) |
 | Units sold | 47 of 48 | 44 of 48 |
 | Photo gallery | 48 of 48 | 48 of 48 |
 | Runs that succeed (30 days) | 100% | 84% |
-| Price per 1,000 products | **$3** | $8 |
+| Price per 1,000 products | **$1.50** | $8 |
 
 For dropshipping or resale research, a teaser price makes margins look about 3 times better than they are.
 

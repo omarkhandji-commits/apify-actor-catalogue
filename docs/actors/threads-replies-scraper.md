@@ -16,7 +16,7 @@ Threads replies scraper API: every reply under any public Threads post - text, a
 | | |
 |---|---|
 | **You give** | Links to public Threads posts |
-| **We do** | Read every reply Threads shows without an account, top or most recent first |
+| **We do** | Read the replies Threads shows without an account, top or most recent first. If the first list ends before your maximum, read the other order, then the replies under the author's own follow-up posts |
 | **You get** | One row per reply: text, author, verified badge, likes, reply and repost counts, date, links, mentions, images and videos |
 | **It costs** | $2 per 1,000 replies, + $0.001 per run. The first 20 replies of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private profiles. On very large posts Threads stops serving replies at some point, and you pay only for what was delivered |
@@ -28,8 +28,8 @@ Threads replies scraper API: every reply under any public Threads post - text, a
 |---|---|---|
 | `postUrls` | array | Links of public Threads posts, e.g. https://www.threads.com/@zuck/post/Dd1MqfcG0aH (threads.net links and bare post codes work too). Default: `["https://www.threads.com/@zuck/post/Dd1MqfcG0aH"]`. |
 | `maxRepliesPerPost` | integer | 1 to 10,000. Default: `100`. |
-| `sortOrder` | string | Top replies first (as Threads shows them), the most recent first, or all: both orders merged, for the most replies Threads shows without an account (slower). Default: `"top"`. |
-| `includeNestedReplies` | boolean | Also return the replies-to-replies that Threads shows inline under a reply (not every sub-reply of long conversations). Default: `false`. |
+| `sortOrder` | string | Top replies first (as Threads shows them, completed by recent ones if the top list ends early), the most recent first, or all: both orders merged, for the most replies Threads shows without an account (slower). Default: `"top"`. |
+| `includeNestedReplies` | boolean | Also return replies to replies: those Threads shows inline, then those on the pages of the most-answered replies (up to 40 pages per post, not every sub-reply of long conversations). Default: `false`. |
 | `includePost` | boolean | Add one row for the post (text, author, likes, reply count, media) before its replies. Default: `true`. |
 | `postedAfter` | string | Only replies on or after this date (YYYY-MM-DD). |
 | `maxTotalChargeUsd` | number | Optional hard cost cap for this run. |
