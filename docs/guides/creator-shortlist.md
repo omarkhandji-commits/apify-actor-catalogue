@@ -41,7 +41,7 @@ The subscriber limits are inclusive. Both the standard run and API request check
 
 No. The limit counts candidates checked. A channel outside the range or with an unknown subscriber count cannot pass the subscriber filter. A matching channel may have no public contact.
 
-$4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run. Supplier fees apply.
+$4 per 1,000 qualified creators + $0.002 per verified contact + $0.002 per run. Supplier fees apply.
 
 **[Open the example on Apify](https://apify.com/om_kh/youtube-creator-lead-finder/examples/find-youtube-creators-by-niche)** · [Review inputs and pricing](../actors/youtube-creator-lead-finder.md)
 

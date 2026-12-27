@@ -26,7 +26,7 @@ Turning YouTube video content into text — for search, summarization, RAG pipel
 | [YouTube Search Scraper](https://apify.com/om_kh/vigia-youtube-search-monitor) | Search videos, Shorts and live streams by topic, with filters and sort | **$0.50 per 1,000 videos** + $0.001 per run |
 | [YouTube Comments Scraper](https://apify.com/om_kh/youtube-comments-scraper) | Bulk-export a video's comments and replies (up to 50,000) | **$0.40 per 1,000 comments** + $0.001 per run |
 | [YouTube Channel Search Scraper](https://apify.com/om_kh/youtube-channel-search-scraper) | Find channels by keyword, filter by subscribers, optional country, links, business email and latest uploads | $0.50 per 1,000 channels, + $0.002 per channel with the option on, + $0.001 per run |
-| [YouTube Creator Lead Finder](https://apify.com/om_kh/youtube-creator-lead-finder) | Qualified creators in a niche with views, engagement and verified contact | $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run |
+| [YouTube Creator Lead Finder](https://apify.com/om_kh/youtube-creator-lead-finder) | Qualified creators in a niche with views, engagement and verified contact | $4 per 1,000 qualified creators + $0.002 per verified contact + $0.002 per run |
 
 ## Telling the siblings apart
 

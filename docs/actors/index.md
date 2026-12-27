@@ -104,7 +104,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [YouTube Channel Search Scraper - Subscribers, Emails](youtube-channel-search-scraper.md) — $0.50 per 1,000 channels, + $0.002 per channel with the option on, + $0.001 per run
 - [YouTube Channel Transcripts Scraper - Every Video to Text](youtube-channel-transcripts.md) — **$1 per 1,000** transcripts: a 100-video channel = **$0.10**, + $0.001 per run
 - [YouTube Comments & Replies Scraper - Playlists $0.40/1K](youtube-comments-scraper.md) — **$0.40 per 1,000 comments** + $0.001 per run
-- [YouTube Creator Lead Finder - Views, Niche, Email](youtube-creator-lead-finder.md) — $4 per 1,000 qualified creators + $0.002 per verified contact + $0.001 per run
+- [YouTube Creator Lead Finder - Views, Niche, Email](youtube-creator-lead-finder.md) — $4 per 1,000 qualified creators + $0.002 per verified contact + $0.002 per run (Apify charges the start fee of $0.001 per GB of memory, and this robot uses 2 GB by default: measured on 26 December 2026, 10 creators in 21 to 29 seconds instead of 62 to 107 with 512 MB)
 - [YouTube Playlist & Channel Videos Scraper - Exact Views](youtube-channel-videos-scraper.md) — **$1.50 per 1,000 videos** ($0.50 from 4 January 2027) + $0.001 per run
 - [YouTube Search Scraper API - Videos, Views, $0.50/1K](vigia-youtube-search-monitor.md) — **$0.50 per 1,000 videos** + $0.001 per run
 - [YouTube Subtitle Scraper - Captions, SRT, Timestamps](youtube-transcript-scraper.md) — $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run
