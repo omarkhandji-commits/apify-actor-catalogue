@@ -78,7 +78,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"keywords\": [\n    \"tiktokmademebuyit\"\n  ],\n  \"maxResults\": 3\n}",
+        "jsonBody": "{\n  \"keywords\": [\n    \"skincare\"\n  ],\n  \"maxResults\": 3\n}",
         "options": {
           "timeout": 300000
         }

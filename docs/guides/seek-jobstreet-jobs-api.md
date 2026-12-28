@@ -87,7 +87,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~seek-jobstreet-jobs-scraper/ru
 
 ## Price
 
-$0.001 per job, +$0.001 per job with full details, no start fee. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
+$0.001 per job, +$0.001 per job with full details, $0.001 per run. Apify also bills the supplier Actor that reads the site: $0.01 per search + about $0.002 per job. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 
