@@ -1,13 +1,13 @@
 ---
 title: "TikTok Keyword Search Scraper - Views, New Videos"
-description: "TikTok keyword search scraper: scrape TikTok search results for any keyword: caption, video URL, author, views, likes, comments, shares and date, with a flag for fast-rising videos. No login needed. Monitor mode: new videos only. $0.25 per 1,000 videos."
+description: "Find rising TikTok videos by keyword. Export captions, video URLs, authors, views, likes, comments, shares and dates. No login. Monitor mode returns new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # TikTok Keyword Search Scraper - Views, New Videos
 
-TikTok keyword search scraper: scrape TikTok search results for any keyword: caption, video URL, author, views, likes, comments, shares and date, with a flag for fast-rising videos. No login needed. Monitor mode: new videos only. $0.25 per 1,000 videos.
+Find rising TikTok videos by keyword. Export captions, video URLs, authors, views, likes, comments, shares and dates. No login. Monitor mode returns new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-search-scraper](https://apify.com/om_kh/tiktok-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

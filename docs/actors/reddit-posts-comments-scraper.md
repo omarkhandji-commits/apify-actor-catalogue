@@ -1,13 +1,13 @@
 ---
 title: "Reddit Keyword Search Scraper - Posts, Comments, Upvotes"
-description: "Search Reddit by keyword or brand. Compare titles, text, authors, subreddits, scores and discussion links. Review buying signals and optional comments. Link posts can have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check."
+description: "Find Reddit brand mentions and buying signals by keyword. Review posts and optional comments by subreddit. Export titles, authors, scores, links and text. Link posts may have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Reddit Keyword Search Scraper - Posts, Comments, Upvotes
 
-Search Reddit by keyword or brand. Compare titles, text, authors, subreddits, scores and discussion links. Review buying signals and optional comments. Link posts can have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check.
+Find Reddit brand mentions and buying signals by keyword. Review posts and optional comments by subreddit. Export titles, authors, scores, links and text. Link posts may have no body. $0.75 per 1,000 posts + supplier fees. Monitoring adds $0.014 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/reddit-posts-comments-scraper](https://apify.com/om_kh/reddit-posts-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

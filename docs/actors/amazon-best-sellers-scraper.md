@@ -1,13 +1,13 @@
 ---
 title: "Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime"
-description: "Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, reviews, Prime and Choice flags, plus new entrants and how many places each product moved since your last run. No login. Product research, trends, dropshipping. $0.50/1K best sellers."
+description: "Track Amazon Best Sellers by category. Spot new ASINs and rank changes since your last run. Compare title, price, stars, reviews, Prime and Choice flags. No login. $0.50 per 1,000 products + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Bestsellers Scraper - Best Sellers Rank, Price, Prime
 
-Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, reviews, Prime and Choice flags, plus new entrants and how many places each product moved since your last run. No login. Product research, trends, dropshipping. $0.50/1K best sellers.
+Track Amazon Best Sellers by category. Spot new ASINs and rank changes since your last run. Compare title, price, stars, reviews, Prime and Choice flags. No login. $0.50 per 1,000 products + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-best-sellers-scraper](https://apify.com/om_kh/amazon-best-sellers-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

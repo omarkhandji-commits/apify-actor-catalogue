@@ -1,13 +1,13 @@
 ---
 title: "1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo"
-description: "1688 reverse image search and supplier finder: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Duplicates removed, matches scored. Fee $0.0035/match + supplier."
+description: "Find 1688 suppliers by photo with reverse image search. Compare scored matches by SKU, variant price, MOQ and shop. Duplicates are removed. Bad photos do not stop the batch. $0.0035 per match + $0.002 per image + $0.001 per supplier check + $0.001 per run + supplier fees."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # 1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo
 
-1688 reverse image search and supplier finder: upload an image, get matching 1688 listings with SKU, variant price, MOQ and supplier shop. One bad photo never kills the batch, and zero matches are never billed. Duplicates removed, matches scored. Fee $0.0035/match + supplier.
+Find 1688 suppliers by photo with reverse image search. Compare scored matches by SKU, variant price, MOQ and shop. Duplicates are removed. Bad photos do not stop the batch. $0.0035 per match + $0.002 per image + $0.001 per supplier check + $0.001 per run + supplier fees.
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-reverse-image-product-finder](https://apify.com/om_kh/1688-reverse-image-product-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

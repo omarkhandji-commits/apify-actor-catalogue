@@ -1,13 +1,13 @@
 ---
 title: "Facebook Page Posts Scraper - Likes, Comments, Date"
-description: "Export public Facebook page posts by API. Compare text, dates, links, reactions, shares, comments and engagement rates. No login to Facebook. Recent coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target."
+description: "Compare engagement across public Facebook page posts. Export text, links, dates, reactions, shares, comments and engagement rates via API. No login. Coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Page Posts Scraper - Likes, Comments, Date
 
-Export public Facebook page posts by API. Compare text, dates, links, reactions, shares, comments and engagement rates. No login to Facebook. Recent coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
+Compare engagement across public Facebook page posts. Export text, links, dates, reactions, shares, comments and engagement rates via API. No login. Coverage varies by page. $2.33 per 1,000 posts plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.005 per target.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-page-posts-scraper](https://apify.com/om_kh/facebook-page-posts-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

@@ -1,13 +1,13 @@
 ---
 title: "1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader"
-description: "Compare 1688 wholesale listings by minimum order, currency and supplier type. Review price tiers and open source links before requesting a quote. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees."
+description: "Compare 1688 suppliers by MOQ and price tier before requesting a quote. Check minimum orders, currency and supplier type against the original wholesale listing. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # 1688 (阿里巴巴) Wholesale Supplier Scraper - Factory or Trader
 
-Compare 1688 wholesale listings by minimum order, currency and supplier type. Review price tiers and open source links before requesting a quote. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees.
+Compare 1688 suppliers by MOQ and price tier before requesting a quote. Check minimum orders, currency and supplier type against the original wholesale listing. $0.0028 per product + $0.002 per verified supplier + $0.0008 per tier + $0.001 per run + supplier fees.
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-wholesale-supplier-scraper](https://apify.com/om_kh/1688-wholesale-supplier-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

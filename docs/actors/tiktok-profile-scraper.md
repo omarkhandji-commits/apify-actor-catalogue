@@ -1,13 +1,13 @@
 ---
 title: "TikTok Profile Videos Scraper - Views, Followers, Music"
-description: "Compare videos from public TikTok profiles by caption, link, views, likes, shares and comments. Check creator engagement and posting frequency. No login to TikTok. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Check TikTok engagement by creator. Compare public profile videos by views, likes, shares and comments. Review posting frequency and export captions and links. No TikTok login. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # TikTok Profile Videos Scraper - Views, Followers, Music
 
-Compare videos from public TikTok profiles by caption, link, views, likes, shares and comments. Check creator engagement and posting frequency. No login to TikTok. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Check TikTok engagement by creator. Compare public profile videos by views, likes, shares and comments. Review posting frequency and export captions and links. No TikTok login. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-profile-scraper](https://apify.com/om_kh/tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

@@ -1,13 +1,13 @@
 ---
 title: "YouTube Subtitle Scraper - Captions, SRT, Timestamps"
-description: "Use the YouTube subtitle scraper to download available captions from videos or channels as full text, SRT or VTT. Check timestamps, language and word count before editing. No login to YouTube. $2.50 per 1,000 videos + $0.001 per run."
+description: "Download YouTube subtitles as SRT, VTT or full text. Get available captions from videos or channels. Check timestamps, language and word count before editing. No YouTube login. $2.50 per 1,000 videos + $0.001 per run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Subtitle Scraper - Captions, SRT, Timestamps
 
-Use the YouTube subtitle scraper to download available captions from videos or channels as full text, SRT or VTT. Check timestamps, language and word count before editing. No login to YouTube. $2.50 per 1,000 videos + $0.001 per run.
+Download YouTube subtitles as SRT, VTT or full text. Get available captions from videos or channels. Check timestamps, language and word count before editing. No YouTube login. $2.50 per 1,000 videos + $0.001 per run.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-transcript-scraper](https://apify.com/om_kh/youtube-transcript-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

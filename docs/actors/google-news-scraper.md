@@ -1,13 +1,13 @@
 ---
 title: "Google News Scraper - Headlines, Source, Date, API"
-description: "Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $1.50 per 1,000 articles."
+description: "Monitor brand mentions with the Google News scraper API. Search by keyword, topic, location or date. Check original links, publisher domains and publication times by language and country. No Google News API key required. $1.50 per 1,000 articles."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google News Scraper - Headlines, Source, Date, API
 
-Search Google News by keyword, topic, location or date with the Google News scraper API. Compare publication times, publisher domains and original links. Filter by country and language. No Google News API key required. $1.50 per 1,000 articles.
+Monitor brand mentions with the Google News scraper API. Search by keyword, topic, location or date. Check original links, publisher domains and publication times by language and country. No Google News API key required. $1.50 per 1,000 articles.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-news-scraper](https://apify.com/om_kh/google-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
