@@ -1,5 +1,10 @@
 # om_kh Apify Actor Catalogue
 
+## Pick a workflow by task
+
+<a href="guides/jobstreet-job-alerts.html">SEEK and JobStreet vacancy tracker</a> · <a href="guides/stack-overflow-unanswered-questions.html">Stack Overflow unanswered question tracker</a> · <a href="guides/thomasnet-supplier-shortlist.html">Thomasnet supplier shortlist</a> · <a href="guides/twitch-clip-growth.html">Twitch clip growth tracker</a>
+
+
 <!-- daily-preview -->
 **[Compare two exports on your device](workflows/#daily-google-jobs-scraper)** · [Check hotel price drops](workflows/#daily-google-hotels-scraper) · [Download the 102-source kit](workflows/daily/compare-102.zip)
 <!-- /daily-preview -->

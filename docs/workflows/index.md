@@ -5,6 +5,11 @@ description: "Choose a preconfigured Make blueprint or manual n8n workflow for a
 
 # Make and n8n templates for 102 Apify Actors
 
+## Pick a workflow by task
+
+<a href="../guides/jobstreet-job-alerts.html">SEEK and JobStreet vacancy tracker</a> · <a href="../guides/stack-overflow-unanswered-questions.html">Stack Overflow unanswered question tracker</a> · <a href="../guides/thomasnet-supplier-shortlist.html">Thomasnet supplier shortlist</a> · <a href="../guides/twitch-clip-growth.html">Twitch clip growth tracker</a>
+
+
 <!-- comparison-102 -->
 <section id="watch" aria-label="Compare two exports">
 <style>

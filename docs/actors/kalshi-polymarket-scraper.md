@@ -18,7 +18,7 @@ Polymarket & Kalshi API: prediction-market odds in one table: implied probabilit
 | **You give** | Topics (elections, the Fed, crypto, sports...), Kalshi tickers (`KXFED`), or nothing, for what trades most right now |
 | **We do** | Read Kalshi and Polymarket |
 | **You get** | One row per market: implied probability, yes price, bid / ask, spread, 24-hour move, volume, liquidity, open interest, close time, resolution rules, No price, resolved outcome, resolution source, event and token IDs, bid / ask size; options: live order book, daily price history up to 30 days, the same market on the other exchange with the price gap |
-| **It costs** | $3 per 1,000 markets + $0.001 per run. A daily snapshot of 200 markets for a month = **$18**. The first 20 rows of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $3 per 1,000 markets + $0.001 per run. For 30 daily runs of 200 markets, 180 rows per run are billed. At base prices the total is **$16.23** including run fees, before optional extras. Up to 20 results per run are exempt from this Actor’s result fee, capped at half the results rounded down. With three results, one is free and two are billed. Run fees still apply. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Place trades or give financial advice |
 | **What others don't do** | Polymarket and Kalshi in one table, with a live order book on request, and a view of the same bet priced on both sites. |
 

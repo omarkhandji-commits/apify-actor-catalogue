@@ -47,6 +47,12 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <section id="result-card">
 <div class="tag">{{ sample.group | escape }}</div>
 <h1>{{ page.title | escape }}</h1>
+
+{% if slug == 'seek-jobstreet-jobs-scraper' %}<p><a href="../guides/jobstreet-job-alerts.html">SEEK and JobStreet vacancy tracker with n8n or Make →</a></p>{% endif %}
+{% if slug == 'stack-overflow-scraper' %}<p><a href="../guides/stack-overflow-unanswered-questions.html">Stack Overflow unanswered question tracker with n8n or Make →</a></p>{% endif %}
+{% if slug == 'thomasnet-supplier-scraper' %}<p><a href="../guides/thomasnet-supplier-shortlist.html">Thomasnet supplier shortlist with n8n or Make →</a></p>{% endif %}
+{% if slug == 'twitch-clips-scraper' %}<p><a href="../guides/twitch-clip-growth.html">Twitch clip growth tracker with n8n or Make →</a></p>{% endif %}
+
 <p>{{ page.description | escape }}</p>
 <div class="actions">{% if site.data.copy_inputs contains slug %}<a href="../guides/copy-inputs.html#{{ slug }}">Copy example input</a>{% endif %}<a class="run" href="https://apify.com/om_kh/{{ slug }}">Open on Apify ↗</a><a href="#in-short">Pricing &amp; inputs</a><a href="../read-results.html#{{ slug }}">Read my export</a></div>
 <div class="actions" style="margin:12px 0">

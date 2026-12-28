@@ -18,7 +18,7 @@ Stack Overflow scraper for every Stack Exchange site: search by text or tag, fet
 | **You give** | Keywords, tags (one or several at once) or question links, on Stack Overflow or any Stack Exchange site |
 | **We do** | Read the official Stack Exchange API |
 | **You get** | One row per question: title, text, link, votes, views, answer count, accepted answer or not, tags, author, dates; option: every answer and the best answer, in plain text or Markdown |
-| **It costs** | $2 per 1,000 questions + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 questions + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). Up to 10 results per run are exempt from this Actor’s result fee, capped at half the results rounded down. With three results, one is free and two are billed. Run fees still apply. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, vote or post |
 | **Good to know** | On 25 December 2026, the same 15-question search took 3.5 seconds here and 3.9 to 9.3 seconds on three other Actors. |
 
@@ -44,7 +44,7 @@ Stack Overflow scraper for every Stack Exchange site: search by text or tag, fet
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Stack Exchange official API (first-party)", "auth`. |
-| `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
+| `monitorEnabled` | boolean | The first monitored run saves a baseline without result fees. Monitoring and start fees can still apply. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 
 ## Example output
