@@ -47,6 +47,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | `postedToday` | boolean | Only postings published in the last 24 hours. Default: `false`. |
 | `sort` | string | Order of the results. Default: `"date"`. |
 | `maxItemsPerSearch` | integer | Newest first, 1 to 10,000. Default: `100`. |
+| `maxResults` | integer | Stop after this many listings across all searches. Empty = no total cap, within your spending limit. |
 | `postedAfter` | string | Only listings posted on or after this date (YYYY-MM-DD). |
 | `includeDetails` | boolean | Open each listing: description, attributes as a key → value map, city, state and ZIP code, subcategory, post ID, reply token, address, plus emails and phone numbers written in the text. Default: `true`. |
 | `maxTotalChargeUsd` | number | Optional hard cost cap for this run. |
