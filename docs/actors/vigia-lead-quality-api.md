@@ -1,13 +1,13 @@
 ---
 title: "Business Email Finder API - Verify, Score, Confidence"
-description: "Find and verify business emails on company websites before updating your CRM. Compare source URLs, mail server checks and confidence scores. Delivery is not guaranteed. First 5 verified leads per run free, then $0.01 each. $0.001 per run."
+description: "Business email finder and verifier for CRM lists. Check company websites, MX records, source URLs and confidence scores. Delivery is not guaranteed. $0.01 per verified lead + $0.001/run. Up to 5 leads free, capped at half rounded down."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Business Email Finder API - Verify, Score, Confidence
 
-Find and verify business emails on company websites before updating your CRM. Compare source URLs, mail server checks and confidence scores. Delivery is not guaranteed. First 5 verified leads per run free, then $0.01 each. $0.001 per run.
+Business email finder and verifier for CRM lists. Check company websites, MX records, source URLs and confidence scores. Delivery is not guaranteed. $0.01 per verified lead + $0.001/run. Up to 5 leads free, capped at half rounded down.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-lead-quality-api](https://apify.com/om_kh/vigia-lead-quality-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -46,7 +46,7 @@ No. It checks the mail setup for the domain. Confirm the evidence and whether yo
 | **You give** | Company website addresses (up to 100 per run) |
 | **We do** | Read the page you give, then up to 3 contact, about or support pages of the same site, and check that the domain can receive mail |
 | **You get** | One row per company, with up to 20 business emails found on its site: a confidence score, mail-server check, role type and the source where each was found |
-| **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; the first 5 of every run are free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.01 per verified lead + $0.001 per run. Only verified leads are charged; up to 5 are free per run, capped at half rounded down. The $0.001 start fee applies. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Send emails for you |
 | **What others don't do** | Verified emails with a confidence score, MX check, role type and evidence source, and you are charged only for verified leads. |
 
@@ -57,7 +57,7 @@ No. It checks the mail setup for the domain. Confirm the evidence and whether yo
 | `websiteUrls` | array | Company websites or contact pages, up to 100 per run. |
 | `candidates` | array | Optional pre-collected candidates. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Customer CRM export", "authorization": "customer_`. |
-| `monitorEnabled` | boolean | On the first monitored run, This Actor saves a free baseline. Default: `false`. |
+| `monitorEnabled` | boolean | The first monitored run sets a baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 | `maxTotalChargeUsd` | number | Hard cap for qualified-lead events. |
 

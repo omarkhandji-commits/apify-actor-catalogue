@@ -1,13 +1,13 @@
 ---
 title: "JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU"
-description: "Search SEEK, JobStreet and JobsDB for jobs by role and location. Compare company, salary period, work type and job links. Filter by radius or remote work and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run + supplier."
+description: "JobStreet and SEEK jobs scraper for Australia, New Zealand and Southeast Asia, plus JobsDB Hong Kong and Thailand. Compare employers, salary ranges when listed, work type and job links. $1/1,000 jobs, +$1/1,000 for details, +$0.001/run and supplier fees."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU
 
-Search SEEK, JobStreet and JobsDB for jobs by role and location. Compare company, salary period, work type and job links. Filter by radius or remote work and request full details when needed. $1 per 1,000 jobs + $1 per 1,000 for full details + $0.001 per run + supplier.
+JobStreet and SEEK jobs scraper for Australia, New Zealand and Southeast Asia, plus JobsDB Hong Kong and Thailand. Compare employers, salary ranges when listed, work type and job links. $1/1,000 jobs, +$1/1,000 for details, +$0.001/run and supplier fees.
 
 **Run it on Apify:** [https://apify.com/om_kh/seek-jobstreet-jobs-scraper](https://apify.com/om_kh/seek-jobstreet-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -54,7 +54,7 @@ No. Check currency and pay period first. Leave undisclosed amounts blank and kee
 | **You give** | Keywords and countries (SEEK Australia and New Zealand, JobStreet Malaysia, Singapore, Indonesia and Philippines, JobsDB Hong Kong and Thailand) |
 | **We do** | Search those 8 job boards |
 | **You get** | One row per job: title, company, location, salary as min / max / period, work type, category and date; option: full description, company size, industry, website and rating |
-| **It costs** | $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run. 5,000 jobs with details = **$10**. The first 20 jobs of every run are free of our fee. Apify also bills the supplier Actor that reads the site for you (`blackfalcondata/seek-scraper`, `jobstreet-scraper` or `jobsdb-scraper`), at its own price: $0.01 per search, + about $2 per 1,000 jobs ($0.99 per 1,000 on JobsDB), details included. Example: 100 jobs with details from one search = about $0.37 in total. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 jobs, + $1 per 1,000 for full details, + $0.001 per run. Up to 20 eligible jobs are exempt from our result fee, capped at half rounded down. Start and supplier fees still apply. Apify also bills the supplier Actor that reads the site for you (`blackfalcondata/seek-scraper`, `jobstreet-scraper` or `jobsdb-scraper`), at its own price: $0.01 per search, + about $2 per 1,000 jobs ($0.99 per 1,000 on JobsDB), details included. Example: 100 jobs with details from one search = about $0.37 in total. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in or apply to jobs |
 | **What others don't do** | Eight sites in one Actor: SEEK (AU, NZ), JobStreet (MY, SG, ID, PH) and JobsDB (HK, TH), with parsed salary and recruiter contact. |
 

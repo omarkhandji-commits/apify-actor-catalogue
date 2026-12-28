@@ -11,6 +11,24 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-transcript-api](https://apify.com/om_kh/youtube-transcript-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+## Get two video transcripts in one run
+
+Collecting captions for a research brief? Paste both video links into the same **Videos** list. In Apify Console, open the JSON input and try this example with two public videos.
+
+```json
+{
+  "videos": [
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "https://youtu.be/9bZkp7q19f0"
+  ],
+  "includeSegments": true
+}
+```
+
+- **Before you start**, check the current price and set a spending limit in Apify. Replace the sample links with your own and remove duplicates.
+- **After the run**, match each transcript to its video ID. Keep the successful rows. If a video has no accessible captions, check it on YouTube before retrying that link alone.
+- **Compare the fees.** At base rates, two billable transcripts cost $0.004 before 8 January 2027 whether you group them or run them separately. Once the scheduled $0.001 start fee takes effect, one run costs $0.005 versus $0.006 for two separate runs. Plan discounts and free allowances can change the total.
+
 ## In short
 
 | | |
@@ -18,8 +36,8 @@ YouTube transcript scraper for single videos and whole channels: full text, time
 | **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, whole channels, or search words |
 | **We do** | Read YouTube's own captions, human-written first, in the language you choose |
 | **You get** | One row per video: the full transcript as clean text, plus timestamped lines if you want them, and the list of languages available |
-| **It costs** | **$2 per 1,000 transcripts** (since 13 December 2026; it was $1). 100 videos = $0.20. From 8 January 2027, each run also costs $0.001 to start, even when the run returns nothing. Videos without captions are never charged as transcripts; Apify Free accounts get one free transcript when at least two are found in the first successful batch. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
-| **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
+| **It costs** | **$2 per 1,000 transcripts** (since 13 December 2026; it was $1). 100 billable transcripts cost $0.20 before start fees. From 8 January 2027, each run also costs $0.001 to start, even when the run returns nothing. Videos without captions are never charged as transcripts; Apify Free accounts get one free transcript when at least two are found in the first successful batch. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It does not** | Make a transcript when the video has no captions (no transcript fee for that video), sign in, or use an API key |
 | **What others don't do** | Prefers human-written captions over auto-generated ones, can ask YouTube for a machine translation, returns SRT/VTT and RAG chunks, and never charges videos without captions. |
 
 ## Input fields

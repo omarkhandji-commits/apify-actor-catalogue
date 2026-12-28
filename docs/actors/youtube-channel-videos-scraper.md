@@ -1,13 +1,13 @@
 ---
 title: "YouTube Playlist & Channel Videos Scraper - Exact Views"
-description: "Export YouTube playlists, channel videos, Shorts and live streams with titles, links, views, likes and dates. Monitor mode tracks new uploads. No YouTube API key required. First 10 results per run free, then $1.50 per 1,000 videos ($0.50 from 4 Jan 2027) + $0.001 per run."
+description: "YouTube playlist and channel videos scraper for videos, Shorts and live streams. Export titles, links, views, likes and dates. Monitor new uploads without a YouTube API key. $1.50/1,000 videos ($0.50 from Jan 4, 2027) + $0.001/run. Up to 10 free, capped at half rounded down."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Playlist & Channel Videos Scraper - Exact Views
 
-Export YouTube playlists, channel videos, Shorts and live streams with titles, links, views, likes and dates. Monitor mode tracks new uploads. No YouTube API key required. First 10 results per run free, then $1.50 per 1,000 videos ($0.50 from 4 Jan 2027) + $0.001 per run.
+YouTube playlist and channel videos scraper for videos, Shorts and live streams. Export titles, links, views, likes and dates. Monitor new uploads without a YouTube API key. $1.50/1,000 videos ($0.50 from Jan 4, 2027) + $0.001/run. Up to 10 free, capped at half rounded down.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-channel-videos-scraper](https://apify.com/om_kh/youtube-channel-videos-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -56,7 +56,7 @@ Use the playlist URL for a curated set or the channel for uploads. Match rows by
 | **You give** | YouTube channels or playlists |
 | **We do** | Read the channel's videos, Shorts and live streams, newest first |
 | **You get** | One row per video: exact views, likes, comments, date, length, description, hashtags and thumbnail, plus the channel's subscribers, country, links and join date |
-| **It costs** | **$1.50 per 1,000 videos** ($0.50 from 4 January 2027) + $0.001 per run. The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$1.50 per 1,000 videos** ($0.50 from 4 January 2027) + $0.001 per run. Up to 10 eligible results per run are free, capped at half rounded down. The $0.001 start fee applies. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a YouTube API key, download videos, or give transcripts (for those, use our YouTube Transcript Scraper) |
 | **What others don't do** | Monitor mode returns only videos that are new since your last run. Reads whole channels and playlists: up to 5,000 videos, 2,000 Shorts and 1,000 live streams per channel. |
 
@@ -75,7 +75,7 @@ Use the playlist URL for a curated set or the channel for uploads. Match rows by
 | `previousVideos` | array | Videos from the prior run; used to identify changes when not using persistent monitor mode. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "YouTube channel RSS feed (first-party)", "authori`. |
-| `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
+| `monitorEnabled` | boolean | The first monitored run sets a baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 
 ## Example output
