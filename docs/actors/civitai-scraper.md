@@ -13,6 +13,29 @@ Search Civitai models by keyword, creator or tag. Compare checkpoints, LoRAs and
 
 ## Try this example
 
+### Compare Civitai LoRAs before downloading
+
+Find portrait LoRAs that fit your image generator. Search public Civitai models without a Civitai login. The Actor returns metadata and links. It does not download model files.
+
+1. Open **Input → JSON**, replace the prefilled input with the example below and click **Start**.
+2. In **Dataset**, skip rows with an error. Match `latestBaseModel` to your setup, then compare `fileSizeMb` and `downloads`.
+3. Open `url` to confirm the licence, version and trigger words. Export your shortlist as CSV or JSON.
+
+```json
+{
+  "searchQueries": ["portrait"],
+  "types": ["LORA"],
+  "sort": "Most Downloaded",
+  "maxModelsPerSearch": 3
+}
+```
+
+**Example decision.** If you use SDXL, check an SDXL match before a more popular Flux model. A blank base model or missing trigger words mean you need to check the source.
+
+**Example cost.** Three eligible rows give one free row and two paid rows. At base rates the total is $0.00170 including the $0.001 start fee. Even a run with no matches can incur the start fee.
+
+### Inspect the sample dataset
+
 **[Check whether a model fits your setup before downloading](https://apify.com/om_kh/civitai-scraper/examples/civitai-scraper-portrait-anime-style)**
 
 Compare portrait and anime style results. Check the base model and file size before sorting by downloads. Skip any rows reporting an error.
@@ -33,10 +56,10 @@ No. A blank value means no trigger words were returned. Check the model page for
 |---|---|
 | **You give** | Keywords, creators, tags, or model ids and links |
 | **We do** | Read Civitai's AI image models |
-| **You get** | One row per model (or per image, or per creator, in the Images and Creators modes): type, creator, tags, downloads, likes, comments, tips, base model, trigger words, file size, format, SHA256 hash and safety scans, every file, download link, licence, preview and sample images |
-| **It costs** | **$0.35 per 1,000 models** + $0.001 per run. Searches that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **You get** | One row per model (or per image, or per creator, in the Images and Creators modes). Available fields vary by source and mode. Model fields include type, creator, tags, downloads, likes, comments, tips, base model, trigger words, file size, format, SHA256 hash and safety scans, every file, download link, licence, preview and sample images |
+| **It costs** | **$0.35 per 1,000 models** + $0.001 per run. Error rows incur no result fee. The start fee still applies. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Download the model files for you or sign in to Civitai |
-| **What others don't do** | Gives the trigger words, base model, licence and download link of each checkpoint, LoRA or embedding, next to downloads, likes and tips. |
+| **How to compare models** | Compare downloads and likes alongside the base model, licence and file details when available. |
 
 ## Input fields
 
