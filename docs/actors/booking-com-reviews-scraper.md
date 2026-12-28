@@ -19,6 +19,8 @@ Keep likedText and dislikedText separate. A guest can leave only one side of a r
 
 The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -26,7 +28,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | **You give** | Booking.com hotel or stay links |
 | **We do** | Read each property's most recent guest reviews |
 | **You get** | One row per review: score, title, liked and disliked text, traveler type and country, room, nights, stay and review dates, language, the property's reply and its score per criterion (`hotelRatingScores_Staff`, `_Cleanliness`, `_Location`...), plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `voyager/booking-reviews-scraper` that this robot runs for you, at its own price (about $2 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `voyager/booking-reviews-scraper` that this robot runs for you, at its own price (about $2 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Booking.com or give room prices |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 

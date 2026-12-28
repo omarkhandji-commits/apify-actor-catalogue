@@ -11,6 +11,8 @@ Bulk-download Glassdoor employee reviews for any company: rating, sub-ratings, p
 
 **Run it on Apify:** [https://apify.com/om_kh/glassdoor-reviews-scraper](https://apify.com/om_kh/glassdoor-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Bulk-download Glassdoor employee reviews for any company: rating, sub-ratings, p
 | **You give** | A company's Glassdoor reviews link (the cheapest way) or its name |
 | **We do** | Read the company's employee reviews |
 | **You get** | One row per review: overall rating and every sub-rating, pros, cons, advice, job title, location, current or former employee, helpful votes and link, plus every field the supplier returns (`source_data`) |
-| **It costs** | $4.50 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `getdataforme/glassdoor-reviews-scraper` that this robot runs for you, at its own price (about $9 per 1,000 reviews). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $4.50 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `getdataforme/glassdoor-reviews-scraper` that this robot runs for you, at its own price (about $9 per 1,000 reviews). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Glassdoor |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 

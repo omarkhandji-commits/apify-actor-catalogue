@@ -64,6 +64,8 @@ Replace Starbucks with a brand or category. Group results by subreddit and open 
 
 No. Look for a concrete request or stated problem. A sentiment label is a review aid and does not establish purchase intent.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -71,7 +73,7 @@ No. Look for a concrete request or stated problem. A sentiment label is a review
 | **You give** | Keywords or brand names |
 | **We do** | Search all of Reddit, and optionally read the comments |
 | **You get** | One row per post: title, text, link, subreddit, author, upvotes, upvote ratio, comments, awards, media and date, plus sentiment, topic and our free lead score (asks for a tool, complains, talks price), plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.014 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.014 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Reddit API key, sign in, or post for you |
 | **What others don't do** | Every post gets buying signals explained in plain words: asking for a tool, leaving a competitor, complaining or talking money, with the exact words that triggered each flag and a lead score. A backup source takes over if the first one fails. Monitor mode returns only new posts. |
 

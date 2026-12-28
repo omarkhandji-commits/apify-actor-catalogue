@@ -11,6 +11,8 @@ Scrape Amazon search results or category pages: title, ASIN, price, rating, revi
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-product-search-scraper](https://apify.com/om_kh/amazon-product-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape Amazon search results or category pages: title, ASIN, price, rating, revi
 | **You give** | Keywords or Amazon category links |
 | **We do** | Read Amazon's search results |
 | **You get** | One row per product: title, ASIN, brand, rating, review count, monthly sales, Amazon's Choice, stock, fastest delivery, category path, features, the product's spec table as columns (`productOverview_Brand`, `attributes_Color`...), its best-seller rank in each category (`bestsellerRanks_<category>`), link and image, plus every field the supplier returns (`source_data`). **Added by us:** in monitor mode, only the new products since your last run, and each product's price change against the last run |
-| **It costs** | $1.57 per 1,000 products + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `junglee/Amazon-crawler` that this robot runs for you, at its own price (about $5 per 1,000 results). The first 10 results of every run are free of this robot's fee. Products re-delivered because they moved (only when you ask for them) cost the same per result. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.57 per 1,000 products + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `junglee/Amazon-crawler` that this robot runs for you, at its own price (about $5 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). Products re-delivered because they moved (only when you ask for them) cost the same per result. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Amazon or buy anything |
 
 ## Input fields

@@ -17,6 +17,8 @@ Scrape 11st (11번가), a top South Korean marketplace: price in won, list price
 
 Compare `productId` within each `searchTerm` before counting offers. A missing `sellerName` means the listing did not identify the seller. Keep the product link for a manual check. If a search stops early, retry only the missing term and merge products by ID.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -24,7 +26,7 @@ Compare `productId` within each `searchTerm` before counting offers. A missing `
 | **You give** | Search words in Korean or English, or 11st search links |
 | **We do** | Read 11st (11번가) search results, logged out |
 | **You get** | One row per product: price in won, list price, discount, brand, seller, sales count, rating, review count, delivery, sold-out and lowest-price flags |
-| **It costs** | $0.90 per 1,000 products + $0.001 per run. The first 10 products of every run are free; searches with no product and 11st outages are not charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.90 per 1,000 products + $0.001 per run. Up to 10 products per run are exempt from the result fee (at most half, rounded down); searches with no product and 11st outages are not charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Include card or membership discounts, or open product pages |
 | **What others don't do** | Searches in Korean or English and shows the real price in won with list price, discount and sales count, and flags sold-out and lowest-price items. |
 

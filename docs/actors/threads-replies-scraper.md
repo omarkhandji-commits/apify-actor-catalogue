@@ -11,6 +11,8 @@ Threads replies scraper API: every reply under any public Threads post - text, a
 
 **Run it on Apify:** [https://apify.com/om_kh/threads-replies-scraper](https://apify.com/om_kh/threads-replies-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Threads replies scraper API: every reply under any public Threads post - text, a
 | **You give** | Links to public Threads posts |
 | **We do** | Read the replies Threads shows without an account, top or most recent first. If the first list ends before your maximum, read the other order, then the replies under the author's own follow-up posts |
 | **You get** | One row per reply: text, author, verified badge, likes, reply and repost counts, date, links, mentions, images and videos |
-| **It costs** | $2 per 1,000 replies, + $0.001 per run. The first 20 replies of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 replies, + $0.001 per run. Up to 20 replies per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private profiles. On very large posts Threads stops serving replies at some point, and you pay only for what was delivered |
 | **What others don't do** | Concentrates on the replies under one post, up to 10,000, with optional sub-replies. |
 

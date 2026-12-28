@@ -63,6 +63,8 @@ The 10 December 2026 test returned 54 trips. One Prague to Brno option took 145 
 
 No. Fares and seats can change. Check the exact stations and confirm the total on the booking page. An empty route does not prove that service was discontinued.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

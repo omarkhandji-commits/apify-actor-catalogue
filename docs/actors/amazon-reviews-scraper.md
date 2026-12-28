@@ -58,6 +58,8 @@ Start with the sample ASIN. Sort by severity and read the original wording befor
 
 No. The available reviews are a sample. Use them to identify issues to investigate and keep the ASIN with every excerpt.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -65,7 +67,7 @@ No. The available reviews are a sample. Use them to identify issues to investiga
 | **You give** | Amazon ASINs or product links |
 | **We do** | Read each product's reviews and flag unusual review spikes |
 | **You get** | One row per review: rating, title, text, date, verified purchase, Vine, helpful votes and photos, plus the product's rating and review counts, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.45 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `axesso_data/amazon-reviews-scraper` that this robot runs for you, at its own price (about $1.50 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.45 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.008 per check (one-off runs never pay it). Apify also bills the supplier Actor `axesso_data/amazon-reviews-scraper` that this robot runs for you, at its own price (about $1.50 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Amazon or write reviews |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and flags unusual review spikes. Monitor mode returns only the reviews that are new since your last run. |
 

@@ -49,6 +49,8 @@ Open the MKBHD example. Sort by publication date and compare videos of similar a
 
 Use the playlist URL for a curated set or the channel for uploads. Match rows by video URL so the same release is counted once.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

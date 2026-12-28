@@ -11,6 +11,8 @@ Scrape Etsy shops and listings: title, price range, currency, stock, rating, rev
 
 **Run it on Apify:** [https://apify.com/om_kh/etsy-listings-scraper](https://apify.com/om_kh/etsy-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape Etsy shops and listings: title, price range, currency, stock, rating, rev
 | **You give** | Etsy shop names (the name in the shop's web address, up to 5 per run) |
 | **We do** | Read each listing, and compare with your last run |
 | **You get** | One row per listing: title, price range, currency, stock, rating, review count, variants, category, description, images and shop, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1.75 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `cirkit/etsy-shop-product-scraper` that this robot runs for you, at its own price (about $3.50 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.75 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `cirkit/etsy-shop-product-scraper` that this robot runs for you, at its own price (about $3.50 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Etsy or buy anything |
 | **What others don't do** | Tracks changes, not only snapshots: new listings, price rises and cuts with the percentage, back-in-stock and out-of-stock, and whether the price is the lowest ever seen. Monitor mode returns only what changed since your last run. |
 

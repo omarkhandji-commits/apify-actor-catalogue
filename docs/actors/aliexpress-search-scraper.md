@@ -19,6 +19,8 @@ Compare the same variant and destination. If the listing omits soldCount, the sa
 
 The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -26,7 +28,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | **You give** | Search words (`phone case`) or AliExpress search links |
 | **We do** | Read AliExpress search results, logged out, with your price, rating and order filters |
 | **You get** | One row per product (up to 3,000 per search): the seller's own price, the price displayed on the page, list price, discount, rating, units sold when disclosed, Choice flag, delivery days and dates when shown, badges, with ads flagged |
-| **It costs** | $1.50 per 1,000 products, + $0.001 per run. The first 10 products of every run are free; searches with no product and AliExpress outages are not charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.50 per 1,000 products, + $0.001 per run. Up to 10 products per run are exempt from the result fee (at most half, rounded down); searches with no product and AliExpress outages are not charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Open product pages, so there are no variants and no reviews |
 | **What others don't do** | Gives the seller's own price next to the displayed promotional price, and flags sponsored results, so a one-time deal does not distort your price research. |
 

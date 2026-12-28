@@ -50,6 +50,8 @@ On 18 Dec 2026, the Germany example returned three ads with text, dates, targeti
 
 A broad HubSpot search can include partners. Exact matching keeps the selected advertiser. Delivery data varies by region. Spend and clicks are unavailable.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -57,7 +59,7 @@ A broad HubSpot search can include partners. Exact matching keeps the selected a
 | **You give** | A keyword (`crm`), an advertiser (`HubSpot`), ad links, or countries |
 | **We do** | Search LinkedIn's public Ad Library, then open every ad's own page |
 | **You get** | One row per ad: text, headline, call to action, landing page, images and video, run dates, estimated impressions with the split by country, and the targeting the advertiser chose |
-| **It costs** | $1 per 1,000 ads on the free plan ($0.85 to $0.55 on paid plans), no start fee. The first 20 ads of every run are free, and an ad whose details could not be read is delivered free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 ads on the free plan ($0.85 to $0.55 on paid plans), no start fee. Up to 20 ads per run are exempt from the result fee (at most half, rounded down), and an ad whose details could not be read is delivered free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to LinkedIn, or give spend and clicks (LinkedIn does not publish them). Run dates, impressions and targeting exist only for ads shown in the EU: add an EU country such as `FR` or `DE` |
 | **What others don't do** | Gives impressions by country and targeting for ads shown in the EU, with filters by keyword, advertiser, country and date. |
 

@@ -67,7 +67,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~tiktok-creator-search-scraper/
 
 ## Price
 
-Pay per qualified creator; see the Pricing tab of the robot for today's price. Apify also bills the supplier Actor this robot runs for you, at its own price. The first 3 creators of every run are free of this robot's fee. Set `maxTotalChargeUsd` to cap a run.
+Pay per qualified creator; see the Pricing tab of the robot for today's price. Apify also bills the supplier Actor this robot runs for you, at its own price. Up to 3 eligible creators per run are exempt from the creator fee, capped at half rounded down. The start fee and any contact verification fees are separate. Set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 

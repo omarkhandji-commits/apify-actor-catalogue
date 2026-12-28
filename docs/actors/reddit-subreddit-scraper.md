@@ -19,6 +19,8 @@ The community name appears in subreddit. The original subreddit_name_prefixed in
 
 The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -26,7 +28,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | **You give** | Subreddit names or links |
 | **We do** | Read the newest posts of each subreddit, and optionally their comments |
 | **You get** | One row per post: title, text, link, author and flair, upvotes, upvote ratio, comments, awards, images and video, with a spike signal for sudden activity, plus sentiment, topic and our free lead score (asks for a tool, complains, talks price), plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.75 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `fatihtahta/reddit-scraper-search-fast` that this robot runs for you, at its own price (about $1.49 per 1,000 rows; if it is down, the backup `automation-lab/reddit-scraper` runs instead, about $1.15 per 1,000 posts + $0.003 per run). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Reddit API key, sign in, or post for you |
 | **What others don't do** | Every post gets buying signals explained in plain words (asking for a tool, leaving a competitor, complaining, talking money) with the words that triggered them, plus a spike alert for sudden activity and a backup source. Monitor mode returns only new posts. |
 

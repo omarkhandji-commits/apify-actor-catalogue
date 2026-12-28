@@ -11,6 +11,8 @@ Substack posts scraper: newsletters and posts with subscribers, paid prices, aut
 
 **Run it on Apify:** [https://apify.com/om_kh/substack-scraper](https://apify.com/om_kh/substack-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Substack posts scraper: newsletters and posts with subscribers, paid prices, aut
 | **You give** | Newsletters, categories or topics |
 | **We do** | Read Substack newsletters and their posts, and search posts across all of Substack |
 | **You get** | Newsletters (subscribers, paid prices, author, socials) and posts (title, date, likes, comments, restacks, word count, free or paid); option: full text, HTML and comments |
-| **It costs** | $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run. The first 20 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.50 per 1,000 posts, $1 per 1,000 with full text, $2 per 1,000 newsletters, + $0.001 per run. Up to 20 results per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read paid posts or comment text that need a subscription |
 | **What others don't do** | Gives paid subscription prices, subscriber counts and full text, and searches posts by topic across Substack. |
 

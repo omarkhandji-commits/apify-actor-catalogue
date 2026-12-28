@@ -11,6 +11,8 @@ Eventbrite events scraper: eventbrite scraper for any city or online: event name
 
 **Run it on Apify:** [https://apify.com/om_kh/eventbrite-scraper](https://apify.com/om_kh/eventbrite-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Eventbrite events scraper: eventbrite scraper for any city or online: event name
 | **You give** | A place (`Montreal, Canada` or `online`) with keywords or a category |
 | **We do** | Search Eventbrite and read every event and its organizer |
 | **You get** | One row per event (up to 1,000 per search): name, dates, ticket price range, free / sold-out / on-sale status, ticket sales window and checkout link, venue address and GPS, category, and the organizer's followers, website and social links |
-| **It costs** | $2 per 1,000 events (organizer details included) + $0.001 per run. The first 10 events of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 events (organizer details included) + $0.001 per run. Up to 10 events per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Buy tickets or sign in to Eventbrite |
 | **What others don't do** | Adds the organizer's followers, website and social links to each event, so one run gives a prospect list as well as the events. |
 

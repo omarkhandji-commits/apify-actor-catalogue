@@ -11,6 +11,8 @@ Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit pri
 
 **Run it on Apify:** [https://apify.com/om_kh/coles-australia-scraper](https://apify.com/om_kh/coles-australia-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape Coles supermarket (Australia): shelf price, was-price, specials, unit pri
 | **You give** | Searches, aisles, Coles links, product IDs, or the whole specials page |
 | **We do** | Read Coles (Australia) for the store you choose |
 | **You get** | One row per product: shelf price, was-price, special, unit price, availability and aisle; option: barcode (EAN), ingredients, allergens and nutrition |
-| **It costs** | $3 per 1,000 products, with or without details; from 10 January 2027, $1 per 1,000 without details; no start fee. The first 10 products of every run are free; a page that still fails after retries is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $3 per 1,000 products, with or without details; from 10 January 2027, $1 per 1,000 without details; no start fee. Up to 10 products per run are exempt from the result fee (at most half, rounded down); a page that still fails after retries is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Search by barcode, or return more than 4,800 products per search or aisle (use sub-aisles or the whole-catalogue option) |
 | **What others don't do** | Reads shelf price, was-price, unit price and specials, with per-store prices, barcode, ingredients and nutrition. |
 

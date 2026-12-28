@@ -15,6 +15,8 @@ LinkedIn job search scraper by keywords and location, with LinkedIn's filters (d
 
 Keep one row per `jobId` when combining searches. Use `jobUrl` to check the current listing and `applyUrl` when supplied. If `detailsError` is present, the job card may still be useful. Verify the location and closing status before applying.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -22,7 +24,7 @@ Keep one row per `jobId` when combining searches. Use `jobUrl` to check the curr
 | **You give** | Keywords and a location, or your own LinkedIn job search links, with LinkedIn's filters |
 | **We do** | Search LinkedIn's public job pages and open every job |
 | **You get** | One row per job (up to 1,000 per search): title, company, location, date, applicants, full description, seniority, employment type, industries, apply type, recruiter when shown, and the salary turned into numbers |
-| **It costs** | $0.35 per 1,000 jobs, no start fee, no monitoring fee. The first 10 jobs of every run are free. Errors are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.35 per 1,000 jobs, no start fee, no monitoring fee. Up to 10 jobs per run are exempt from the result fee (at most half, rounded down). Errors are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to LinkedIn, or give the external apply link (LinkedIn shows it only to signed-in members) |
 | **What others don't do** | Salary from the posting as numbers, applicants, apply type, recruiter and seniority, with LinkedIn's own filters. |
 

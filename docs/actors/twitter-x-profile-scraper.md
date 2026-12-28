@@ -91,6 +91,8 @@ Start with the Nike handle. Separate account rows from posts and compare replies
 
 Keep it blank. A missing value does not establish that nobody saw the post.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -98,7 +100,7 @@ Keep it blank. A missing value does not establish that nobody saw the post.
 | **You give** | X (Twitter) handles |
 | **We do** | Read each account's profile and its recent posts |
 | **You get** | The profile (followers, following, bio, location, verified type, post count) and one row per post: text, likes, reposts, replies, quotes, views, bookmarks and date, plus every field the supplier returns (`source_data`). **Added by us:** the profile's engagement rate, posts per week and last post date, on every row |
-| **It costs** | $0.29 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `xquik/x-profile-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.29 per 1,000 posts, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `xquik/x-profile-scraper` that this robot runs for you, at its own price (about $0.15 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields

@@ -11,6 +11,8 @@ App reviews from the App Store and Google Play in one run: find apps by keyword,
 
 **Run it on Apify:** [https://apify.com/om_kh/app-store-google-play-reviews-scraper](https://apify.com/om_kh/app-store-google-play-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ App reviews from the App Store and Google Play in one run: find apps by keyword,
 | **You give** | Apple App Store and Google Play app IDs or links, or keywords to find the apps |
 | **We do** | Read the reviews from both stores, in the countries you choose, and filter them before billing |
 | **You get** | One row per review: store, rating, title, text, author, app version, helpful votes, country and date, with a topic and severity |
-| **It costs** | $0.00019 per actionable review ($0.19 per 1,000) + $0.001 per run; other reviews are free. Optional scheduled monitoring: +$0.03 per check (one-off runs never pay it). The first 10 results of every run are free. For App Store reviews in bulk at $0.10 per 1,000, see our App Store Reviews API. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.00019 per actionable review ($0.19 per 1,000) + $0.001 per run; other reviews are free. Optional scheduled monitoring: +$0.03 per check (one-off runs never pay it). Up to 10 results per run are exempt from the result fee (at most half, rounded down). For App Store reviews in bulk at $0.10 per 1,000, see our App Store Reviews API. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to the stores or reply to reviews |
 | **What others don't do** | App Store and Google Play in one run, with developer replies and the app's rating. Each review gets a topic, severity and "needs a reply" flag, and monitor mode returns only reviews that are new since your last run. |
 

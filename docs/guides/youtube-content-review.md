@@ -43,7 +43,7 @@ Open the MKBHD example. Sort by publication date and compare videos of similar a
 
 Use the playlist URL for a curated set or the channel for uploads. Match rows by video URL so the same release is counted once.
 
-First 10 results per run free, then $1.50 per 1,000 videos + $0.001 per run.
+$1.50 per 1,000 videos ($0.50 from 4 January 2027) plus $0.001 per run. Up to 10 eligible videos are exempt from the result fee, capped at half rounded down.
 
 **[Open the example on Apify](https://apify.com/om_kh/youtube-channel-videos-scraper/examples/vigia-youtube-video-watch-quickstart)** · [Review inputs and pricing](../actors/youtube-channel-videos-scraper.md)
 

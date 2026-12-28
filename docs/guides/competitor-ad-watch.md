@@ -35,7 +35,7 @@ Use HubSpot as the exact advertiser in Germany, with the last 30 days and a five
 
 A broad HubSpot search can include partners. Exact matching keeps the selected advertiser. Delivery data varies by region. Spend and clicks are unavailable.
 
-$2 per 1,000 ads, no start fee.
+$1 per 1,000 ads at the base rate, no start fee. Up to 20 eligible ads per run are exempt from the result fee, capped at half rounded down.
 
 **[Open the example on Apify](https://apify.com/om_kh/linkedin-ad-library-scraper/examples/linkedin-ad-library-scraper-crm)** · [Review inputs and pricing](../actors/linkedin-ad-library-scraper.md)
 

@@ -58,6 +58,8 @@ Start with Nike on Instagram. Add another supported account and save a second ex
 
 No. Followers can overlap between platforms. Keep the platform and username together and compare each account against its own baseline.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -65,7 +67,7 @@ No. Followers can overlap between platforms. Keep the platform and username toge
 | **You give** | Instagram and TikTok usernames |
 | **We do** | Read each public profile, and compare with your last run |
 | **You get** | One row per profile: username, name, followers, following, posts, bio, website, verified and business flags, plus every field the supplier returns (`source_data`) |
-| **It costs** | $2.16 per 1,000 profiles + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.16 per 1,000 profiles + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private accounts. Follower history builds up only if you run it on a schedule |
 | **What others don't do** | Instagram, TikTok and YouTube profiles in one table with one schema. Monitor mode tracks follower changes, new posts and all-time highs between runs. |
 

@@ -11,6 +11,8 @@ Bilibili video scraper: bilibili (B站) scraper by keyword (with date window), v
 
 **Run it on Apify:** [https://apify.com/om_kh/bilibili-scraper](https://apify.com/om_kh/bilibili-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Bilibili video scraper: bilibili (B站) scraper by keyword (with date window), v
 | **You give** | Keywords, video links, creator UIDs, or nothing for the popular-now board |
 | **We do** | Read Bilibili (哔哩哔哩) without a login |
 | **You get** | Videos (views, likes, coins, favorites, shares, comments, danmaku count, tags, top comments), creators (followers, videos, likes) and danmaku bullet comments |
-| **It costs** | $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run. The first 10 videos or creators of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $4 per 1,000 videos or creators, $0.20 per 1,000 danmaku, + $0.001 per run. Up to 10 videos or creators per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Bilibili or download videos |
 | **What others don't do** | Videos by keyword with a date window, by link, by creator or from the popular board, with danmaku and top comments, and the creator's followers and verified title on the same run. |
 

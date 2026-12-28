@@ -19,6 +19,8 @@ Count stars for ratings and text for written opinions. Reviewers can leave stars
 
 The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -26,7 +28,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | **You give** | Google Maps places (business names or links) |
 | **We do** | Read each place's Google Maps reviews |
 | **You get** | One row per review: stars, text, date, likes, reviewer (Local Guide or not, number of reviews), the owner's reply, plus the place's score, review count, address and category, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.30 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/Google-Maps-Reviews-Scraper` that this robot runs for you, at its own price (about $0.60 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.30 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/Google-Maps-Reviews-Scraper` that this robot runs for you, at its own price (about $0.60 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key, sign in, or reply to reviews |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 

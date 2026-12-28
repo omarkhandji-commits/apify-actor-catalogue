@@ -29,6 +29,8 @@ Collecting captions for a research brief? Paste both video links into the same *
 - **After the run**, match each transcript to its video ID. Keep the successful rows. If a video has no accessible captions, check it on YouTube before retrying that link alone.
 - **Compare the fees.** At base rates, two billable transcripts cost $0.004 before 8 January 2027 whether you group them or run them separately. Once the scheduled $0.001 start fee takes effect, one run costs $0.005 versus $0.006 for two separate runs. Plan discounts and free allowances can change the total.
 
+When the current batch already has enough successful videos to fill your budget, the Actor skips extra attempts for unavailable videos. It keeps the first parallel group so a slow first video does not block the next one. You still get the dataset, `RUN_SUMMARY.json` and `REPORT.html`. Check the reported errors before retrying individual links.
+
 ## In short
 
 | | |

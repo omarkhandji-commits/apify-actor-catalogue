@@ -1,15 +1,17 @@
 ---
 title: "App Store Reviews Scraper"
-description: "App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews, first 50 per run free. No API key, no login. JSON, CSV, Excel, API, MCP."
+description: "App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews + $0.001/run. No API key, no login. JSON, CSV, Excel, API, MCP."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # App Store Reviews Scraper
 
-App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews, first 50 per run free. No API key, no login. JSON, CSV, Excel, API, MCP.
+App Store reviews scraper API: Apple reviews for any app, several countries per run, with rating, title, text, author, version and date. $0.10 per 1,000 reviews + $0.001/run. No API key, no login. JSON, CSV, Excel, API, MCP.
 
 **Run it on Apify:** [https://apify.com/om_kh/appstore-reviews-api](https://apify.com/om_kh/appstore-reviews-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
+
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 50 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
 
 ## In short
 

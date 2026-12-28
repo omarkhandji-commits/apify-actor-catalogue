@@ -55,6 +55,8 @@ Both company records in the 9 December 2026 test included a size range, employee
 
 The published size range and the employee count shown on LinkedIn are different measures. Neither verifies current payroll. Use the website to distinguish similarly named companies.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

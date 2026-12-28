@@ -13,7 +13,7 @@ Use the **AliExpress Search Scraper**. Give it keywords or AliExpress search lin
 orders, price low or high) and optional filters (price range in USD, minimum rating, minimum units sold). It returns
 one row per unique product with the **seller's own price**, the **price displayed on the page**, list price, discount, rating, units sold, Choice flag,
 delivery days and dates when shown, and badges such as "Lowest price in 90 days", with ads flagged or removed. Up to 3,000 products per
-search. $1.50 per 1,000 products + $0.001 per run, the first 10 of every run free. No login.
+search. $1.50 per 1,000 products + $0.001 per run. Up to 10 products per run are exempt from the result fee, capped at half rounded down. No login.
 
 Why "real price": AliExpress shows logged-out visitors a one-time new-shopper deal on many products (on 15 October
 2026, 40-55% of "phone case" results showed $0.33 to $1.09 teasers). This Actor returns the seller's own price, before
@@ -108,8 +108,7 @@ Real row, read on 15 October 2026 (search "phone case" sorted by orders):
 
 ## Price
 
-$0.003 per product ($3 per 1,000), no start fee, first 10 products of every run free. Searches with no product and
-AliExpress outages are never charged. Paid Apify plans get lower tier prices.
+$1.50 per 1,000 products + $0.001 per run. Up to 10 products per run are exempt from the result fee, capped at half rounded down. No product fee applies to errors. The start fee still applies.
 
 ## Questions
 

@@ -54,6 +54,8 @@ In a 10-post test on 11 December 2026, all ten rows had share counts and an enga
 
 Not necessarily. Only posts returned by the provider are included. Check the publication dates. Engagement relative to followers does not measure reach or sales.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -61,7 +63,7 @@ Not necessarily. Only posts returned by the provider are included. Check the pub
 | **You give** | Public Facebook page links |
 | **We do** | Read the page's posts |
 | **You get** | One row per post: text, link, date, reactions by type, comments, shares, video length, page followers and engagement rate, plus every field the supplier returns (`source_data`). **Added by us:** engagement per post (reactions + comments + shares) and its rate against the page's followers |
-| **It costs** | $2.33 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor that this robot runs for you, at its own price: `memo23/facebook-page-posts-scraper` (about $0.99 per 1,000 results), or `topapi/facebook-page-posts-scraper` in fast mode (about $1.20 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.33 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor that this robot runs for you, at its own price: `memo23/facebook-page-posts-scraper` (about $0.99 per 1,000 results), or `topapi/facebook-page-posts-scraper` in fast mode (about $1.20 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Facebook or read private profiles and groups |
 
 ## Input fields

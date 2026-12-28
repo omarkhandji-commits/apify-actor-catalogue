@@ -11,6 +11,8 @@ Compare two ad-creative snapshots and get back only what changed: new ads, edite
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-ad-creative-tracker](https://apify.com/om_kh/facebook-ad-creative-tracker) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Compare two ad-creative snapshots and get back only what changed: new ads, edite
 | **You give** | Two snapshots of your own ad records (before and after) |
 | **We do** | Compare them and keep only what changed |
 | **You get** | One row per change: new ad, edited copy, swapped landing page or dropped ad. An edited ad says which field changed (`changed_fields`) and what it said before (`previous_values`) |
-| **It costs** | $2 per 1,000 changed ads + $0.001 per run. The first 10 results of every run are free. No scraping, so no supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 changed ads + $0.001 per run. Up to 10 results per run are exempt from the result fee (at most half, rounded down). No scraping, so no supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Fetch ads from Facebook: you bring the records (for that, use our Facebook Ads Library Scraper) |
 | **What others don't do** | Compares two snapshots of ad creatives and returns only what changed: new ads, edited copy or landing page, and ads that stopped. Long-running ads are flagged as likely winners. |
 

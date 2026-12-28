@@ -48,6 +48,8 @@ Search for AI agents tutorials. Separate short clips from longer tutorials befor
 
 No. Search results change. Save the query, retrieval date and video link with each export.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -55,7 +57,7 @@ No. Search results change. Save the query, retrieval date and video link with ea
 | **You give** | Keywords, with optional filters (upload date, length, HD, 4K, subtitles) |
 | **We do** | Search YouTube |
 | **You get** | One row per video: exact views, length, channel, handle, verified badge, 4K / CC / live badges, date and rank, plus Shorts and live streams |
-| **It costs** | **$0.50 per 1,000 videos** + $0.001 per run. The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$0.50 per 1,000 videos** + $0.001 per run. Up to 10 results per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a YouTube API key. YouTube stops one search after a few hundred results: split the search for more |
 | **What others don't do** | Up to 1,000 videos per keyword with exact views, 4K, CC and live badges, plus Shorts and live streams, with no API key. |
 

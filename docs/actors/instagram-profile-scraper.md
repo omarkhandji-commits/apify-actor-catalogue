@@ -55,6 +55,8 @@ Use Nike as the starting profile. Separate Reels from still images and compare c
 
 No. Some post types have no video metric. Compare equivalent formats and keep missing values separate.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -62,7 +64,7 @@ No. Some post types have no video metric. Compare equivalent formats and keep mi
 | **You give** | Instagram usernames or profile links |
 | **We do** | Read the latest posts and reels of each public profile |
 | **You get** | One row per post: caption, link, comments, video views and length, music, mentions, place, type and date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/instagram-scraper` that this robot runs for you, at its own price (about $2.70 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 posts + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/instagram-scraper` that this robot runs for you, at its own price (about $2.70 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, use your account, or read private content |
 | **What others don't do** | Every post row also carries the account card: followers, engagement rate, posting pace and last post date, so one run gives both the posts and the profile. Monitor mode returns only new posts. |
 

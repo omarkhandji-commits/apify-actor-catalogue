@@ -11,6 +11,8 @@ Workday jobs API: jobs from any Workday careers site, or search 2,000+ Workday c
 
 **Run it on Apify:** [https://apify.com/om_kh/workday-jobs-api](https://apify.com/om_kh/workday-jobs-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 3 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Workday jobs API: jobs from any Workday careers site, or search 2,000+ Workday c
 | **You give** | Workday careers links (myworkdayjobs.com), up to 100 per run, or nothing: search all Workday companies by keyword |
 | **We do** | Read each company's official public Workday job feed; filters run before billing |
 | **You get** | One row per open job: title, location, posted date, apply link, contract type, work arrangement, city and country, salary when written, job function, seniority; full description when you tick it |
-| **It costs** | $0.10 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.004**. The first 3 jobs of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.10 per 1,000 jobs + $0.001 per run. A company with 35 open roles costs about **$0.004**. Up to 3 jobs per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login |
 | **What others don't do** | Searches 2,000+ Workday companies by keyword in one run, with filters applied before billing, salary, seniority and contract type. |
 

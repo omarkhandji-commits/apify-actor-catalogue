@@ -11,6 +11,8 @@ TED Europa tenders scraper: EU public tenders from TED, the official EU journal:
 
 **Run it on Apify:** [https://apify.com/om_kh/eu-tenders-scraper](https://apify.com/om_kh/eu-tenders-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ TED Europa tenders scraper: EU public tenders from TED, the official EU journal:
 | **You give** | Keywords, countries, CPV codes and dates |
 | **We do** | Read TED, the official journal of EU public procurement, through its official API |
 | **You get** | One row per notice: open calls with deadline, estimated value, buyer email, documents and submission links; contract awards with the winning companies, their emails and the contract value |
-| **It costs** | $1.50 per 1,000 notices + $0.001 per run. The first 20 notices of every run are free; a query TED rejects is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.50 per 1,000 notices + $0.001 per run. Up to 20 notices per run are exempt from the result fee (at most half, rounded down); a query TED rejects is never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Cover tenders below the EU thresholds (those are on each country's own portal), or return more than 15,000 notices per query |
 | **What you also get** | The TED codes in plain words, the date to ask to take part when there is no tender date, winners with phone and website, optional AI summary. |
 

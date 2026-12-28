@@ -39,6 +39,8 @@ Open the Allbirds example. Keep the product URL fixed, save a baseline and check
 
 The tracker builds a history from your observations. A first price is a baseline. Compare the same variant and currency when reviewing later changes.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -46,7 +48,7 @@ The tracker builds a history from your observations. A first price is a baseline
 | **You give** | Amazon ASINs or Shopify product links |
 | **We do** | Read each product's current price and stock, and compare with your last run |
 | **You get** | One row per product: name, price, in stock or not, store, link, and what changed (price drop, restock). Shopify rows add the price before discount, discount %, photo, brand, product type and SKU when the store publishes them, plus every field the supplier returns (`source_data`) |
-| **It costs** | **$0.50 per 1,000 products** ($0.0005 each), no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `delicious_zebu/amazon-product-details-scraper` that this robot runs for you, at its own price ($2.50 per 1,000 products on the free plan, $1.50 on paid plans). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$0.50 per 1,000 products** ($0.0005 each), no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `delicious_zebu/amazon-product-details-scraper` that this robot runs for you, at its own price ($2.50 per 1,000 products on the free plan, $1.50 on paid plans). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Amazon or buy anything. A price history builds up only if you run it on a schedule |
 | **What others don't do** | Amazon and Shopify products in the same run. Monitor mode builds the price history for you: price drops and rises with the percentage, back in stock, out of stock, and whether the price is the lowest ever seen. |
 

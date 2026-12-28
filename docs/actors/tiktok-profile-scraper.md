@@ -54,6 +54,8 @@ Start with the example creator. Compare a group of recent uploads with similar p
 
 No. Review a group of recent videos and look for consistent engagement. Public counts cannot establish sales or unique reach.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -61,7 +63,7 @@ No. Review a group of recent videos and look for consistent engagement. Public c
 | **You give** | TikTok usernames or profile links |
 | **We do** | Read the videos of each public profile |
 | **You get** | One row per video: caption, link, views, likes, comments, shares, saves, length, music and hashtags, plus the creator's followers, bio and verified badge, plus every field the supplier returns (`source_data`). **Added by us:** the creator's engagement rate, videos per week and last video date, on every row |
-| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apidojo/tiktok-scraper` that this robot runs for you, at its own price (about $0.30 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apidojo/tiktok-scraper` that this robot runs for you, at its own price (about $0.30 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, use your account, or read private content |
 
 ## Input fields

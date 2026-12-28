@@ -11,6 +11,8 @@ Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant
 
 **Run it on Apify:** [https://apify.com/om_kh/tripadvisor-reviews-scraper](https://apify.com/om_kh/tripadvisor-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Tripadvisor reviews scraper API: bulk-download reviews for any hotel, restaurant
 | **You give** | TripAdvisor links of hotels, restaurants or attractions |
 | **We do** | Read the place's most recent reviews |
 | **You get** | One row per review: rating, title, text, trip type, travel date, helpful votes, photos, traveler location and the owner's reply, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.25 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `kaix/tripadvisor-reviews-scraper` that this robot runs for you, at its own price (about $0.05 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.25 per 1,000 reviews, no start fee. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `kaix/tripadvisor-reviews-scraper` that this robot runs for you, at its own price (about $0.05 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to TripAdvisor or reply to reviews |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 

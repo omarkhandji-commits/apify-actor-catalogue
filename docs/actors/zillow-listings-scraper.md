@@ -11,6 +11,8 @@ Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, ba
 
 **Run it on Apify:** [https://apify.com/om_kh/zillow-listings-scraper](https://apify.com/om_kh/zillow-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape Zillow listings by search URL, ZIP code or city: address, price, beds, ba
 | **You give** | Zillow search links, ZIP codes or cities |
 | **We do** | Read the listings, and compare with your last run |
 | **You get** | One row per listing: address, price, beds, baths, area, lot size, status, days on Zillow, Zestimate, rent Zestimate, price per square foot, open house, broker and photos (empty when Zillow does not show them), with new listings and price cuts flagged, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.30 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `deepmine/zillow-scraper` that this robot runs for you, at its own price (about $0.89 per 1,000 results). If it returns nothing, `lergassy/zillow-scraper` is asked instead (about $1.30 per 1,000). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.30 per 1,000 listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `deepmine/zillow-scraper` that this robot runs for you, at its own price (about $0.89 per 1,000 results). If it returns nothing, `lergassy/zillow-scraper` is asked instead (about $1.30 per 1,000). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Zillow or contact agents |
 | **What others don't do** | Flags new listings, price cuts (with the percentage) and homes going pending or sold, and tells you when a price is the lowest seen for that home. Monitor mode returns only what changed since your last run. |
 

@@ -13,6 +13,8 @@ Scrape TikTok videos for any hashtag: caption, URL, views, comments, shares, sav
 
 [Check an existing JSON export](../read-results.html#vigia-tiktok-hashtag-monitor) in your browser. The original file stays unchanged.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -20,7 +22,7 @@ Scrape TikTok videos for any hashtag: caption, URL, views, comments, shares, sav
 | **You give** | TikTok hashtags |
 | **We do** | Read the videos posted under each hashtag |
 | **You get** | One row per video: caption, link, views, comments, shares, saves, length and music, plus the creator's name, bio, total likes and verified badge, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apidojo/tiktok-scraper` that this robot runs for you, at its own price (about $0.30 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `apidojo/tiktok-scraper` that this robot runs for you, at its own price (about $0.30 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, use your account, or read private content |
 | **What others don't do** | Flags hashtags that are taking off, adds an engagement rate to each video and the creator's bio and followers. Monitor mode returns only new videos since your last run. |
 

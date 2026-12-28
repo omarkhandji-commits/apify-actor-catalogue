@@ -11,6 +11,8 @@ eBay sold listing prices scraper: scrape completed eBay sales for any search: so
 
 **Run it on Apify:** [https://apify.com/om_kh/ebay-sold-listings-scraper](https://apify.com/om_kh/ebay-sold-listings-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ eBay sold listing prices scraper: scrape completed eBay sales for any search: so
 | **You give** | eBay searches |
 | **We do** | Read eBay's completed (sold) listings, and compare with your last run |
 | **You get** | One row per sale: title, sold price, shipping, total, sale date, condition, listing type, best offer accepted, seller and feedback, item ID and link |
-| **It costs** | $2 per 1,000 sold listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `caffein.dev/ebay-sold-listings` that this robot runs for you, at its own price (about $4 per 1,000 results), so about **$6 per 1,000 in total**. The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2 per 1,000 sold listings + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `caffein.dev/ebay-sold-listings` that this robot runs for you, at its own price (about $4 per 1,000 results), so about **$6 per 1,000 in total**. Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to eBay, buy or bid. These are real sale prices, not asking prices |
 | **What others don't do** | Watches a search for new sold listings and sold-price moves, with the size of each move and whether it is the lowest price seen so far. Monitor mode returns only what changed since your last run. |
 

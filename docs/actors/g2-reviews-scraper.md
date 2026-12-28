@@ -11,6 +11,8 @@ Bulk-download G2 reviews for any software product: rating, title, review text, e
 
 **Run it on Apify:** [https://apify.com/om_kh/g2-reviews-scraper](https://apify.com/om_kh/g2-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Bulk-download G2 reviews for any software product: rating, title, review text, e
 | **You give** | G2 software product links |
 | **We do** | Read the product's reviews |
 | **You get** | One row per review: star rating, NPS, title, text, date, company size, industry and the sub-scores (ease of use, support...), plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/g2-scraper` that this robot runs for you, at its own price (about $5.75 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 reviews + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `automation-lab/g2-scraper` that this robot runs for you, at its own price (about $5.75 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to G2 or write reviews |
 | **What others don't do** | Tags every review with a topic, a severity and a "needs a reply" flag, says why it matters, warns when review volume surges suddenly, and keeps the rating trend between runs. Monitor mode returns only the reviews that are new since your last run. |
 

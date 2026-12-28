@@ -48,6 +48,8 @@ Start with cooking and open profiles with consistent recent views. Check the las
 
 A single viral upload can skew the average. The median helps compare typical recent performance when enough videos are available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 3 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -55,7 +57,7 @@ A single viral upload can skew the average. The median helps compare typical rec
 | **You give** | A niche (`skincare routine`) or creators' usernames |
 | **We do** | Find creators and measure their recent videos |
 | **You get** | One row per creator: followers, median views of recent videos, engagement rate, how often they post, last video date, average views, likes, comments and shares per video, the hashtags they use most, their 5 latest videos found, their photo, and a score with its reasons, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.30 per 1,000 results). The first 3 creators of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.60 per 1,000 qualified creators + $0.002 per verified business contact. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.30 per 1,000 results). Up to 3 creators per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to TikTok or send messages to creators |
 | **What others don't do** | Gives each creator a score with the reasons behind it, plus median views, engagement rate and posting cadence, so you rank creators without opening profiles. Monitor mode returns only new creators. |
 

@@ -47,6 +47,8 @@ Start with data analyst roles in Australia and Singapore. Separate markets and s
 
 No. Check currency and pay period first. Leave undisclosed amounts blank and keep the job link for verification.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

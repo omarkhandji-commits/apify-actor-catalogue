@@ -11,6 +11,8 @@ Hacker News data scraper: search stories and comments by keyword, or read the fr
 
 **Run it on Apify:** [https://apify.com/om_kh/hacker-news-scraper](https://apify.com/om_kh/hacker-news-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Hacker News data scraper: search stories and comments by keyword, or read the fr
 | **You give** | Keywords, with optional dates and minimum points |
 | **We do** | Search the official Hacker News (Algolia) API |
 | **You get** | One row per story or comment: title, link, author, points, comment count, date, text and the Hacker News link |
-| **It costs** | $0.19 per 1,000 stories and comments + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). The first 10 results of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.19 per 1,000 stories and comments + $0.001 per run. Optional scheduled monitoring: +$0.002 per check (one-off runs never pay it). Up to 10 results per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, vote or post |
 | **What others don't do** | Reads Hacker News through its official APIs, with filters on points and comments and up to 10,000 results per search. |
 

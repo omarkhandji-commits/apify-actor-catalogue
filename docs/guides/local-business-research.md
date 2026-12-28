@@ -59,7 +59,7 @@ Start with the sample website. Review the evidence for each address and keep com
 
 No. It checks the mail setup for the domain. Confirm the evidence and whether you have permission to use each contact.
 
-First 5 verified leads per run free, then $0.01 each. $0.001 per run.
+$0.01 per verified lead plus $0.001 per run. Up to 5 eligible leads per run are exempt from the result fee, capped at half rounded down.
 
 **[Open the example on Apify](https://apify.com/om_kh/vigia-lead-quality-api/examples/vigia-lead-quality-api-quickstart)** · [Review inputs and pricing](../actors/vigia-lead-quality-api.md)
 

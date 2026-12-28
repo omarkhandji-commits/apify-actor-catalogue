@@ -62,6 +62,8 @@ Use the example profile or a public account you manage. Group entries by communi
 
 Separate posts from comments first. Scores mean different things across communities, and content that is no longer public can be missing.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

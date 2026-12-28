@@ -52,6 +52,8 @@ Search for phone cases. Check the minimum order against your target quantity bef
 
 A listed quantity price is only one part of the cost. Check the tier, delivery, duties and seller terms before comparing quotes.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 3 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -59,7 +61,7 @@ A listed quantity price is only one part of the cost. Check the tier, delivery, 
 | **You give** | 1688 product links, or product keywords such as `phone case` |
 | **We do** | Read each product's wholesale offer and check the seller with evidence, never a guess |
 | **You get** | One row per product: the real price for each minimum order quantity (MOQ) and whether the seller is a factory or a trader, with the proof, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.0028 per product + $0.002 per verified supplier + $0.0008 per price tier, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $4.99 per 1,000 results). The first 3 results of every run are free of this robot's fee; an item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.0028 per product + $0.002 per verified supplier + $0.0008 per price tier, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $4.99 per 1,000 results). Up to 3 results per run are exempt from the result fee (at most half, rounded down); an item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to 1688, place orders or contact sellers |
 | **What others don't do** | Gives a factory-or-trader verdict, the real price for each MOQ tier, and a source link behind each field. Duplicates are removed. Monitor mode returns only new products. |
 

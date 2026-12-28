@@ -11,6 +11,8 @@ Telegram channel posts scraper: scrape public Telegram channels: post text, date
 
 **Run it on Apify:** [https://apify.com/om_kh/telegram-channel-scraper](https://apify.com/om_kh/telegram-channel-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |

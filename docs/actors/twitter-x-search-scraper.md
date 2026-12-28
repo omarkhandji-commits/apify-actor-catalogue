@@ -43,6 +43,8 @@ Replace OpenAI with your product or category. Sort by signal score and review th
 
 No. A complaint can be a request for support. Review the linked post and count only explicit requests for a product or alternative.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -50,7 +52,7 @@ No. A complaint can be a request for support. Review the linked post and count o
 | **You give** | Keywords, hashtags or X search queries |
 | **We do** | Search X (Twitter), then clean and check every post |
 | **You get** | One row per post: text, link, author, likes, reposts, replies and date, as JSON, CSV or Excel, plus every field the supplier returns (`source_data`). **Added by us:** a buying signal on every post (looking for a tool, leaving a competitor, complaining) with a short plain-English reason |
-| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.15 per 1,000), so about **$0.47 per 1,000 in total**. When that supplier is busy, a second one (`apidojo/tweet-scraper`, about $0.40 per 1,000) answers instead, so about $0.72 in total. The first 10 results of every run are free of this robot's fee |
+| **It costs** | $0.32 per 1,000 posts. Apify also bills the supplier Actor this robot runs for you, at its own price (about $0.15 per 1,000), so about **$0.47 per 1,000 in total**. When that supplier is busy, a second one (`apidojo/tweet-scraper`, about $0.40 per 1,000) answers instead, so about $0.72 in total. Up to 10 results per run are exempt from the result fee (at most half, rounded down) |
 | **It does not** | Sign in to X or need an X API key |
 
 ## Input fields

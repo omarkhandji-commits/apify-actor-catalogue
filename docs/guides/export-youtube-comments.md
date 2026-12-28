@@ -71,7 +71,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~youtube-comments-scraper/run-s
 
 ## Price
 
-$0.40 per 1,000 comments + $0.001 per run. The first 10 results of every run are free. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
+$0.40 per 1,000 comments + $0.001 per run. Up to 10 eligible comments are exempt from the result fee per run, capped at half rounded down. Set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 

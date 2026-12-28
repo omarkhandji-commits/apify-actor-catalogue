@@ -19,6 +19,8 @@ Use price for numeric comparisons. Read priceText for terms such as requests for
 
 The optional `resultNote` explains a missing value or a different row type. A blank value is not proof of zero. Existing columns and the original export remain available.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 20 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -26,7 +28,7 @@ The optional `resultNote` explains a missing value or a different row type. A bl
 | **You give** | Craigslist search links or single posting links, or cities with a category and keywords |
 | **We do** | Read the listings, beyond Craigslist's 360-result limit |
 | **You get** | One row per listing: title, price, currency, date, region, category name, GPS, photos and link; option: full description, attributes as a key → value map (bedrooms, condition, odometer, make...), city, state and ZIP code, subcategory, post ID and reply token |
-| **It costs** | $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run. The first 20 listings of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 listings, $1.50 per 1,000 with details, + $0.001 per run. Up to 20 listings per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Reveal the poster's hidden contact (Craigslist relays it); emails and phone numbers written in the posting text are extracted |
 | **What others don't do** | Goes past the 360-result limit by splitting a big search into price bands, and extracts emails and phone numbers written in the posting text. |
 

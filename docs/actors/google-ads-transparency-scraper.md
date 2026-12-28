@@ -11,6 +11,8 @@ Google Ads Transparency scraper for any domain, advertiser name or ID: ad headli
 
 **Run it on Apify:** [https://apify.com/om_kh/google-ads-transparency-scraper](https://apify.com/om_kh/google-ads-transparency-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Google Ads Transparency scraper for any domain, advertiser name or ID: ad headli
 | **You give** | Domains, advertiser names or advertiser IDs, with optional country, platform, format and date filters |
 | **We do** | Read Google's Ads Transparency Center |
 | **You get** | One row per ad: headline, description, format, first and last shown dates, days running, image or video, every country it ran in, and for EU ads the impressions, platforms and targeting |
-| **It costs** | $1.40 per 1,000 ads, no start fee, no monitoring fee. The first 10 ads of every run are free. Inputs that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1.40 per 1,000 ads, no start fee, no monitoring fee. Up to 10 ads per run are exempt from the result fee (at most half, rounded down). Inputs that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Solve CAPTCHAs, or give impressions and targeting outside the EU (Google does not publish them) |
 | **What others don't do** | Gives days running, first and last shown date, and EU impressions and targeting for each ad, with filters by country, platform, format and dates. |
 

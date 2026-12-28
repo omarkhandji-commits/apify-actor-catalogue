@@ -11,6 +11,8 @@ description: "1688 reverse image search and supplier finder: upload an image, ge
 
 **Run it on Apify:** [https://apify.com/om_kh/1688-reverse-image-product-finder](https://apify.com/om_kh/1688-reverse-image-product-finder) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 3 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ description: "1688 reverse image search and supplier finder: upload an image, ge
 | **You give** | Links to product photos |
 | **We do** | Search 1688 by image and check each matching supplier |
 | **You get** | One row per match (the Matches table view lists each product on its own line): price range in CNY and USD, minimum order quantity (MOQ), price per quantity tier, units sold, repeat-buyer rate, supplier name, type, city, province, years on 1688, score and factory audit, the factory link and the source page behind every match, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.0035 per match + $0.002 per image + $0.001 per supplier check, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $2.35 per 1,000 matches with 10 matches per photo, English titles included, read on 2026-11-27). The first 3 results of every run are free of this robot's fee; an item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.0035 per match + $0.002 per image + $0.001 per supplier check, + $0.001 per run. Apify also bills the supplier Actor this robot runs for you, at its own price (about $2.35 per 1,000 matches with 10 matches per photo, English titles included, read on 2026-11-27). Up to 3 results per run are exempt from the result fee (at most half, rounded down); an item that returns an error is never charged. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to 1688, place orders or contact sellers |
 | **What others don't do** | One bad photo never stops the batch and zero matches are never billed. Results are de-duplicated and scored by how closely they match your photo, with the price for each variant, MOQ and shop. Monitor mode returns only new matches. |
 

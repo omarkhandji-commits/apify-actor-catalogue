@@ -11,6 +11,8 @@ Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, review
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-best-sellers-scraper](https://apify.com/om_kh/amazon-best-sellers-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape any Amazon Best Sellers category: rank, title, ASIN, price, stars, review
 | **You give** | Amazon Best Sellers category links |
 | **We do** | Read the category's best-seller list |
 | **You get** | One row per product: rank, title, ASIN, price, stars, review count, Prime, Amazon's Choice and deal flags, category path, image and link, plus every field the supplier returns (`source_data`). **Added by us:** in monitor mode, only the new entrants since your last run, and how many places each product moved up or down |
-| **It costs** | $0.50 per 1,000 products + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `santamaria-automations/amazon-bestsellers-scraper` that this robot runs for you, at its own price (about $1 per 1,000 results). The first 10 results of every run are free of this robot's fee. Products re-delivered because they moved (only when you ask for them) cost the same per result. |
+| **It costs** | $0.50 per 1,000 products + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `santamaria-automations/amazon-bestsellers-scraper` that this robot runs for you, at its own price (about $1 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). Products re-delivered because they moved (only when you ask for them) cost the same per result. |
 | **It does not** | Sign in to Amazon or give sales numbers |
 
 ## Input fields

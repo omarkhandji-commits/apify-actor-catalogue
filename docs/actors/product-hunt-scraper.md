@@ -54,6 +54,8 @@ The following keys also appeared in our test. A different search or source may o
 - `proConTags_easy_to_use`, `proConTags_ecosystem_connectivity`, `proConTags_high_pricing`, `proConTags_no_code_platform`, `proConTags_responsive_design`
 - `proConTags_seamless_integration`
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -61,7 +63,7 @@ The following keys also appeared in our test. A different search or source may o
 | **You give** | A day or a topic on Product Hunt |
 | **We do** | Read the launches of that day or topic |
 | **You get** | One row per launch: name, tagline, description, link, launch-day votes only if supplied, daily / weekly / monthly rank, makers and launch date, plus every field the supplier returns (`source_data`) |
-| **It costs** | $1 per 1,000 launches + $0.001 per run. Optional scheduled monitoring: +$0.006 per check (one-off runs never pay it). Apify also bills the supplier used in your mode (`memo23/producthunt-scraper` for the daily board or `logiover/product-hunt-daily-launches-scraper` for a topic), at its own rate. The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $1 per 1,000 launches + $0.001 per run. Optional scheduled monitoring: +$0.006 per check (one-off runs never pay it). Apify also bills the supplier used in your mode (`memo23/producthunt-scraper` for the daily board or `logiover/product-hunt-daily-launches-scraper` for a topic), at its own rate. Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Product Hunt or upvote |
 | **What others don't do** | Reads launches by day or by topic, using the Pacific-time launch day that Product Hunt uses. Monitor mode returns only new launches since your last run. |
 

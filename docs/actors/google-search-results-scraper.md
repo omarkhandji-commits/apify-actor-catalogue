@@ -11,6 +11,8 @@ Scrape Google search results for any keyword: position, title, URL, domain and s
 
 **Run it on Apify:** [https://apify.com/om_kh/google-search-results-scraper](https://apify.com/om_kh/google-search-results-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 3 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Scrape Google search results for any keyword: position, title, URL, domain and s
 | **You give** | Keywords, and optionally your own website |
 | **We do** | Search Google for each keyword and record every ranking result |
 | **You get** | One row per result: position, title, link, domain and snippet, plus where your site ranks and what moved since your last run, plus every field the supplier returns (`source_data`) |
-| **It costs** | **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run. Optional scheduled monitoring: +$0.02 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/google-search-scraper` that this robot runs for you, at its own price (about $4.50 per 1,000 results). The first 3 keywords of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$7 per 1,000 keywords checked** (all ranking rows of a keyword included), **$1 per 1,000 from 31 December 2026**, + $0.001 per run. Optional scheduled monitoring: +$0.02 per check (one-off runs never pay it). Apify also bills the supplier Actor `apify/google-search-scraper` that this robot runs for you, at its own price (about $4.50 per 1,000 results). Up to 3 keywords per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a Google API key, or give search volumes |
 | **What others don't do** | Tells you where YOUR domains rank for each keyword, how they moved since the last check and whether it is their best position so far, with one billable row per keyword. Monitor mode returns only the changes. |
 

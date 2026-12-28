@@ -1,19 +1,21 @@
 ---
 title: "YouTube Comments & Replies Scraper - Playlists $0.40/1K"
-description: "YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP."
+description: "YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000 + $0.001/run. No API key, no login. JSON, CSV, API, MCP."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # YouTube Comments & Replies Scraper - Playlists $0.40/1K
 
-YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000, first 10 per run free. No API key, no login. JSON, CSV, API, MCP.
+YouTube comments scraper with replies, for videos and playlists: up to 50,000 comments per video with replies, newest or top first, date limit, exact likes, reply count, author channel, pinned and creator-heart flags. $0.40 per 1,000 + $0.001/run. No API key, no login. JSON, CSV, API, MCP.
 
 **Run it on Apify:** [https://apify.com/om_kh/youtube-comments-scraper](https://apify.com/om_kh/youtube-comments-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
 ## How to check your export
 
 Count unique `commentId` values for each `videoId`. Match replies to their parent with `replyToCid`. If the parent is absent, keep the reply separate until you have the matching thread. After an interrupted export, merge by ID before counting comments.
+
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
 
 ## In short
 
@@ -22,7 +24,7 @@ Count unique `commentId` values for each `videoId`. Match replies to their paren
 | **You give** | YouTube video links, or a channel or playlist link (its latest videos) |
 | **We do** | Read the video's comments, and their replies if you want |
 | **You get** | One row per comment (up to 50,000 per video): text, author, likes, reply count, date and a direct link |
-| **It costs** | **$0.40 per 1,000 comments** + $0.001 per run. The first 10 results of every run are free. A video with comments turned off costs nothing. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$0.40 per 1,000 comments** + $0.001 per run. Up to 10 results per run are exempt from the result fee (at most half, rounded down). A video with comments turned off costs nothing. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Need a YouTube API key or sign in. Old comments have approximate dates (YouTube shows "3 weeks ago") |
 
 ## Input fields

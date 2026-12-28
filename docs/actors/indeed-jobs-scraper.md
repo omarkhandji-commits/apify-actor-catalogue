@@ -11,6 +11,8 @@ Indeed jobs scraper API: listings for any title or location with full descriptio
 
 **Run it on Apify:** [https://apify.com/om_kh/indeed-jobs-scraper](https://apify.com/om_kh/indeed-jobs-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Indeed jobs scraper API: listings for any title or location with full descriptio
 | **You give** | A job title or keyword and a location |
 | **We do** | Search Indeed and read each listing |
 | **You get** | One row per job: title, full description, posting date, urgent-hire and high-volume flags, and the link, plus every field the supplier returns (`source_data`). **Added by us:** salary as numbers (min, max, currency, period, per-year equivalent), remote / hybrid / on-site, contract type and the skills named in the description |
-| **It costs** | **$0.25 per 1,000 jobs** + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `valig/indeed-jobs-scraper` that this robot runs for you, at its own price (about $0.10 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | **$0.25 per 1,000 jobs** + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `valig/indeed-jobs-scraper` that this robot runs for you, at its own price (about $0.10 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to Indeed or apply to jobs |
 
 ## Input fields

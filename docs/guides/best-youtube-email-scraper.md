@@ -34,6 +34,8 @@ The other 26 channels publish no email that a public-page tool can read:
 
 ## The main YouTube email scrapers on Apify
 
+**Current base pricing for om_kh from 20 December 2026.** $10 per 1,000 billable emails plus $0.50 per 1,000 billable channel checks and $0.001 per run. The benchmark and table below reflect historical prices.
+
 Store figures read on 2026-10-17. "Runs that succeed" is the Store's own 30-day count.
 
 | Actor | Users (30 days) | Price | Runs that succeed | How it gets emails |

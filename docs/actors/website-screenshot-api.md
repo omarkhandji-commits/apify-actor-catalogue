@@ -11,6 +11,8 @@ Website screenshot generator API: full-page or viewport PNG, JPEG or PDF of any 
 
 **Run it on Apify:** [https://apify.com/om_kh/website-screenshot-api](https://apify.com/om_kh/website-screenshot-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 5 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ Website screenshot generator API: full-page or viewport PNG, JPEG or PDF of any 
 | **You give** | Up to 1,000 web page links, a device and a format |
 | **We do** | Open each page in a real Chrome browser and capture it |
 | **You get** | One row per page: a public link to the PNG, JPEG or PDF file, the final URL, HTTP status, page title and load time |
-| **It costs** | $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB). The first 5 screenshots of every run are free. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $2.50 per 1,000 screenshots, $4 per 1,000 full-page screenshots or PDFs, + $0.001 per GB of run memory per run ($0.004 at the default 4 GB). Up to 5 screenshots per run are exempt from the result fee (at most half, rounded down). No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in to sites. Very long pages are cut at 12,000 pixels |
 | **What you also get** | Consent walls hidden, empty ad boxes closed, lazy images loaded, the real page height, and a clear mark when a long page was cut. Pages that a site refuses are free. |
 

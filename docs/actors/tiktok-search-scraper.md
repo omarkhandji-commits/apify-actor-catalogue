@@ -11,6 +11,8 @@ TikTok keyword search scraper: scrape TikTok search results for any keyword: cap
 
 **Run it on Apify:** [https://apify.com/om_kh/tiktok-search-scraper](https://apify.com/om_kh/tiktok-search-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+
 ## In short
 
 | | |
@@ -18,7 +20,7 @@ TikTok keyword search scraper: scrape TikTok search results for any keyword: cap
 | **You give** | Keywords |
 | **We do** | Search TikTok for each keyword |
 | **You get** | One row per video: caption, link, author, followers, views, likes, comments, shares, saves, date, length, hashtags and music, with a flag for fast-rising videos, plus every field the supplier returns (`source_data`) |
-| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `deepmine/tiktok-search-api` that this robot runs for you, at its own price (about $0.25 per 1,000 results). The first 10 results of every run are free of this robot's fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **It costs** | $0.25 per 1,000 videos + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `deepmine/tiktok-search-api` that this robot runs for you, at its own price (about $0.25 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Sign in, use your account, or read private content |
 | **What others don't do** | Flags fast-rising videos and, in monitor mode, returns only videos that are new since your last run. |
 
