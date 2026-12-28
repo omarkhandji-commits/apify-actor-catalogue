@@ -11,7 +11,9 @@ Bulk-download G2 reviews for any software product: rating, title, review text, e
 
 **Run it on Apify:** [https://apify.com/om_kh/g2-reviews-scraper](https://apify.com/om_kh/g2-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
-**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+## How the allowance works
+
+With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
 
 ## In short
 

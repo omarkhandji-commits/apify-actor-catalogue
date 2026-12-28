@@ -13,7 +13,9 @@ Scrape TikTok videos for any hashtag: caption, URL, views, comments, shares, sav
 
 [Check an existing JSON export](../read-results.html#vigia-tiktok-hashtag-monitor) in your browser. The original file stays unchanged.
 
-**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+## How the allowance works
+
+With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
 
 ## In short
 
