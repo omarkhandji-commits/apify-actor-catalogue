@@ -9,7 +9,7 @@ description: "Polymarket API and Kalshi API in one call: live odds in one table:
 
 ## How do I get Kalshi and Polymarket odds by API?
 
-Use the **Polymarket & Kalshi API** robot. Type a topic (for example `fed rate`, `election`, `bitcoin`) and it searches both exchanges through their official public APIs, returning one row per market with the same fields on both venues: implied probability, yes price, bid, ask, spread, 24h move, volume, liquidity, open interest (Kalshi), close time and rules. Leave the topic empty for the most-traded markets. $1 per 1,000 markets.
+Use the **Polymarket & Kalshi API** robot. Type a topic (for example `fed rate`, `election`, `bitcoin`) and it searches both exchanges through their official public APIs, returning one row per market with the same fields on both venues: implied probability, yes price, bid, ask, spread, 24h move, volume, liquidity, open interest (Kalshi), close time and rules. Leave the topic empty for the most-traded markets. $3 per 1,000 markets.
 
 **Try it:** [Polymarket & Kalshi API on Apify](https://apify.com/om_kh/kalshi-polymarket-scraper) — click *Try for free*, the input is prefilled.
 
@@ -82,7 +82,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~kalshi-polymarket-scraper/run-
 
 ## Price
 
-$1 per 1,000 markets + $0.001 per run. The first 20 rows of every run are free. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
+$3 per 1,000 markets + $0.001 per run. Up to 20 rows are included, limited to half the results rounded down. The run fee still applies. Set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 
@@ -111,5 +111,5 @@ No. It only reads market data and places no trades.
 - [X (Twitter) Search Scraper - Posts, Likes, Replies](https://apify.com/om_kh/twitter-x-search-scraper)
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get Kalshi and Polymarket odds by API?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Polymarket & Kalshi API robot. Type a topic (for example `fed rate`, `election`, `bitcoin`) and it searches both exchanges through their official public APIs, returning one row per market with the same fields on both venues: implied probability, yes price, bid, ask, spread, 24h move, volume, liquidity, open interest (Kalshi), close time and rules. Leave the topic empty for the most-traded markets. $1 per 1,000 markets."}}, {"@type": "Question", "name": "Do I need an exchange account?", "acceptedAnswer": {"@type": "Answer", "text": "No, both publish market data publicly."}}, {"@type": "Question", "name": "Is it trading advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only reads market data and places no trades."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get Kalshi and Polymarket odds by API?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Polymarket & Kalshi API robot. Type a topic (for example `fed rate`, `election`, `bitcoin`) and it searches both exchanges through their official public APIs, returning one row per market with the same fields on both venues: implied probability, yes price, bid, ask, spread, 24h move, volume, liquidity, open interest (Kalshi), close time and rules. Leave the topic empty for the most-traded markets. $3 per 1,000 markets."}}, {"@type": "Question", "name": "Do I need an exchange account?", "acceptedAnswer": {"@type": "Answer", "text": "No, both publish market data publicly."}}, {"@type": "Question", "name": "Is it trading advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only reads market data and places no trades."}}]}
 </script>

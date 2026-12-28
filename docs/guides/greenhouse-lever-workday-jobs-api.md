@@ -74,7 +74,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~ats-jobs-api/run-sync-get-data
 
 ## Price
 
-$1.50 per 1,000 jobs + $0.001 per run. The first 3 jobs of every run are free. You only pay for results delivered; set `maxTotalChargeUsd` to cap a run.
+$1.50 per 1,000 jobs + $0.001 per run. Up to 3 jobs are included, limited to half the results rounded down. The run fee still applies. Set `maxTotalChargeUsd` to cap a run.
 
 ## Use cases
 

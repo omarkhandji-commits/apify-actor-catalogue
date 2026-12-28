@@ -35,7 +35,7 @@ Quora search scraper: question, URL, answer text, author, views and date by keyw
 | `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
 | `maxTotalChargeUsd` | number | The most this Actor's own fee may reach in this run. |
 | `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained upstream actor", "authorization": "public`. |
-| `monitorEnabled` | boolean | The first monitored run saves a baseline without result fees. Monitoring and start fees can still apply. Default: `false`. |
+| `monitorEnabled` | boolean | The first monitored run saves a baseline without result fees, but monitoring and start fees can still apply. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate targets never share state. |
 
 ## Example output
