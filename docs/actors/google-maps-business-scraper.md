@@ -90,7 +90,7 @@ No. A website may be missing from the listing. Verify before using the directory
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run's own change events may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Google Maps place data (via compass/crawler-googl`. |
+| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Google Maps place data (via kaix/google-maps-p`. |
 
 ## Example output
 

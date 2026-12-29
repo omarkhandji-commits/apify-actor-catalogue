@@ -1,13 +1,13 @@
 ---
 title: "New Business Leads - New Google Maps Listings by City"
-description: "Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check."
+description: "Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run, no supplier fee. Monitoring adds $0.01 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # New Business Leads - New Google Maps Listings by City
 
-Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run + supplier fees. Monitoring adds $0.01 per check.
+Find local leads in repeated Google Maps searches by city and category. Track names, addresses and ratings by place ID. Newly seen does not mean newly opened. $3 per 1,000 new businesses + $0.001 per run, no supplier fee. Monitoring adds $0.01 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-new-business-scraper](https://apify.com/om_kh/google-maps-new-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -53,7 +53,7 @@ Run the Austin coffee shop search once to establish coverage. Repeat the same ar
 
 No. A business may have been missing from a previous search. Check the listing before assigning an opening date.
 
-**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start, monitoring and supplier fees still apply where listed.
+**How the allowance works.** With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are billed. The allowance is capped at 10 per run and at half the eligible results, rounded down. Start and monitoring fees still apply where listed.
 
 ## In short
 
@@ -62,7 +62,7 @@ No. A business may have been missing from a previous search. Check the listing b
 | **You give** | A city and a business category |
 | **We do** | Search Google Maps and compare with your previous check |
 | **You get** | One row per business newly listed since your last check: name, category, address, phone, website, rating, review count, coordinates and link |
-| **It costs** | $3 per 1,000 new businesses + $0.001 per run. Optional scheduled monitoring: +$0.01 per check (one-off runs never pay it). Apify also bills the supplier Actor `compass/crawler-google-places` that this robot runs for you, at its own price (about $4 per 1,000 places read on the free plan, $3 on Bronze, read on 2026-11-27; every place read counts, new or not). Up to 10 results per run are exempt from the result fee (at most half, rounded down). |
+| **It costs** | $3 per 1,000 new businesses + $0.001 per run. Optional scheduled monitoring: +$0.01 per check (one-off runs never pay it). No supplier fee: this robot reads Google Maps itself. Up to 10 results per run are exempt from the result fee (at most half, rounded down). |
 | **What others don't do** | Remembers every Google Maps listing it has already shown you (matched by Google place ID) and returns only the ones that are new since your last check. The first monitored run is a free baseline. |
 | **It does not** | Prove a business just opened: "new" means it was not in the results at your previous check |
 
