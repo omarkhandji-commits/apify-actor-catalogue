@@ -1,13 +1,13 @@
 ---
 title: "ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs"
-description: "ATS jobs API for 122 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs + $0.001/run."
+description: "Search 600,000+ open jobs from 25,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs
 
-ATS jobs API for 122 applicant tracking systems, each tested on a real employer: Greenhouse, Lever, Ashby, Workday and 119 more. Give a company domain, get every open job with salary, remote/hybrid/on-site, contract type, city, skills and apply link. $1.50 per 1,000 jobs + $0.001/run.
+Search 600,000+ open jobs from 25,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run.
 
 **Run it on Apify:** [https://apify.com/om_kh/ats-jobs-api](https://apify.com/om_kh/ats-jobs-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -19,8 +19,8 @@ With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are bill
 
 | | |
 |---|---|
-| **You give** | Company websites (`stripe.com`) or job board links, or tick **Search all companies** with a keyword and/or a city |
-| **We do** | Find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 122 systems) and read its official public feed |
+| **You give** | A job title and/or a city (`data engineer`, `Berlin`) to search all companies, or company websites (`stripe.com`) or job board links |
+| **We do** | Search our index of 600,000+ open jobs, or find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 122 systems) and read its official public feed |
 | **You get** | One row per open job: title, company, location, department, posted date, salary when published (with `has_salary` and a readable `salary_text` such as "USD 248,000-310,000 per year"), apply link, full description, plus facts read from the text (years of experience, skills, remote or office, visa) |
 | **It costs** | $1.50 per 1,000 jobs (down to $0.90 on larger Apify plans), + $0.001 per run. A company with 35 open roles costs about **$0.05**. Up to 3 jobs per run are exempt from the result fee (at most half, rounded down); a run that finds nothing costs $0. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday is capped at 200 roles per company |
@@ -30,8 +30,48 @@ With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are bill
 
 | Field | Type | What it does |
 |---|---|---|
-| `companyDomains` | array | The easiest way to use this Actor. Default: `["stripe.com", "figma.com"]`. |
-| `searchAllCompanies` | boolean | Search the open roles of thousands of companies at once, without giving any company: set at least one keyword or location below (e.g. keywords 'data engineer', locations 'Berlin'). Default: `false`. |
+| `keywords` | array | For example: data engineer, nurse, account manager. Default: `["data engineer"]`. |
+| `locations` | array | For example: Berlin, New York, United Kingdom. |
+| `remoteOnly` | boolean | Keep only roles whose location says remote, anywhere or distributed. Default: `false`. |
+| `postedWithin` | string | Keep only jobs posted in this window. |
+| `maxJobs` | integer | Stop after this many jobs, the newest first. Default: `50`. |
+| `companyDomains` | array | Only want certain companies? Give their websites (stripe.com, figma.com) or paste any job board link (https://boards.greenhouse.io/stripe, https://acme.bamboohr.com, a Workday careers URL): it finds which of 122 applicant tracking systems…. |
+| `searchAllCompanies` | boolean | Not needed when you leave the companies empty: a job title or a city alone already searches all companies. Default: `false`. |
+| `industries` | array | Keep only companies whose industry contains one of these words (software, retail, insurance, financial...). |
+| `companySizes` | array | Keep only companies of these sizes (employees). |
+| `excludeKeywords` | array | Drop jobs matching any of these words, e.g. intern, senior, sales. |
+| `postedAfter` | string | Keep only jobs posted on or after this date (YYYY-MM-DD). |
+| `employmentTypes` | array | Keep only these contract types (read from the job system's own field, the title, or a clear phrase in the text). |
+| `workArrangements` | array | Keep only these work arrangements. |
+| `countries` | array | Keep only jobs in these countries: names or 2-letter codes (United States, US, Germany, DE...). |
+| `excludeTitleKeywords` | array | Drop jobs whose TITLE has any of these words (e.g. senior, intern, manager), even if the description mentions them. |
+| `excludeCompanies` | array | Drop jobs from these companies (part of the name is enough). |
+| `excludeLocations` | array | Drop jobs whose location contains any of these words (e.g. India, Remote - EMEA). |
+| `departments` | array | Keep only these departments or teams (e.g. Engineering, Sales). |
+| `excludeAgencies` | boolean | Drop jobs posted by staffing or recruitment agencies for a client. Default: `false`. |
+| `onlyWithSalary` | boolean | Keep only jobs that publish a pay range (as numbers, with the pay period and a yearly equivalent). Default: `false`. |
+| `minYearlySalary` | integer | Keep only jobs paying at least this much per year (hourly, daily and monthly pay converted to yearly). |
+| `maxYearlySalary` | integer | Drop jobs whose yearly pay starts above this (hourly, daily and monthly pay converted to yearly). |
+| `jobFunctions` | array | Keep only these job families, read from the title (Engineering, Sales, Data & AI...). |
+| `seniorities` | array | Keep only these levels, read from the title. |
+| `skills` | array | Keep only jobs asking for at least one of these skills (read from the description, or the title), e.g. Python, Salesforce, SQL. |
+| `excludeSkills` | array | Drop jobs asking for any of these skills. |
+| `visaSponsorship` | string | Keep only jobs whose description says this about visa or work-permit sponsorship. |
+| `maxExperienceYears` | integer | Drop jobs asking for more years of experience than this (jobs that ask for none are kept). |
+| `descriptionKeywords` | array | Keep only jobs whose title or description contains one of these words. |
+| `excludeDescriptionKeywords` | array | Drop jobs whose title or description contains any of these words, e.g. clearance, commission only. |
+| `languages` | array | Keep only postings written in these languages (read from the text). |
+| `onlyCompanies` | array | With "search all companies": keep only jobs of companies whose name contains one of these words. |
+| `includeDescription` | boolean | Add the full job description (plain text), salary, contract type, workplace type and apply link when the system publishes them, plus facts read from the text: years of experience, skills, visa sponsorship, degree. Default: `true`. |
+| `includeCompanyProfile` | boolean | Add each company's industry, employee count, size band (1-10 ... 10,001+), headquarters and founding year, from Wikidata by the company's website. Default: `true`. |
+| `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Default: `false`. |
+| `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
+| `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
+| `monitorId` | string | Pins the persistent baseline to a name of your choice. |
+| `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
+| `currentJobs` | array | Optional. |
+| `previousJobs` | array | Optional. |
+| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Customer-authorized input", "authorization": "cus`. |
 | `greenhouseBoards` | array | Company board tokens on Greenhouse (from boards.greenhouse.io/). |
 | `leverCompanies` | array | Company handles on Lever (from jobs.lever.co/). |
 | `ashbyBoards` | array | Board names on Ashby (from jobs.ashbyhq.com/). |
@@ -154,45 +194,6 @@ With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are bill
 | `applicantStackCompanies` | array | Company from .applicantstack.com (Swipeclock / WorkforceHub), e.g. swipeclock. |
 | `onlyfyCompanies` | array | Company from .onlyfy.jobs (onlyfy / Prescreen, DACH), e.g. prescreen. |
 | `careerPlugCompanies` | array | Company from .careerplug.com (US franchises), e.g. sportclips. |
-| `includeDescription` | boolean | Add the full job description (plain text), salary, contract type, workplace type and apply link when the system publishes them, plus facts read from the text: years of experience, skills, visa sponsorship, degree. Default: `true`. |
-| `includeCompanyProfile` | boolean | Add each company's industry, employee count, size band (1-10 ... 10,001+), headquarters and founding year, from Wikidata by the company's website. Default: `true`. |
-| `industries` | array | Keep only companies whose industry contains one of these words (software, retail, insurance, financial...). |
-| `companySizes` | array | Keep only companies of these sizes (employees). |
-| `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `previousJobs` | array | Optional. |
-| `currentJobs` | array | Optional. |
-| `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
-| `monitorId` | string | Pins the persistent baseline to a name of your choice. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Customer-authorized input", "authorization": "cus`. |
-| `keywords` | array | Keep only jobs whose title, department, company or location contains one of these words. Default: `["engineer"]`. |
-| `excludeKeywords` | array | Drop jobs matching any of these words, e.g. intern, senior, sales. |
-| `locations` | array | Keep only jobs whose location contains one of these, e.g. Berlin, United Kingdom. |
-| `remoteOnly` | boolean | Keep only roles whose location says remote, anywhere or distributed. Default: `false`. |
-| `postedAfter` | string | Keep only jobs posted on or after this date (YYYY-MM-DD). |
-| `employmentTypes` | array | Keep only these contract types (read from the job system's own field, the title, or a clear phrase in the text). |
-| `workArrangements` | array | Keep only these work arrangements. |
-| `countries` | array | Keep only jobs in these countries: names or 2-letter codes (United States, US, Germany, DE...). |
-| `excludeTitleKeywords` | array | Drop jobs whose TITLE has any of these words (e.g. senior, intern, manager), even if the description mentions them. |
-| `excludeCompanies` | array | Drop jobs from these companies (part of the name is enough). |
-| `excludeLocations` | array | Drop jobs whose location contains any of these words (e.g. India, Remote - EMEA). |
-| `departments` | array | Keep only these departments or teams (e.g. Engineering, Sales). |
-| `excludeAgencies` | boolean | Drop jobs posted by staffing or recruitment agencies for a client. Default: `false`. |
-| `onlyWithSalary` | boolean | Keep only jobs that publish a pay range (as numbers, with the pay period and a yearly equivalent). Default: `false`. |
-| `minYearlySalary` | integer | Keep only jobs paying at least this much per year (hourly, daily and monthly pay converted to yearly). |
-| `postedWithin` | string | Keep only jobs posted in this window. |
-| `maxYearlySalary` | integer | Drop jobs whose yearly pay starts above this (hourly, daily and monthly pay converted to yearly). |
-| `jobFunctions` | array | Keep only these job families, read from the title (Engineering, Sales, Data & AI...). |
-| `seniorities` | array | Keep only these levels, read from the title. |
-| `skills` | array | Keep only jobs asking for at least one of these skills (read from the description, or the title), e.g. Python, Salesforce, SQL. |
-| `excludeSkills` | array | Drop jobs asking for any of these skills. |
-| `visaSponsorship` | string | Keep only jobs whose description says this about visa or work-permit sponsorship. |
-| `maxExperienceYears` | integer | Drop jobs asking for more years of experience than this (jobs that ask for none are kept). |
-| `descriptionKeywords` | array | Keep only jobs whose title or description contains one of these words. |
-| `excludeDescriptionKeywords` | array | Drop jobs whose title or description contains any of these words, e.g. clearance, commission only. |
-| `languages` | array | Keep only postings written in these languages (read from the text). |
-| `onlyCompanies` | array | With "search all companies": keep only jobs of companies whose name contains one of these words. |
-| `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Default: `false`. |
-| `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
 
 ## Example output
 
@@ -250,9 +251,7 @@ run = client.actor("om_kh/ats-jobs-api").call(run_input={
     "leverCompanies": [
         "palantir"
     ],
-    "ashbyBoards": [
-        "ramp"
-    ]
+    "maxJobs": 50
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
