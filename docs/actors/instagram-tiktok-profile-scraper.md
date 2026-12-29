@@ -1,13 +1,13 @@
 ---
 title: "Instagram & TikTok Profile Scraper - Followers, Bio"
-description: "Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram & TikTok Profile Scraper - Followers, Bio
 
-Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-tiktok-profile-scraper](https://apify.com/om_kh/instagram-tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -64,10 +64,10 @@ No. Followers can overlap between platforms. Keep the platform and username toge
 
 | | |
 |---|---|
-| **You give** | Instagram and TikTok usernames |
+| **You give** | Instagram, TikTok or YouTube usernames, or profile links |
 | **We do** | Read each public profile, and compare with your last run |
-| **You get** | One row per profile: username, name, followers, following, posts, bio, website, verified and business flags, plus every field the supplier returns (`source_data`) |
-| **It costs** | $2.16 per 1,000 profiles + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
+| **You get** | One row per profile: username, name, followers, following, posts, bio, website, verified flag (business flag on Instagram and TikTok), plus every field the source returns (`source_data`). TikTok and YouTube rows add the newest post: title, views, date, link |
+| **It costs** | $2.16 per 1,000 profiles + $0.001 per run. Optional scheduled monitoring: +$0.005 per check (one-off runs never pay it). **TikTok and YouTube: no supplier fee**, this robot reads them itself. Instagram: Apify also bills the supplier Actor `dami_studio/instagram-profile-scraper` that this robot runs for you, at its own price (about $0.70 per 1,000 results). Up to 10 results per run are exempt from the result fee (at most half, rounded down). The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Read private accounts. Follower history builds up only if you run it on a schedule |
 | **What others don't do** | Instagram, TikTok and YouTube profiles in one table with one schema. Monitor mode tracks follower changes, new posts and all-time highs between runs. |
 
@@ -82,7 +82,7 @@ No. Followers can overlap between platforms. Keep the platform and username toge
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline. Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run's own change events may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Instagram profile data (via apify/instagram-scrap`. |
+| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Instagram profile data (via dami_studio/instagr`. |
 
 ## Example output
 
