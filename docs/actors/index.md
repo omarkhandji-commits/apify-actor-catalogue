@@ -43,7 +43,7 @@ Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examp
 - [Google Ads Transparency Scraper](google-ads-transparency-scraper.md) — $1.40 per 1,000 ads, no start fee, no monitoring fee
 - [Google Business Profile Q&A Scraper - Questions, Answers](google-business-profile-qa-scraper.md) — $0.50 per 1,000 unanswered questions + $0.001 per run
 - [Google Hotels Search Scraper - Prices, OTA Rates, Ratings](google-hotels-scraper.md) — $0.40 per 1,000 properties, $0.80 with every booking site's prices, from 5 January 2027 (before: $2 / $4), + $0.001 per run
-- [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $8 per 1,000 jobs on the free plan; paid plans $6.80 to $4.40, no start fee
+- [Google Jobs API - Salary, Apply Links, Job Postings](google-jobs-scraper.md) — $2.50 per 1,000 jobs on the free plan, $2.125 to $1.375 on paid plans, no start fee
 - [Google Maps Business Scraper API - Name, Rating, Phone](google-maps-business-scraper.md) — $0.92 per 1,000 places + $0.001 per run
 - [Google Maps Reviews Scraper API - Rating, Text, Reviewer](google-maps-reviews-scraper.md) — $0.30 per 1,000 reviews, no start fee
 - [Google News Scraper - Headlines, Source, Date, API](google-news-scraper.md) — **$1.50 per 1,000 articles**, no start fee

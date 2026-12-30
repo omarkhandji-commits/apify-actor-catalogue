@@ -20,7 +20,7 @@ For recruiting teams comparing offers in one US city. Start with 20 results. Che
 <label>Role <input id="gj-role" maxlength="100" required value="data analyst" style="width:100%"></label>
 <label>City and state <input id="gj-city" maxlength="100" required value="Chicago, IL" style="width:100%"></label>
 <label>Job limit (1–140) <input id="gj-limit" type="number" min="1" max="140" step="1" required value="20"></label>
-<label>Apify plan <select id="gj-plan"><option value="8">Free</option><option value="6.8">Bronze</option><option value="5.6">Silver</option><option value="4.4">Gold</option></select></label>
+<label>Apify plan <select id="gj-plan"><option value="2.5">Free</option><option value="2.125">Bronze</option><option value="1.75">Silver</option><option value="1.375">Gold</option></select></label>
 <label><input id="gj-new" type="checkbox"> Remember this search and return only new jobs on repeat runs</label>
 <output id="gj-fee" aria-live="polite" style="font-weight:bold"></output>
 <pre id="gj-input" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
@@ -44,9 +44,9 @@ For recruiting teams comparing offers in one US city. Start with 20 results. Che
       field('fee').textContent = 'Enter a role, a city and a whole number from 1 to 140.';
       return;
     }
-    const free = rate === 8 ? Math.min(5, Math.floor(n / 2)) : 0;
+    const free = rate === 2.5 ? Math.min(5, Math.floor(n / 2)) : 0;
     const fee = (n - free) * rate / 1000;
-    field('fee').textContent = 'If ' + n + ' jobs are delivered, ' + (n-free) + ' are billable. Estimated result fee $' + fee.toFixed(4) + ' USD.';
+    field('fee').textContent = 'If ' + n + ' jobs are delivered, ' + (n-free) + ' are billable. Estimated result fee $' + fee.toFixed(6) + ' USD.';
     field('input').textContent = JSON.stringify({queries:[role], locations:[city], country:'us', language:'en', maxJobsPerSearch:n, onlyNewJobs:field('new').checked}, null, 2);
     field('copy').disabled = false;
   }
@@ -68,11 +68,11 @@ For recruiting teams comparing offers in one US city. Start with 20 results. Che
 
 | Delivered | Free plan, billable | Free plan cost | Bronze cost |
 |---|---|---|---|
-| 5 | 3 | $0.024 | $0.034 |
-| 20 | 15 | $0.120 | $0.136 |
-| 100 | 95 | $0.760 | $0.680 |
+| 5 | 3 | $0.0075 | $0.010625 |
+| 20 | 15 | $0.0375 | $0.0425 |
+| 100 | 95 | $0.2375 | $0.2125 |
 
-On Free, up to five jobs are free, limited to half the delivered jobs rounded down. One job costs $0.008. Paid plans charge for every delivered job at the applicable rate. The first run with `onlyNewJobs` establishes the list. Keep the same search for subsequent runs.
+On Free, up to five jobs are free, limited to half the delivered jobs rounded down. One job costs $0.0025. Paid plans charge for every delivered job at the applicable rate. The first run with `onlyNewJobs` establishes the list. Keep the same search for subsequent runs.
 
 **Before expanding the search**, export JSON and [review the rows locally](../read-results.html#google-jobs-scraper). Compare `salaryYearlyMin` and `salaryYearlyMax` only for jobs with known pay in the same currency. Hourly pay is scaled to 2,080 hours per year. Check the original description and skip blank salaries when calculating a median.
 

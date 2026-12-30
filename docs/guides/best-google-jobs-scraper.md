@@ -22,7 +22,7 @@ We ran the same search for **data analyst in Chicago** on December 24, 2026. Eac
 
 **For a salary shortlist**, om_kh gave four more numeric ranges or amounts than khadinakbar and five more than memo23. Seven of our rows still lacked numeric pay. Keep missing values out of your salary calculations.
 
-**For a low-cost list**, compare the base fees. For 20 delivered jobs on Apify Free, om_kh costs $0.120 (15 billable), khadinakbar $0.062 and memo23 $0.055 including the listed start fees, before optional services. Prices checked December 30, 2026. Check the selected options and live rates before running.
+**For a low-cost list**, compare the base fees. For 20 delivered jobs on Apify Free, om_kh costs $0.0375 (15 billable), khadinakbar $0.062 and memo23 $0.055 including the listed start fees, before optional services. Prices checked December 30, 2026. Check the selected options and live rates before running.
 
 [Estimate your search and copy the input](google-jobs-api.md#job-budget) · [Open Google Jobs on Apify](https://apify.com/om_kh/google-jobs-scraper) · [Download three sample rows from a separate search](../examples/google-jobs-scraper-sample.csv)
 
@@ -46,7 +46,7 @@ Application link · Matching title found
 
 [Download these three rows as CSV](../examples/google-jobs-scraper-sample.csv) · [Check live pricing and run on Apify](https://apify.com/om_kh/google-jobs-scraper)
 
-**Cost of the example.** Five delivered jobs on Apify Free mean two free and three billed at $0.008 for a result fee of $0.024. Check the live rate and set a spending cap before starting.
+**Cost of the example.** Five delivered jobs on Apify Free mean two free and three billed at $0.0025 for a result fee of $0.0075. Check the live rate and set a spending cap before starting.
 
 **Reproduce the search**
 
