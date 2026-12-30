@@ -17,7 +17,7 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 |---|---|
 | **You give** | A job title or keyword and a city, for example `software engineer` in `New York, NY` |
 | **We do** | Search Google Jobs, which gathers LinkedIn, Indeed, Glassdoor, ZipRecruiter and company sites, and open every posting |
-| **You get** | One row per job: title, company, location, posted date, job type, salary split into min / max / period when published, description and every "Apply on" link. In our test: salary as numbers on 16 of 30 jobs, posted date on 23 of 30 |
+| **You get** | One row per job: title, company, location, posted date, job type, salary split into min / max / period when published, currency included, company logo, description and every "Apply on" link. In our test: salary as numbers on 16 of 30 jobs, posted date on 23 of 30 |
 | **It costs** | $2.50 per 1,000 jobs on the free plan; paid plans $2.125 to $1.375, no start fee. Free plan: up to 5 free, capped at half the delivered jobs rounded down. A search Google cannot answer costs nothing. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Return more than a few hundred jobs per search (split by city for more), work in every country (see the country list under Tips and limits), or invent a salary the employer did not publish |
 | **What others don't do** | In our test of 24 December 2026 (20 jobs, 4 scrapers), it gave a salary as numbers on 13 jobs; the three others gave 0, 8 and 9. Hourly and yearly pay are put on the same yearly scale. |
@@ -32,17 +32,28 @@ Google Jobs API: scrape Google Jobs for any keyword and city, or paste a Google 
 | `radiusKm` | integer | Asks Google to search within this distance of each location, 1 to 300 km. |
 | `strictLocation` | boolean | Google sometimes adds jobs from other places. Default: `true`. |
 | `maxJobsPerSearch` | integer | 1 to 140. Default: `50`. |
+| `maxItems` | integer | Stops the run after this many jobs, all searches together. |
 | `postedWithin` | string | Only recent postings. Default: `"any"`. |
+| `postedWithinHours` | integer | Finer than the list above: 12, 24, 48.. |
 | `scheduleType` | string | Keep only this job type. Default: `"any"`. |
+| `jobTypes` | array | Keep jobs of any of these types. |
 | `onlyWithSalary` | boolean | Keep only postings that show a salary. Default: `false`. |
+| `minSalary` | integer | Keep only jobs that pay at least this much a year. |
+| `maxSalary` | integer | Drop jobs whose lowest pay is above this yearly amount. |
+| `maxExperienceYears` | integer | Drop jobs that ask for more years than this. |
 | `workArrangements` | array | Keep only these work arrangements. |
 | `countries` | array | Keep only jobs in these countries: names or 2-letter codes (United States, US, Germany, DE...). |
+| `includeKeywords` | array | Keep only jobs whose title, company, location or description has at least one of these words. |
+| `excludeKeywords` | array | Drop jobs whose title, company, location or description has any of these words. |
 | `excludeTitleKeywords` | array | Drop jobs whose TITLE has any of these words (e.g. senior, intern, manager), even if the description mentions them. |
+| `includeCompanies` | array | Keep only jobs from these companies (part of the name is enough). |
 | `excludeCompanies` | array | Drop jobs from these companies (part of the name is enough). |
 | `excludeAgencies` | boolean | Drop jobs posted by staffing or recruitment agencies for a client. Default: `false`. |
 | `onlyNewJobs` | boolean | Deliver only the jobs this same search has not delivered before (remembered in your own Apify account). Same title, company and location = same job. Default: `false`. |
 | `memoryName` | string | Give the 'only new jobs' memory a name to share it between tasks or keep it when you change the search. |
 | `includeDescription` | boolean | Turn off for lighter rows. Default: `true`. |
+| `descriptionMaxLength` | integer | Cuts long descriptions, for example to send them to an AI. |
+| `removeEmptyFields` | boolean | Leave out the fields that have no value in a row. Default: `false`. |
 | `country` | string | Two-letter country code of the Google Jobs market: us, gb, ca, au, in, de, fr... Default: `"us"`. |
 | `language` | string | Interface language, e.g. en. Default: `"en"`. |
 | `googleDomain` | string | Which Google site to search: google.com, google.co.uk, google.ca, google.de, google.fr, google.com.au.. Default: `"google.com"`. |
