@@ -15,20 +15,21 @@ Bulk YouTube transcripts from channels, playlists or video links, up to 5,000 pe
 
 | | |
 |---|---|
-| **You give** | Channels (`@name` or link), playlists or single video links, mixed |
-| **We do** | List the channel's or playlist's videos, newest first, and read YouTube's own captions for each |
+| **You give** | Channels (`@name` or link), playlists, video links or video IDs, mixed |
+| **We do** | List the channel's long videos, Shorts, past live streams or all three (`channelVideoType`), or the whole playlist, and read YouTube's own captions for each |
 | **You get** | One row per video: the full transcript as clean text, with timestamped lines if you want them |
 | **It costs** | **$1 per 1,000** transcripts: a 100-video channel = **$0.10**, + $0.001 per run. Videos without captions are never charged; the first result of every run is free. `maxVideos` (default 50, up to 5,000) decides how far back it goes. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
-| **What others don't do** | Takes a whole channel or playlist, up to 5,000 videos per run, with timestamped text, SRT and VTT, RAG chunks and date filters. |
+| **Good to know** | Up to 5,000 videos per run and 2,000 per channel or playlist. SRT, VTT, TTML, timed text and RAG chunks at no extra price. By default a channel gives its long videos; choose `all` to add Shorts and past live streams. |
 
 ## Input fields
 
 | Field | Type | What it does |
 |---|---|---|
-| `sources` | array | Channel handles (@3blue1brown), channel URLs, channel IDs (UC...), playlist URLs or IDs, and single video links. Default: `["@3blue1brown", "https://www.youtube.com/playlist?list=PLZH`. |
+| `sources` | array | Channel handles (@3blue1brown), channel URLs, channel IDs (UC...), playlist URLs or IDs, single video links and video IDs. Default: `["@3blue1brown", "https://www.youtube.com/playlist?list=PLZH`. |
 | `maxVideos` | integer | Total ceiling across every source, applied after duplicates are removed (up to 5,000). Default: `50`. |
 | `maxVideosPerSource` | integer | How deep to go into each source, channels newest first. |
+| `channelVideoType` | string | Every upload reads the channel's full list, newest first. Default: `"videos"`. |
 | `publishedAfter` | string | Only videos published on or after this day: a date (YYYY-MM-DD) or an age such as 30 days. |
 | `publishedBefore` | string | Only videos published on or before this day, same formats. |
 | `language` | string | Two-letter code (en, fr, es...). |
