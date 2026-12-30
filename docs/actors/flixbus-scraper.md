@@ -33,6 +33,7 @@ The following keys also appeared in our test. A different search or source may o
 - `date`, `evidence`, `fromCity`, `legs`, `meansOfTransport`
 - `operators`, `originalPrice`, `priceWithFee`, `provider`, `rideStatus`
 - `toCity`, `transferType`, `tripId`, `type`, `seatsLeftAtPrice`
+- `pricePerPassenger`, `intermediateStops`, `bikesAllowed`, `wheelchairStatus`
 
 ## Try this example
 
@@ -74,13 +75,13 @@ No. Fares and seats can change. Check the exact stations and confirm the total o
 | **You get** | One row per trip: price with and without the booking fee, seats left, departure and arrival time and station, duration, transfers, operator, amenities and a booking link |
 | **It costs** | $1 per 1,000 trips + $0.001 per run. Searches that fail are never charged. No supplier fee. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Book tickets |
-| **What others don't do** | Shows seats left, transfers and amenities for each ride, over a range of dates, with direct-only and max-price filters. |
+| **Good to know** | Many routes and up to 90 dates in one run, flexible dates, children and bikes, a price filter, and the cheapest ride of each day flagged. |
 
 ## Input fields
 
 | Field | Type | What it does |
 |---|---|---|
-| `routes` | array | One route per line: 'From -> To'. Default: `["Paris, FR -> Amsterdam", "Berlin -> Munich"]`. |
+| `routes` | array | One route per line: 'From -> To' ('From > To', 'From - To' and 'From to To' work too). Default: `["Paris, FR -> Amsterdam", "Berlin -> Munich"]`. |
 | `searchUrls` | array | Search links copied from shop.flixbus.com (after you search on the site). |
 | `returnTrips` | boolean | Adds To -> From for every route. (Ignored when a return date is set.). Default: `false`. |
 | `returnDate` | string | YYYY-MM-DD. |
@@ -97,6 +98,7 @@ No. Fares and seats can change. Check the exact stations and confirm the total o
 | `directOnly` | boolean | Leave out rides with a transfer. Default: `false`. |
 | `maxPrice` | number | Leave out rides above this price (in the chosen currency). |
 | `availableOnly` | boolean | Leave out sold-out rides. Default: `false`. |
+| `maxResults` | integer | Stop after this many trips for the whole run, in the order of your routes and dates. 0 = all of them. Default: `0`. |
 | `maxTotalChargeUsd` | number | The run stops before it would cost more than this. |
 
 ## Example output
@@ -106,41 +108,34 @@ A row as shown in the Actor's README:
 ```json
 {
   "status": "ok",
-  "type": "trip",
-  "tripId": "direct:c6aa9ead-dfc2-4e18-bc30-f67933914fbe:dcc5426b-9603-11e6-9066-549f350fcb0c:dcc5b353-9603-11e6-9066-549f350fcb0c",
+  "route": "Paris -> Madrid",
+  "date": "2027-01-06",
   "rideStatus": "available",
   "fromCity": "Paris",
-  "toCity": "Amsterdam",
+  "toCity": "Madrid",
   "fromStation": "Paris (Bercy Seine)",
-  "toStation": "Schiphol Airport",
-  "departure": "2026-10-24T09:05:00+02:00",
-  "arrival": "2026-10-24T16:50:00+02:00",
-  "durationMinutes": 465,
-  "price": 44.99,
-  "priceWithFee": 45.98,
-  "originalPrice": 44.99,
+  "toStation": "Madrid Atocha Train Station",
+  "departure": "2027-01-06T17:15:00+01:00",
+  "arrival": "2027-01-07T13:25:00+01:00",
+  "durationMinutes": 1210,
+  "price": 120.89,
+  "priceWithFee": 122.28,
+  "pricePerPassenger": 120.89,
   "currency": "EUR",
   "adults": 1,
-  "seatsAvailable": 9,
-  "seatsLeftAtPrice": 1,
-  "capacity": "low",
-  "transfers": 0,
-  "transferType": "Direct",
-  "meansOfTransport": [
-    "bus"
+  "seatsAvailable": 28,
+  "capacity": "medium",
+  "transfers": 1,
+  "bikesAllowed": true,
+  "meansOfTransport": ["bus", "train"],
+  "operators": ["FlixBus France S.A.R.L.", "Intermodalidad de Levante S.A."],
+  "amenities": ["POWER_SOCKETS", "WIFI"],
+  "legs": [
+    {"fromStation": "Paris (Bercy Seine)", "toStation": "Barcelona (Sants)", "departure": "2027-01-06T17:15:00+01:00", "arrival": "2027-01-07T07:40:00+01:00", "operator": "FlixBus France S.A.R.L.", "meansOfTransport": "bus"},
+    {"fromStation": "Barcelona (Sants)", "toStation": "Madrid Atocha Train Station", "departure": "2027-01-07T10:08:00+01:00", "arrival": "2027-01-07T13:25:00+01:00", "operator": "Intermodalidad de Levante S.A.", "meansOfTransport": "train"}
   ],
-  "operators": [
-    "FlixBus B.V."
-  ],
-  "amenities": [
-    "POWER_SOCKETS",
-    "WIFI"
-  ],
-  "provider": "flixbus",
-  "date": "2026-10-24",
-  "bookingUrl": "https://shop.flixbus.com/search?departureCity=40de8964-8646-11e6-9066-549f350fcb0c&arrivalCity=40dde3b8-8646-11e6-9066-549f350fcb0c&rideD...",
-  "route": "Paris, FR -> Amsterdam",
-  "cheapestOfTheDay": true
+  "cheapestOfTheDay": false,
+  "bookingUrl": "https://shop.flixbus.com/search?departureCity=..."
 }
 ```
 
