@@ -9,11 +9,22 @@ description: "Which Google Jobs scraper returns the most usable job data? A date
 
 *Written by the maker of the Google Jobs Scraper (om_kh). Anyone can rerun the search below.*
 
-## Check five jobs before you collect a full list
+## Which scraper should you use for salary research?
 
-If you are hiring in one city, start with a small search. In the October 17, 2026 comparison below, both tools returned 30 application links. Only our sample included structured salaries, and the other tool was faster. Salary was present on 16 of our 30 rows. If salary is essential, check it separately from the link.
+We ran the same search for **data analyst in Chicago** on December 24, 2026. Each tool was asked for 20 jobs. This is one sample. Search results can differ across runs and the postings may differ between tools.
 
-[Try three fictional rows without a run](../read-results.html?demo=1#google-jobs-scraper) · [See the current terms and fields](../actors/google-jobs-scraper.md#in-short) · [Open Google Jobs on Apify](https://apify.com/om_kh/google-jobs-scraper)
+| Tool | Jobs | Numeric pay | Full description | Multiple apply links | Time |
+|---|---:|---:|---:|---:|---:|
+| om_kh | 20 | **13 of 20** | 20 | 16 | 11 s |
+| johnvc | 19 | 0 (9 as text) | 19 | 16 | 16 s |
+| khadinakbar | 20 | 9 | 8 | 0 | 9 s |
+| memo23 | 20 | 8 | 20 | 16 | 22 s |
+
+**For a salary shortlist**, om_kh gave four more numeric ranges or amounts than khadinakbar and five more than memo23. Seven of our rows still lacked numeric pay. Keep missing values out of your salary calculations.
+
+**For a low-cost list**, compare the base fees. For 20 delivered jobs on Apify Free, om_kh costs $0.120 (15 billable), khadinakbar $0.062 and memo23 $0.055 including the listed start fees, before optional services. Prices checked December 30, 2026. Check the selected options and live rates before running.
+
+[Estimate your search and copy the input](google-jobs-api.md#job-budget) · [Open Google Jobs on Apify](https://apify.com/om_kh/google-jobs-scraper) · [Download three sample rows from a separate search](../examples/google-jobs-scraper-sample.csv)
 
 ## Three real results from one public search
 
@@ -35,7 +46,7 @@ Application link · Matching title found
 
 [Download these three rows as CSV](../examples/google-jobs-scraper-sample.csv) · [Check live pricing and run on Apify](https://apify.com/om_kh/google-jobs-scraper)
 
-**Cost of the example.** The owner's five-row test recorded $0.00291 in platform usage and no separate result fee. That is not a buyer quote. The scheduled base rate changes on December 20, 2026 at 15:00 UTC from $4 to $8 per 1,000 billable jobs. The Free plan allows up to five free results, capped at half the run rounded down. Five results mean three billable jobs, or $0.012 before the change and $0.024 after it at the base rate. Paid plans have their own rates. Check the live pricing tab before running.
+**Cost of the example.** Five delivered jobs on Apify Free mean two free and three billed at $0.008 for a result fee of $0.024. Check the live rate and set a spending cap before starting.
 
 **Reproduce the search**
 
@@ -54,15 +65,15 @@ Application link · Matching title found
 }
 ```
 
-1. Paste this JSON into the Actor input and check the price on Apify before starting. The free allowance is subject to the half-run limit. The $2.50 comparison below is a historical paid-plan figure.
+1. Paste this JSON into the Actor input and check the price on Apify before starting. The free allowance is subject to the half-run limit.
 2. Export full JSON and [open it in the local reader](../read-results.html#google-jobs-scraper). Choose **All key fields present** to keep rows with a job title, employer and application URL. Download that selection as CSV.
 3. Open each application link and check the location. The reader checks presence only. Use **Missing or unconfirmed fields** to review the rest and **Reported errors** for source failures.
 
-The dated comparison below is a snapshot. Search results, pricing, plan discounts and success rates can change.
+The October comparison below is a snapshot. Search results, pricing, plan discounts and success rates can change.
 
-## Which Google Jobs scraper gives the most usable data?
+## Earlier comparison in New York, October 2026
 
-On 2026-10-17 we ran "software engineer" in New York, NY, for 30 jobs, through two working scrapers. The **[Google Jobs Scraper (om_kh)](https://apify.com/om_kh/google-jobs-scraper)** returned **16 of 30 jobs with a salary as numbers** and **23 with a posted date**, for $2.50 per 1,000 jobs on a paid plan. **johnvc's Google Jobs Scraper** returned the same 30 jobs count with no structured salary and no posted date, for $4.50 per 1,000 jobs ($0.045 per page of 10). The Store's first result, epctex's scraper, had 0% of its runs succeed over the last 30 days.
+On 2026-10-17 we ran "software engineer" in New York, NY, for 30 jobs, through two working scrapers. The **[Google Jobs Scraper (om_kh)](https://apify.com/om_kh/google-jobs-scraper)** returned **16 of 30 jobs with a salary as numbers** and **23 with a posted date**, for $2.50 per 1,000 jobs on a paid plan. **johnvc's Google Jobs Scraper** returned the same 30 jobs count with no structured salary and no posted date, for $4.50 per 1,000 jobs ($0.045 per page of 10).
 
 ## The test
 
@@ -73,7 +84,7 @@ On 2026-10-17 we ran "software engineer" in New York, NY, for 30 jobs, through t
 | Posted date | **23 of 30** | 0 |
 | Apply links | 30 of 30 | 30 of 30 |
 | In the searched city | 27, plus 1 suburb and 2 with no place | 20, the rest nearby |
-| Price per 1,000 jobs on a paid plan | **$2.50** | $4.50 |
+| Historical October price per 1,000 jobs on a paid plan | **$2.50** | $4.50 |
 | Time | 64 s | **25 s** |
 
 How the 16 salaries were found:
@@ -81,23 +92,6 @@ How the 16 salaries were found:
 - 6 come from the pay written in the posting itself, such as "Base Salary Range $137,100—$201,600". The field `salarySource` says which.
 
 A second search, "registered nurse" in Houston, TX, gave 30 jobs: 10 with a salary, 23 with a posted date, and all in Texas.
-
-## The main Google Jobs scrapers on Apify
-
-Store figures read on 2026-10-17.
-
-| Actor | Users (30 days) | Rating | Runs that succeed (30 days) |
-|---|---|---|---|
-| epctex / Google Jobs Scraper | 100 | 2.9 (13 reviews) | 0% |
-| johnvc / Google Jobs Scraper | 458 | 4.5 (13 reviews) | 91% |
-| orgupdate / Google Jobs Scraper | 96 | 4.6 (2 reviews) | 93% |
-| johnvc / Google Jobs Scraper (pay per result) | 94 | 5.0 (2 reviews) | 98% |
-| **om_kh / Google Jobs Scraper** | new | — | 100% |
-
-## Which one should I pick?
-
-- **Salary analysis, job-market research or recruiting leads:** pick the one that turns salaries and dates into fields. In this test that was the [Google Jobs Scraper (om_kh)](https://apify.com/om_kh/google-jobs-scraper), at about half the price per job.
-- **Raw speed on a single page:** johnvc's scraper finished in 25 s, against our 64 s. We read more pages so that every job is in the place you asked for.
 
 ## Does it work with n8n, Make or an AI agent?
 
