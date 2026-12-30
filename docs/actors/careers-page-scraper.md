@@ -31,7 +31,7 @@ With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are bill
 | Field | Type | What it does |
 |---|---|---|
 | `companyDomains` | array | The company websites you want jobs from. Default: `["stripe.com", "figma.com", "notion.so"]`. |
-| `searchAllCompanies` | boolean | Search the open roles of thousands of companies at once, without giving any company: set at least one keyword or location below (e.g. keywords 'data engineer', locations 'Berlin'). Default: `false`. |
+| `searchAllCompanies` | boolean | Search 1.4 million+ open jobs from 35,000+ companies at once, without giving any company: set at least one keyword or location below (e.g. keywords 'data engineer', locations 'Berlin'). Default: `false`. |
 | `keywords` | array | Keep only jobs whose title, department, company or location contains one of these words. |
 | `excludeKeywords` | array | Drop jobs matching any of these words, e.g. intern, senior, sales. |
 | `descriptionKeywords` | array | Keep jobs whose title or description contains one of these words or phrases, e.g. Kubernetes, visa sponsorship, 4-day week. |
