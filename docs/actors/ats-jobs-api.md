@@ -1,13 +1,13 @@
 ---
 title: "ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs"
-description: "Search 600,000+ open jobs from 25,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run."
+description: "Search 1.4 million+ open jobs from 35,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # ATS Jobs API - 122 ATS: Greenhouse, Lever, Workday Jobs
 
-Search 600,000+ open jobs from 25,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run.
+Search 1.4 million+ open jobs from 35,000+ company career sites by job title and city, newest first. Or give a company domain: 122 ATS (Greenhouse, Lever, Ashby, Workday...). Salary, remote, contract type, city, skills and apply link when published. $1.50 per 1,000 jobs + $0.001/run.
 
 **Run it on Apify:** [https://apify.com/om_kh/ats-jobs-api](https://apify.com/om_kh/ats-jobs-api) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
@@ -20,7 +20,7 @@ With 3 eligible results, 1 is exempt from this Actor's result fee and 2 are bill
 | | |
 |---|---|
 | **You give** | A job title and/or a city (`data engineer`, `Berlin`) to search all companies, or company websites (`stripe.com`) or job board links |
-| **We do** | Search our index of 600,000+ open jobs, or find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 122 systems) and read its official public feed |
+| **We do** | Search our index of 1.4 million+ open jobs, or find which hiring system runs the company's careers page (Greenhouse, Lever, Workday... 122 systems) and read its official public feed |
 | **You get** | One row per open job: title, company, location, department, posted date, salary when published (with `has_salary` and a readable `salary_text` such as "USD 248,000-310,000 per year"), apply link, full description, plus facts read from the text (years of experience, skills, remote or office, visa) |
 | **It costs** | $1.50 per 1,000 jobs (down to $0.90 on larger Apify plans), + $0.001 per run. A company with 35 open roles costs about **$0.05**. Up to 3 jobs per run are exempt from the result fee (at most half, rounded down); a run that finds nothing costs $0. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Scrape LinkedIn, Indeed or job boards, or read pages behind a login. Workday is capped at 200 roles per company |
