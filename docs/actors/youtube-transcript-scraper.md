@@ -55,12 +55,12 @@ This tool retrieves available subtitle tracks. A video with no accessible captio
 
 | | |
 |---|---|
-| **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, or whole channels |
+| **You give** | YouTube video links or IDs (up to 1,000 per run), playlist links, whole channels (long videos, Shorts, past live streams or all), or search words |
 | **We do** | Read YouTube's own subtitles, human-written first, in the language you choose |
 | **You get** | One row per video: every caption line with its start time and duration, plus the full text |
 | **It costs** | $2.50 per 1,000 subtitles: 100 videos = **$0.25**, + $0.001 per run. Videos without captions are never charged; the first result of every run is free. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Make a transcript when the video has no captions (that video is reported and costs $0), sign in, or use an API key |
-| **What others don't do** | Caption lines with start time and duration, ready-made SRT and VTT files, human-written subtitles preferred, and an optional machine translation. Same engine as YouTube Transcript. |
+| **You also get, at the same price** | Ready-made SRT, VTT and TTML files, the start time of every word on auto-generated captions, the transcript of each chapter, views, likes and upload date. Same engine as YouTube Transcript. |
 
 ## Input fields
 
@@ -69,13 +69,28 @@ This tool retrieves available subtitle tracks. A video with no accessible captio
 | `videos` | array | Video URLs or IDs. Default: `["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://you`. |
 | `channels` | array | Transcribe a whole channel: channel links, @handles, channel IDs or playlist links. |
 | `maxVideosPerChannel` | integer | Per channel or playlist. Default: `10`. |
+| `channelVideoType` | string | What to read on each channel. Default: `"videos"`. |
+| `maxVideos` | integer | Stops after this many videos, all links, channels and searches together. |
 | `publishedAfter` | string | Only channel videos uploaded on or after this date (YYYY-MM-DD). |
 | `publishedBefore` | string | Only channel videos uploaded on or before this date (YYYY-MM-DD). |
+| `searchQueries` | array | Words to search on YouTube, one search per line (for example "rust tutorial"). |
+| `maxVideosPerSearch` | integer | Videos transcribed per search, 1 to 200. Default: `10`. |
+| `searchIncludeShorts` | boolean | Also search YouTube Shorts for the same words (up to the same number per search). Default: `false`. |
 | `language` | string | Two-letter language code (en, fr, es, de...). |
+| `languages` | array | Language codes in order of preference (en, es, fr). |
+| `onlyTheseLanguages` | boolean | Leaves out a video that has no captions in the language(s) you chose, instead of returning another language. Default: `false`. |
+| `captionType` | string | A video without captions of the chosen kind is reported and not charged. Default: `"any"`. |
 | `includeSegments` | boolean | Keep the per-line segments with start time and duration. Default: `true`. |
 | `includeStats` | boolean | Add likes, comment count and upload date to every transcript (views, description, channel and thumbnail are always included). Default: `true`. |
+| `includeCategory` | boolean | Adds YouTube's category (Education, Music...) and the exact publish time. Default: `false`. |
+| `includeChapters` | boolean | When the video has chapters, adds the transcript of each one (chapters: title, start, text). Default: `true`. |
+| `includeChannelInfo` | boolean | For channels: country, join date, total views, number of videos, description and links on every row. Default: `false`. |
 | `translateTo` | string | Experimental: asks YouTube for its own machine translation into this language code (fr, es, pt-BR...). |
-| `outputFormats` | array | Add ready-to-use formats to every transcript: 'srt' and 'vtt' subtitle files as text, and 'chunks' (about 250-word passages with start and end times, ready to embed for RAG). |
+| `outputFormats` | array | Add ready-to-use formats to every transcript: 'srt', 'vtt' and 'ttml' subtitle files as text, 'chunks' (about 250-word passages with start and end times, ready to embed for RAG) and 'llm' (clean text for AI in text_clean). |
+| `chunkWords` | integer | Size of the RAG chunks. |
+| `wordTimings` | boolean | Adds the start time of each word inside the segments, for karaoke captions and video editing. Default: `false`. |
+| `keepFormatting` | boolean | Keeps the italic and bold HTML tags some captions contain. Default: `false`. |
+| `listLanguagesOnly` | boolean | Does not read the transcript: returns the caption tracks each video has (language, name, human or automatic). Default: `false`. |
 | `proxyConfiguration` | object | YouTube blocks datacenter IPs, so this Actor routes through a proxy. Default: `{"useApifyProxy": true}`. |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
 | `youtube_url` | string | Same as one entry of `videos` (field name used by other YouTube transcript Actors). |
@@ -98,6 +113,7 @@ A row as shown in the Actor's README:
   "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
   "channel": "Rick Astley",
   "language": "en",
+  "language_name": "English",
   "is_generated": false,
   "available_languages": [
     "de-DE",
@@ -106,7 +122,8 @@ A row as shown in the Actor's README:
   "duration_seconds": 211.32,
   "segment_count": 61,
   "word_count": 487,
-  "text": "[♪♪♪] ♪ We're no strangers to love ♪ ♪ You know the rules and so do I ♪ ♪ A full commitment's what I'm thinking of ♪ ♪ You wouldn't get t...",
+  "character_count": 2089,
+  "text": "[♪♪♪] ♪ We're no strangers to love ♪ ♪ You know the rules and so do I ♪ ♪ A full commitment's what I'm thinking of ♪ ♪ You wouldn't get this...",
   "segments": [
     {
       "start": 1.36,
@@ -122,12 +139,12 @@ A row as shown in the Actor's README:
   "source": "youtube",
   "channel_id": "UCuAXFkgsw1L7xaCfnd5JJOw",
   "channel_url": "https://www.youtube.com/channel/UCuAXFkgsw1L7xaCfnd5JJOw",
-  "description": "The official video for “Never Gonna Give You Up” by Rick Astley. \n\nNever: The Autobiography 📚 OUT NOW! \nFollow this link to get your copy...",
+  "description": "The official video for “Never Gonna Give You Up” by Rick Astley. \n\nNever: The Autobiography 📚 OUT NOW! \nFollow this link to get your copy an...",
   "keywords": [
     "rick astley",
     "Never Gonna Give You Up"
   ],
-  "view_count": 1830143111,
+  "view_count": 1851478567,
   "video_length_seconds": 213,
   "thumbnail_url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/sddefault.jpg",
   "is_live": false,
@@ -135,8 +152,6 @@ A row as shown in the Actor's README:
   "hashtags": [
     "NeverGonnaGiveYouUp",
     "OfficialMusicVideo"
-  ],
-  "is_private": false,
   ...
 ```
 

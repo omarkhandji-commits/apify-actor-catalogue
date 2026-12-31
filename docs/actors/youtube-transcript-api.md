@@ -40,7 +40,7 @@ When the current batch already has enough successful videos to fill your budget,
 | **You get** | One row per video: the full transcript as clean text, plus timestamped lines if you want them, and the list of languages available |
 | **It costs** | **$2 per 1,000 transcripts** (since 13 December 2026; it was $1). 100 billable transcripts cost $0.20 before start fees. From 8 January 2027, each run also costs $0.001 to start, even when the run returns nothing. Videos without captions are never charged as transcripts; Apify Free accounts get one free transcript when at least two are found in the first successful batch. The "from $X" price at the top of the Store page is the largest paid plan's price; the prices written here are the base prices. |
 | **It does not** | Make a transcript when the video has no captions (no transcript fee for that video), sign in, or use an API key |
-| **What others don't do** | Prefers human-written captions over auto-generated ones, can ask YouTube for a machine translation, returns SRT/VTT and RAG chunks, and never charges videos without captions. |
+| **You also get, at the same price** | Views, likes, comment count, upload date and channel details; the transcript split by the video's chapters; SRT, VTT, TTML, RAG chunks or clean text for AI; the time of every word on auto-generated captions |
 
 ## Input fields
 
@@ -58,13 +58,16 @@ When the current batch already has enough successful videos to fill your budget,
 | `searchIncludeShorts` | boolean | Also search YouTube Shorts for the same words (up to the same number per search). Default: `false`. |
 | `language` | string | Two-letter language code (en, fr, es, de...). |
 | `languages` | array | Language codes in order of preference (en, es, fr). |
+| `onlyTheseLanguages` | boolean | Leaves out a video that has no captions in the language(s) you chose, instead of returning another language. Default: `false`. |
 | `captionType` | string | A video without captions of the chosen kind is reported and not charged. Default: `"any"`. |
 | `includeSegments` | boolean | Keep the per-line segments with start time and duration. Default: `true`. |
 | `includeStats` | boolean | Add likes, comment count and upload date to every transcript (views, description, channel and thumbnail are always included). Default: `true`. |
+| `includeCategory` | boolean | Adds YouTube's category (Education, Music...) and the exact publish time. Default: `false`. |
 | `includeChapters` | boolean | When the video has chapters, adds the transcript of each one (chapters: title, start, text). Default: `true`. |
 | `includeChannelInfo` | boolean | For channels: country, join date, total views, number of videos, description and links on every row. Default: `false`. |
 | `translateTo` | string | Experimental: asks YouTube for its own machine translation into this language code (fr, es, pt-BR...). |
 | `outputFormats` | array | Add ready-to-use formats to every transcript: 'srt', 'vtt' and 'ttml' subtitle files as text, 'chunks' (about 250-word passages with start and end times, ready to embed for RAG) and 'llm' (clean text for AI in text_clean). |
+| `chunkWords` | integer | Size of the RAG chunks. |
 | `wordTimings` | boolean | Adds the start time of each word inside the segments, for karaoke captions and video editing. Default: `false`. |
 | `keepFormatting` | boolean | Keeps the italic and bold HTML tags some captions contain. Default: `false`. |
 | `listLanguagesOnly` | boolean | Does not read the transcript: returns the caption tracks each video has (language, name, human or automatic). Default: `false`. |
