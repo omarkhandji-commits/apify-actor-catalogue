@@ -135,3 +135,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~coles-australia-scraper/run-sy
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/coles-australia-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Coles Scraper - Australia Prices, Specials, Barcodes](https://apify.com/om_kh/coles-australia-scraper).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search and store. Do not use changes-only feeds. Match by storeId, url and review price, unitPriceText, isAvailable. An empty storeId means default prices. Keep the original fields. A specific store and the default selection are compared separately. Export the differences as CSV. The comparison runs locally and does not start another run. Missing product URLs and conflicting rows require review. A missing listing can reflect a collection limit.
