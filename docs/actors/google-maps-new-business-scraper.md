@@ -27,17 +27,18 @@ Open **Key results** for this short view. Use the other views or the JSON export
 
 ## Additional export fields by mode
 
-The following keys also appeared in our test. A different search or source may omit them.
+The following keys also appeared in our test. A different search may omit them.
 
-- `cid`, `city`, `claimThisBusiness`, `country`, `countryCode`
-- `fid`, `imageUrl`, `imagesCount`, `isAdvertisement`, `kgmid`
-- `language`, `latitude`, `location_lat`, `location_lng`, `longitude`
-- `permanentlyClosed`, `placeId`, `place_id`, `postalCode`, `rank`
-- `reviewsCount`, `reviewsDistribution_fiveStar`, `reviewsDistribution_fourStar`, `reviewsDistribution_oneStar`, `reviewsDistribution_threeStar`
-- `reviewsDistribution_twoStar`, `scrapedAt`, `searchPageUrl`, `searchString`, `state`
-- `street`, `temporarilyClosed`, `title`, `totalScore`, `url`
-- `additionalInfo_Accessibility_count`, `businessProfileId`, `neighborhood`, `openingHours_count`, `wasOpenAtScrapeTime`
-- `phoneUnformatted`
+- `address`, `amenities_count`, `amenities_name`, `area`, `businessStatus`
+- `business_name`, `categories`, `category`, `cid`, `city`
+- `claimThisBusiness`, `country`, `countryCode`, `dataId`, `description`
+- `formattedAddress`, `googleMapsUri`, `google_maps_url`, `hoursStatus`, `hours_count`
+- `knowledgeGraphId`, `latitude`, `longitude`, `neighborhood`, `ownerId`
+- `permanentlyClosed`, `phone`, `phoneIntl`, `placeId`, `place_id`
+- `postalCode`, `profileImageUrl`, `query_id`, `rank`, `rating`
+- `record_id`, `reviewCount`, `review_count`, `reviewsLink`, `state`
+- `street`, `temporarilyClosed`, `timezone`, `title`, `website`
+- `websiteDomain`
 
 ## Try this example
 
@@ -72,9 +73,9 @@ No. A business may have been missing from a previous search. Check the listing b
 |---|---|---|
 | `searches` | array | A category and area to watch on Google Maps, e.g. 'coffee shops in Austin, TX'. |
 | `maxPlacesPerSearch` | integer | Upper bound on how many listings are read per search per run. Default: `10`. |
-| `currentItems` | array | Skip the chained fetch and pass records directly (no upstream call, no fetch fee). |
+| `currentItems` | array | Skip the Google Maps search and pass records directly (no fetch fee). |
 | `maxTotalChargeUsd` | number | Hard maximum amount that this run may charge. |
-| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Chained Google Maps places actor", "authorization`. |
+| `sources` | array | Declare every upstream source before this run. Default: `[{"name": "Public Google Maps lists, read by this Actor", "a`. |
 | `monitorEnabled` | boolean | The first monitored run stores a free baseline of everything currently found (no alerts yet). Default: `false`. |
 | `monitorId` | string | Pins the persistent baseline to a name of your choice, so separate searches never share state. |
 
@@ -84,50 +85,50 @@ A row as shown in the Actor's README:
 
 ```json
 {
-  "record_id": "ChIJ0QbsjcW1RIYRJxQSKO9kl8A",
+  "record_id": "ChIJG-gJw2vKRIYROWi2uwOp8QE",
   "query_id": "coffee shops in Austin, TX",
-  "place_id": "ChIJ0QbsjcW1RIYRJxQSKO9kl8A",
-  "business_name": "Café Crème - Downtown",
+  "place_id": "ChIJG-gJw2vKRIYROWi2uwOp8QE",
+  "business_name": "Epoch Coffee",
   "category": "Coffee shop",
   "categories": [
-    "Breakfast restaurant",
-    "Brunch restaurant"
+    "Coffee shop"
   ],
-  "address": "710 W Cesar Chavez St, Austin, TX 78701",
+  "address": "221 W N Loop Blvd, Austin, TX 78751",
   "city": "Austin",
   "state": "Texas",
   "country": "US",
-  "latitude": 30.27,
-  "longitude": -97.75,
-  "rating": 4.7,
-  "review_count": 345,
+  "latitude": 30.32,
+  "longitude": -97.72,
+  "rating": 4.5,
+  "review_count": 2557,
   "phone": "(hidden here)",
-  "website": "https://cafecremeaustin.com/locations/downtown",
-  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Cr%C3%A8me%20-%20Downtown&query_place_id=ChIJ0QbsjcW1RIYRJxQSKO9kl8A",
-  "title": "Café Crème - Downtown",
-  "categoryName": "Coffee shop",
-  "neighborhood": "Seaholm District",
-  "street": "710 W Cesar Chavez St",
-  "postalCode": "78701",
+  "website": "http://www.epochcoffee.com/",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Epoch%20Coffee&query_place_id=ChIJG-gJw2vKRIYROWi2uwOp8QE",
+  "placeId": "ChIJG-gJw2vKRIYROWi2uwOp8QE",
+  "dataId": "0x8644ca6bc309e81b:0x1f1a903bbb66839",
+  "cid": "140078896924485689",
+  "knowledgeGraphId": "/g/1v76_180",
+  "title": "Epoch Coffee",
+  "reviewCount": 2557,
+  "reviewsLink": "https://search.google.com/local/reviews?placeid=ChIJG-gJw2vKRIYROWi2uwOp8QE&q=coffee+shops+in+Austin,+TX&hl=en&gl=US",
+  "formattedAddress": "221 W N Loop Blvd, Austin, TX 78751",
+  "street": "221 W N Loop Blvd",
+  "postalCode": "78751",
   "countryCode": "US",
-  "phoneUnformatted": "(hidden here)",
-  "claimThisBusiness": false,
-  "totalScore": 4.7,
+  "neighborhood": "North Loop",
+  "area": "Austin, TX",
+  "timezone": "America/Chicago",
+  "phoneIntl": "(hidden here)",
+  "websiteDomain": "epochcoffee.com",
+  "description": "Cool, vibrant small-chain cafe featuring nibbles, tea & carefully brewed espresso drinks.",
+  "hoursStatus": "Open · Closes 12 AM",
+  "businessStatus": "OPERATIONAL",
   "permanentlyClosed": false,
   "temporarilyClosed": false,
-  "placeId": "ChIJ0QbsjcW1RIYRJxQSKO9kl8A",
-  "fid": "0x8644b5c58dec06d1:0xc09764ef28121427",
-  "cid": "13877671755097707559",
-  "reviewsCount": 345,
-  "imagesCount": 600,
-  "scrapedAt": "2026-10-24T21:36:53.391Z",
-  "wasOpenAtScrapeTime": true,
-  "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Cr%C3%A8me%20-%20Downtown&query_place_id=ChIJ0QbsjcW1RIYRJxQSKO9kl8A",
-  "searchPageUrl": "https://www.google.com/maps/search/coffee%20shops%20in%20Austin,%20TX?hl=en",
-  "searchString": "coffee shops in Austin, TX",
-  "language": "en",
-  "rank": 4,
-  "isAdvertisement": false,
+  "claimThisBusiness": false,
+  "ownerId": "(hidden here)",
+  "profileImageUrl": "https://lh5.googleusercontent.com/-WzsTjK0vgDQ/AAAAAAAAAAI/AAAAAAAAAAA/uanMPnqDLak/s44-p-k-no-ns-nd/photo.jpg",
+  "googleMapsUri": "https://www.google.com/maps/search/?api=1&query=Epoch%20Coffee&query_place_id=ChIJG-gJw2vKRIYROWi2uwOp8QE",
   ...
 ```
 
@@ -163,3 +164,7 @@ Full documentation, pricing and the latest changes: [New Business Leads - New Go
 ## Nothing found
 
 A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by google_maps_url and review website, address. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.

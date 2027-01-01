@@ -173,3 +173,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~google-maps-business-scraper/r
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/google-maps-business-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Google Maps Business Scraper API - Name, Rating, Phone](https://apify.com/om_kh/google-maps-business-scraper).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by placeId and review website, address. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
