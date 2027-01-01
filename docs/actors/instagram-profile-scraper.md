@@ -166,3 +166,7 @@ Full documentation, pricing and the latest changes: [Instagram Profile Posts Scr
 ## Nothing found
 
 A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by url and review commentsCount. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
