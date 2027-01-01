@@ -43,6 +43,7 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <main>
 {% assign slug = page.name | remove: '.md' | remove: '.html' %}
 {% assign sample = site.data.previews[slug] %}
+{% if site.data.decision_tools[slug] %}<p><a href="../guides/decision-tools.html#{{ slug }}">Try the free worksheet · {{ site.data.decision_tools[slug] | escape }}</a></p>{% endif %}
 {% if sample %}
 <section id="result-card">
 <div class="tag">{{ sample.group | escape }}</div>
