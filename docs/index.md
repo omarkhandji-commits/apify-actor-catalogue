@@ -2,6 +2,8 @@
 
 ## Pick a workflow by task
 
+**Try two sample exports** · [LinkedIn Ad Library monitoring](guides/linkedin-ad-monitor.html) · [LinkedIn company headcount tracker](guides/linkedin-headcount-tracker.html) · [Telegram channel view tracking](guides/telegram-post-views.html) · [1688 supplier price and MOQ tracker](guides/1688-minimum-order.html) · [1688 reverse image search comparison](guides/1688-photo-compare.html)
+
 <a href="guides/jobstreet-job-alerts.html">SEEK and JobStreet vacancy tracker</a> · <a href="guides/stack-overflow-unanswered-questions.html">Stack Overflow unanswered question tracker</a> · <a href="guides/thomasnet-supplier-shortlist.html">Thomasnet supplier shortlist</a> · <a href="guides/twitch-clip-growth.html">Twitch clip growth tracker</a>
 
 

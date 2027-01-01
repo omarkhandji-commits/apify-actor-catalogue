@@ -1,0 +1,80 @@
+---
+layout: null
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1688 supplier price and MOQ tracker | Free JSON example and CSV comparison</title>
+<link rel="canonical" href="https://omarkhandji-commits.github.io/apify-actor-catalogue/guides/1688-minimum-order.html"><meta name="description" content="Is the cheaper listing still within budget? Repeat the same keyword search and check the same variant, price tier and currency. Try a free comparison with fictional data.">
+<style>
+body{margin:0;background:#f4f6f3;color:#142e32;font:17px/1.55 system-ui}main{max-width:920px;margin:auto;padding:30px 5%}a{color:#086258;text-underline-offset:4px}h1,h2{line-height:1.12;letter-spacing:-.032em}h1{font-size:clamp(2rem,5vw,3.6rem);max-width:24ch;margin:.35em 0}section{padding:clamp(14px,3vw,32px);background:white;border-radius:16px;border:1px solid #d4e3dc;margin:24px 0}.wide{overflow:auto}table{border-collapse:collapse;width:100%;font-size:16px}td,th{padding:11px;border-bottom:1px solid #dee6df;text-align:left;overflow-wrap:anywhere}td:last-child{background:#edf8ef;font-weight:600}.go,button{font:inherit;font-weight:600;display:inline-block;border-radius:9px;background:#075b52;color:white;border:0;padding:10px 16px;cursor:pointer;text-decoration:none;margin:5px 7px 5px 0}button{background:#e5f1ea;color:#15473c}small{color:#4d6262}p{max-width:73ch}nav{margin-bottom:44px}footer{padding:24px 0}li{margin-bottom:10px}
+</style></head><body><main>
+<nav><a href="../">om_kh / Data tools</a> &nbsp; / &nbsp; Export comparisons</nav>
+<small>FREE DEMO &nbsp; / &nbsp; FICTIONAL DATA</small><h1>1688 supplier price and MOQ tracker</h1>
+<p>Repeat the same keyword search and check the same variant, price tier and currency.</p><section><h2>Is the cheaper listing still within budget?</h2>
+<div class="wide"><table><thead><tr><th>Record</th><th>Field</th><th>Earlier</th><th>Later</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>At the displayed unit price, the minimum purchase rises from 60 to 100 in the same currency. Confirm the applicable tier, shipping and taxes before ordering.</p>
+<button id="csv">Download differences · CSV</button>
+<details><summary>Get the two sample exports</summary><p>Fictional records with selected fields and shortened identifiers. Use them in the comparison panel, never as paid run inputs.</p><button id="before">Earlier JSON</button><button id="after">Later JSON</button></details></section>
+<h2>Repeat with your own data</h2><ol><li>Check pricing and input requirements on Apify. Live runs can incur fees, including supplier charges where applicable.</li><li>Keep the full JSON dataset from each batch. Avoid changes-only exports. Download the latest REPORT.html.</li><li>Open the report on your computer with JavaScript enabled. Select both JSON files, up to 25 MB each. Review missing fields and export the differences as CSV. A missing listing may reflect a limit.</li></ol>
+<a class="go" href="https://apify.com/om_kh/1688-wholesale-supplier-scraper">See pricing and run on Apify ↗</a> <a href="../actors/1688-wholesale-supplier-scraper.html">Check the fields</a>
+<footer><h2>More comparisons</h2><a href="linkedin-ad-monitor.html">LinkedIn Ad Library monitoring</a> · <a href="linkedin-headcount-tracker.html">LinkedIn company headcount tracker</a> · <a href="telegram-post-views.html">Telegram channel view tracking</a> · <a href="1688-photo-compare.html">1688 reverse image search comparison</a></footer></main><script>
+const present=v=>v!==null && v!==undefined && !(typeof v==="string" && !v.trim());
+function compare(p,before,after){
+  const changes=[],warnings=[];
+  let duplicates=0;
+  const index=(rows,period)=>{
+    if(!Array.isArray(rows)||!rows.length)throw Error("Choose two non-empty JSON arrays for the same scope.");
+    if(p.slug==="1688-reverse-image-product-finder" && (before?.[0]?.matches || after?.[0]?.matches)){
+      rows=rows.flatMap(group=>{
+        if(group?.error || (group?.status && group.status!=="ok") ||
+           typeof group?.input_image_url!=="string" || !group.input_image_url.trim() ||
+           !Array.isArray(group.matches) || !group.matches.length)throw Error(period+" · Check the photo and its matches.");
+        return group.matches.map(item=>({
+          ...item, input_image_url:group.input_image_url,
+          price_min_usd:item?.price_range?.price_min_usd, moq:item?.price_range?.moq
+        }));
+      });
+      p={...p,key:["input_image_url","product_url"]};
+    }
+    const m=new Map();
+    for(const [i,r] of rows.entries()){
+      if(!r||typeof r!=="object"||Array.isArray(r)||r.error||r.status&& !["ok","success","succeeded"].includes(String(r.status).toLowerCase())||
+         p.key.some(k=>!present(r[k])||!["string","number"].includes(typeof r[k]))){
+        throw Error(period+" · row "+(i+1)+" has an error or incomplete key. Check "+p.key.join(" + ")+".");
+      }
+      const id=JSON.stringify(p.key.map(k=>String(r[k]).trim()));
+      if(m.has(id)){
+        if(p.watch.some(k=>JSON.stringify(r[k])!==JSON.stringify(m.get(id)[k])))throw Error("Conflicting values for one key. Narrow the selection.");
+        duplicates++;
+      }else m.set(id,r);
+    }
+    return m;
+  };
+  const a=index(before,"Earlier"),b=index(after,"Later");
+  for(const [id,r] of b){
+    const old=a.get(id),label=JSON.parse(id).join(" / ");
+    if(!old) changes.push([label,"New key","","Present"]);
+    for(const k of p.watch){
+      if(!present(r[k])||old&&!present(old[k])){warnings.push([label,k,"Incomplete","Review"]);continue}
+      if(old&&JSON.stringify(r[k])!==JSON.stringify(old[k]))changes.push([label,k,old[k],r[k]]);
+    }
+  }
+  for(const id of a.keys())if(!b.has(id))warnings.push([JSON.parse(id).join(" / "),"Not in later export","Present","Review"]);
+  return {changes,warnings,duplicates};
+}
+function exportCSV(rows){
+  return "\uFEFF"+rows.map(row=>row.map(x=>{
+    let s=typeof x==="string"?x:JSON.stringify(x);
+    if(typeof x==="string"&&/^[\s\u0000-\u001F]*[=+@-]/.test(s))s="'"+s;
+    return '"'+s.replaceAll('"','""')+'"';
+  }).join(";")).join("\r\n");
+}
+
+
+const p={"slug": "1688-wholesale-supplier-scraper", "key": ["product_url"], "watch": ["price", "min_order_qty"], "purpose": "Compare 1688 minimum orders and quoted prices before shortlisting suppliers."},a=[{"product_url": "offer/172", "price": 0.6, "min_order_qty": 100}],b=[{"product_url": "offer/172", "price": 0.5, "min_order_qty": 200}];
+const result=compare(p,a,b),rows=[...result.changes,...result.warnings];
+for(const values of rows){const tr=document.getElementById('rows').insertRow();for(const value of values)tr.insertCell().textContent=value}
+function save(key,filename,data,type){document.getElementById(key).onclick=()=>{const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([data],{type}));link.download=filename;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)}}
+save('csv','1688-minimum-order.csv',exportCSV([['Record','Field','Earlier','Later'],...rows]),'text/csv');
+save('before','1688-minimum-order-earlier.json',JSON.stringify(a,null,2),'application/json');
+save('after','1688-minimum-order-later.json',JSON.stringify(b,null,2),'application/json');
+</script><script defer src="../events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script></body></html>
