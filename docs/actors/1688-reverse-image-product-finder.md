@@ -119,3 +119,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~1688-reverse-image-product-fin
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/1688-reverse-image-product-finder` as a tool.
 
 Full documentation, pricing and the latest changes: [1688 Reverse Image Search (阿里巴巴) - Find Suppliers by Photo](https://apify.com/om_kh/1688-reverse-image-product-finder).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Use the original grouped JSON. Each item in matches is compared by input_image_url and product_url. Review price_range.price_min_usd and price_range.moq. The lowest price can require a larger order. Compare quantity tiers and exchange rates before buying. An empty match list needs manual review. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
