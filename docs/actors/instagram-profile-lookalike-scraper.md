@@ -138,3 +138,9 @@ Full documentation, pricing and the latest changes: [Instagram Lookalike Scraper
 ## Nothing found
 
 A search, page or account that does not exist, or that nothing matches, is not delivered as a result and not charged as one.
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by username and review followers, engagement_rate. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
+
+A seed can return just its own profile. An empty lookalikes array means the suggestion source returned no accounts. A missing field can mean the source failed or the limit left no room for suggestions. In batch monitoring, only delivered profiles are remembered and only delivered chargeable profiles count toward recent-post fees.
