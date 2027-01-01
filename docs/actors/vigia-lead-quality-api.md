@@ -98,7 +98,7 @@ client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/vigia-lead-quality-api").call(run_input={
     "websiteUrls": [
         "https://basecamp.com",
-        "https://www.gnu.org"
+        "https://www.python.org/about/help/"
     ]
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -110,7 +110,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~vigia-lead-quality-api/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"websiteUrls": ["https://basecamp.com", "https://www.gnu.org"]}'
+  -d '{"websiteUrls": ["https://basecamp.com", "https://www.python.org/about/help/"]}'
 ```
 
 ## Use it from an AI agent (MCP)
@@ -118,3 +118,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~vigia-lead-quality-api/run-syn
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/vigia-lead-quality-api` as a tool.
 
 Full documentation, pricing and the latest changes: [Business Email Finder API - Verify, Score, Confidence](https://apify.com/om_kh/vigia-lead-quality-api).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by website and review confidence, business_contacts. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
