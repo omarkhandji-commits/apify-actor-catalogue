@@ -120,3 +120,11 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~amazon-price-stock-tracker/run
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/amazon-price-stock-tracker` as a tool.
 
 Full documentation, pricing and the latest changes: [Amazon Price & Stock Scraper - Price, Stock, Drops](https://apify.com/om_kh/amazon-price-stock-tracker).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by source_url, name and review price, in_stock. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
+
+With monitoring enabled, a price or stock change cut off by the budget remains eligible if still present on a later run.
+
+If Amazon returns no usable product row, check source_errors for PRODUCT_DATA_MISSING and the ASIN in RUN_SUMMARY.json or the API response. Missing source data does not prove a product was removed. Monitoring keeps previous entries on partial source failures and suppresses removal alerts for that run. An available listing can still lack a price or stock value.
