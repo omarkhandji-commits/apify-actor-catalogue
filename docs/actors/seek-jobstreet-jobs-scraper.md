@@ -162,3 +162,9 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~seek-jobstreet-jobs-scraper/ru
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/seek-jobstreet-jobs-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [JobStreet & SEEK Jobs Scraper - Salary, Company, Asia AU](https://apify.com/om_kh/seek-jobstreet-jobs-scraper).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by url and review salary, location. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
+
+The first monitored run sets a baseline. Later batch runs remember delivered jobs. A job excluded by the budget can return if still listed. Do not run overlapping searches with the same monitor ID.
