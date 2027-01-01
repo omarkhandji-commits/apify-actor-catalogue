@@ -162,3 +162,9 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~truth-social-scraper/run-sync-
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/truth-social-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Truth Social Scraper API - Posts, Likes, ReTruths](https://apify.com/om_kh/truth-social-scraper).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by url and review text, isRetruth. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
+
+On monitored batch runs, the account cursor waits for undelivered posts in the fetched batch. Older posts outside the requested window may be missed.
