@@ -140,8 +140,7 @@ from apify_client import ApifyClient
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
 run = client.actor("om_kh/amazon-reviews-scraper").call(run_input={
     "asins": [
-        "B08N5WRWNW",
-        "B0BDHWDR12"
+        "B08JHCVHTY"
     ]
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -153,7 +152,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/om_kh~amazon-reviews-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"asins": ["B08N5WRWNW", "B0BDHWDR12"]}'
+  -d '{"asins": ["B08JHCVHTY"]}'
 ```
 
 ## Use it from an AI agent (MCP)
@@ -161,3 +160,7 @@ curl -X POST "https://api.apify.com/v2/acts/om_kh~amazon-reviews-scraper/run-syn
 Connect Claude, Cursor or any MCP client to `https://mcp.apify.com` and add `om_kh/amazon-reviews-scraper` as a tool.
 
 Full documentation, pricing and the latest changes: [Amazon Review Details Scraper - Ratings, Text, Verified](https://apify.com/om_kh/amazon-reviews-scraper).
+
+## Compare two full exports locally
+
+Download the batch report REPORT.html and open it locally in a browser with JavaScript enabled. Select earlier and later complete JSON arrays from the same search. Do not use changes-only feeds. Match by asin, author, published_at, title and review text, rating. Export the differences as CSV. The comparison runs locally and does not start another run. Missing keys and conflicting rows require review. A missing listing can reflect a collection limit.
