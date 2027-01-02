@@ -1,0 +1,461 @@
+{
+  "facebook-page-posts-scraper": {
+    "title": "Facebook posts: compare shares per post across two weeks",
+    "metric": "Shares per post",
+    "labels": [
+      "shares",
+      "posts"
+    ],
+    "mode": "ratio",
+    "groups": [
+      [
+        "Week 1",
+        36,
+        12,
+        "3.00"
+      ],
+      [
+        "Week 2",
+        28,
+        7,
+        "4.00"
+      ]
+    ],
+    "answer": "Week 2 gets more shares per post despite fewer shares overall. Repeat the format only after checking whether one post drove the difference.",
+    "method": "Use unique post links from one page and equally long windows. Count only posts with known shares. Give both groups the same time to accumulate shares.",
+    "fee": false,
+    "group": "Social performance"
+  },
+  "tiktok-search-scraper": {
+    "title": "TikTok keyword search: which topic earns more shares per 1,000 plays?",
+    "metric": "Shares per 1,000 plays",
+    "labels": [
+      "shares",
+      "plays"
+    ],
+    "mode": "thousand",
+    "groups": [
+      [
+        "Tutorial",
+        120,
+        60000,
+        "2.00"
+      ],
+      [
+        "Review",
+        75,
+        15000,
+        "5.00"
+      ]
+    ],
+    "answer": "The review gets 5 shares per 1,000 plays versus 2 for the tutorial. Shortlist the review for a closer look.",
+    "method": "Read the captions for relevance and remove repeated video URLs. Sum shares and plays from the same clips of similar age. This is a sample of search results.",
+    "fee": false,
+    "group": "Creator discovery"
+  },
+  "twitter-x-profile-scraper": {
+    "title": "X profile analysis: compare replies per original post",
+    "metric": "Replies per post",
+    "labels": [
+      "replies",
+      "posts"
+    ],
+    "mode": "ratio",
+    "groups": [
+      [
+        "Launch posts",
+        42,
+        6,
+        "7.00"
+      ],
+      [
+        "Other posts",
+        48,
+        12,
+        "4.00"
+      ]
+    ],
+    "answer": "Launch posts attract 7 replies each versus 4. Read the replies before judging sentiment.",
+    "method": "Keep individual post rows from one profile. Exclude account summaries, reposts and duplicate links. Group the posts by hand.",
+    "fee": false,
+    "group": "Social performance"
+  },
+  "instagram-tiktok-profile-scraper": {
+    "title": "Instagram and TikTok follower growth by account",
+    "metric": "Follower change (%)",
+    "labels": [
+      "earlier count",
+      "later count"
+    ],
+    "mode": "change",
+    "groups": [
+      [
+        "Instagram",
+        8000,
+        8400,
+        "5.00%"
+      ],
+      [
+        "TikTok",
+        1200,
+        1380,
+        "15.00%"
+      ]
+    ],
+    "answer": "TikTok grows faster at 15%, while Instagram adds more followers in absolute terms. Choose the metric that fits your campaign.",
+    "method": "Save two dated exports covering the same interval. Match platform and username, checking for renamed accounts. Audiences may overlap.",
+    "fee": false,
+    "group": "Creator discovery"
+  },
+  "facebook-ads-library-scraper": {
+    "title": "Facebook Ads Library: how many distinct offers are running?",
+    "metric": "Ads per destination",
+    "labels": [
+      "ad IDs",
+      "distinct pages"
+    ],
+    "mode": "ratio",
+    "groups": [
+      [
+        "Brand A",
+        12,
+        3,
+        "4.00"
+      ],
+      [
+        "Brand B",
+        10,
+        5,
+        "2.00"
+      ]
+    ],
+    "answer": "Brand A has four ads per destination versus two. Inspect the copy and buttons to see which variants share an offer.",
+    "method": "Count each ad once. Check the final landing pages manually and group tracking links only when the underlying offer matches. Exclude missing links. This cannot reveal sales or ad spend.",
+    "fee": false,
+    "group": "Ads and local business"
+  },
+  "vigia-lead-quality-api": {
+    "title": "Business email finder: how many leads need manual review?",
+    "metric": "Review queue (%)",
+    "labels": [
+      "needs review",
+      "unique leads"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "Supplier list",
+        14,
+        40,
+        "35.00%"
+      ],
+      [
+        "Event list",
+        6,
+        30,
+        "20.00%"
+      ]
+    ],
+    "answer": "The supplier list has 14 uncertain leads out of 40. Start with the event list if review time is limited.",
+    "method": "Deduplicate by company domain. Flag missing or conflicting company evidence manually. A confidence score or a working mail domain cannot guarantee inbox delivery.",
+    "fee": false,
+    "group": "Ads and local business"
+  },
+  "amazon-price-stock-tracker": {
+    "title": "Amazon price drops: is the delivered price actually lower?",
+    "metric": "Delivered cost",
+    "labels": [
+      "item price",
+      "shipping"
+    ],
+    "mode": "sum",
+    "groups": [
+      [
+        "Earlier",
+        45,
+        0,
+        "45.00"
+      ],
+      [
+        "Today",
+        39,
+        8,
+        "47.00"
+      ]
+    ],
+    "answer": "The item looks 6 cheaper but costs 2 more delivered. Keep watching instead of acting on the listed price alone.",
+    "method": "Use the same ASIN, variant, seller, currency and marketplace. Enter shipping from checkout yourself. Check availability, tax and coupon conditions separately. A blank shipping charge is unknown.",
+    "fee": false,
+    "group": "Shopping and reviews"
+  },
+  "google-maps-business-scraper": {
+    "title": "Google Maps leads: count businesses missing a website by area",
+    "metric": "Missing website (%)",
+    "labels": [
+      "no website shown",
+      "locations"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "North",
+        12,
+        40,
+        "30.00%"
+      ],
+      [
+        "South",
+        15,
+        75,
+        "20.00%"
+      ]
+    ],
+    "answer": "North has a higher share of missing websites, but South has three more records to check. Pick the area based on your review budget.",
+    "method": "Match the same business category across areas. Deduplicate using place ID or check the name and address manually. An empty website field does not establish that a business has no site.",
+    "fee": false,
+    "group": "Ads and local business"
+  },
+  "tiktok-profile-scraper": {
+    "title": "TikTok profile videos: compare comments per 1,000 views",
+    "metric": "Comments per 1,000 views",
+    "labels": [
+      "comments",
+      "views"
+    ],
+    "mode": "thousand",
+    "groups": [
+      [
+        "Product demos",
+        80,
+        40000,
+        "2.00"
+      ],
+      [
+        "Q and A",
+        48,
+        12000,
+        "4.00"
+      ]
+    ],
+    "answer": "Q and A generates four comments per 1,000 views versus two. Open the comments before treating this as purchase intent.",
+    "method": "Group videos from one creator by format after watching them. Remove repeated links and compare clips of similar age. Use only rows with both counts.",
+    "fee": false,
+    "group": "Social performance"
+  },
+  "instagram-profile-scraper": {
+    "title": "Instagram Reels vs posts: compare comments per publication",
+    "metric": "Comments per publication",
+    "labels": [
+      "comments",
+      "publications"
+    ],
+    "mode": "ratio",
+    "groups": [
+      [
+        "Reels",
+        63,
+        9,
+        "7.00"
+      ],
+      [
+        "Photo posts",
+        48,
+        4,
+        "12.00"
+      ]
+    ],
+    "answer": "Photos draw 12 comments per post versus 7 on Reels. Check the smaller sample before changing the content mix.",
+    "method": "Use one account and one publication window. Separate formats and count each link once. Leave hidden counts out of both totals. This measures comments, not reach.",
+    "fee": false,
+    "group": "Social performance"
+  },
+  "instagram-profile-lookalike-scraper": {
+    "title": "Instagram lookalikes: compare creator quotes for a shortlist",
+    "metric": "Fee per 1,000 followers",
+    "labels": [
+      "quoted fee",
+      "followers"
+    ],
+    "mode": "thousand",
+    "groups": [
+      [
+        "Creator A",
+        240,
+        30000,
+        "8.00"
+      ],
+      [
+        "Creator B",
+        150,
+        12500,
+        "12.00"
+      ]
+    ],
+    "answer": "Creator A costs 8 per 1,000 followers versus 12 for B. Check audience fit and recent engagement before selecting either.",
+    "method": "Enter the quotes yourself in one currency for the same deliverables. Match the profile URL to the follower count. Followers are not guaranteed impressions.",
+    "fee": true,
+    "group": "Creator discovery"
+  },
+  "vigia-tiktok-hashtag-monitor": {
+    "title": "TikTok hashtag research: compare shares against views",
+    "metric": "Shares per 1,000 views",
+    "labels": [
+      "shares",
+      "views"
+    ],
+    "mode": "thousand",
+    "groups": [
+      [
+        "Tag A",
+        200,
+        100000,
+        "2.00"
+      ],
+      [
+        "Tag B",
+        130,
+        26000,
+        "5.00"
+      ]
+    ],
+    "answer": "Tag B has 5 shares per 1,000 views versus 2 for A. Check whether a single creator accounts for most of the shares.",
+    "method": "Compare videos from the same period. Remove duplicate clips and set aside clips shared by both samples. Keep rows with known counters. Samples do not measure total hashtag volume.",
+    "fee": false,
+    "group": "Creator discovery"
+  },
+  "amazon-best-sellers-scraper": {
+    "title": "Amazon Best Sellers: how much of a category changed?",
+    "metric": "New entries (%)",
+    "labels": [
+      "new ASINs",
+      "current ASINs"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "Kitchen",
+        8,
+        50,
+        "16.00%"
+      ],
+      [
+        "Garden",
+        3,
+        50,
+        "6.00%"
+      ]
+    ],
+    "answer": "Eight of 50 kitchen products are new to the sample versus three in garden. Review those ASINs before drawing conclusions about demand.",
+    "method": "Save two equal-depth lists per category in the same marketplace. Deduplicate each by ASIN and count current IDs absent earlier. Rank movement does not reveal units sold.",
+    "fee": false,
+    "group": "Shopping and reviews"
+  },
+  "instagram-hashtag-scraper": {
+    "title": "Instagram hashtag research: compare recent posting activity",
+    "metric": "Sampled posts per day",
+    "labels": [
+      "recent posts",
+      "days"
+    ],
+    "mode": "ratio",
+    "groups": [
+      [
+        "Tag A",
+        35,
+        7,
+        "5.00"
+      ],
+      [
+        "Tag B",
+        21,
+        7,
+        "3.00"
+      ]
+    ],
+    "answer": "The sample contains five posts per day for A versus three for B. Check the oldest timestamp before interpreting the difference.",
+    "method": "Keep distinct links with known dates inside the same window. If a result limit cuts off recent posts, the sample is incomplete. These are observed posts only.",
+    "fee": false,
+    "group": "Creator discovery"
+  },
+  "vigia-youtube-search-monitor": {
+    "title": "YouTube keyword search: how many results fit your brief?",
+    "metric": "Relevant results (%)",
+    "labels": [
+      "relevant videos",
+      "reviewed videos"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "Broad keyword",
+        6,
+        20,
+        "30.00%"
+      ],
+      [
+        "Specific keyword",
+        12,
+        20,
+        "60.00%"
+      ]
+    ],
+    "answer": "The specific search produces twice as many useful videos in the first 20 results. Try it before expanding the search.",
+    "method": "Define the topic, language and duration first. Open each video to check relevance, exclude duplicate links and compare equal sample sizes. Relevance is your judgment.",
+    "fee": false,
+    "group": "Creator discovery"
+  },
+  "google-business-profile-qa-scraper": {
+    "title": "Google Business Profile Q&A: compare unanswered questions by location",
+    "metric": "Unanswered (%)",
+    "labels": [
+      "unanswered",
+      "known status"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "Location A",
+        3,
+        12,
+        "25.00%"
+      ],
+      [
+        "Location B",
+        2,
+        4,
+        "50.00%"
+      ]
+    ],
+    "answer": "B has a higher proportion, but A has more open questions. Review the five visible questions before preparing answers.",
+    "method": "Use a full sample with answered and unanswered questions for each place ID. Exclude unknown statuses. If Google shows no Q&A, leave the inputs blank. Availability varies and no rows cannot prove all questions were answered.",
+    "fee": false,
+    "group": "Ads and local business"
+  },
+  "amazon-reviews-scraper": {
+    "title": "Amazon reviews: compare low ratings for verified purchases",
+    "metric": "One or two stars (%)",
+    "labels": [
+      "low ratings",
+      "rated reviews"
+    ],
+    "mode": "percent",
+    "groups": [
+      [
+        "Verified",
+        6,
+        60,
+        "10.00%"
+      ],
+      [
+        "Other confirmed",
+        5,
+        20,
+        "25.00%"
+      ]
+    ],
+    "answer": "The verified group has a lower proportion of low ratings. Read the six complaints and check for the same issue across variants.",
+    "method": "Use one ASIN, marketplace and date window. Separate explicit true and false purchase flags. Exclude unknown flags and missing ratings. A limited review sample cannot represent every buyer.",
+    "fee": false,
+    "group": "Shopping and reviews"
+  }
+}

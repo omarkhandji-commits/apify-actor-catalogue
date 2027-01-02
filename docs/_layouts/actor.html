@@ -43,6 +43,8 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 <main>
 {% assign slug = page.name | remove: '.md' | remove: '.html' %}
 {% assign sample = site.data.previews[slug] %}
+{% assign trial = site.data.trials[slug] %}
+{% if trial %}<p><a href="#sheet-example"><b>Try the numbers</b> · {{ trial.title | escape }}</a></p>{% endif %}
 {% if site.data.decision_tools[slug] %}<p><a href="../guides/decision-tools.html#{{ slug }}">Try the free worksheet · {{ site.data.decision_tools[slug] | escape }}</a></p>{% endif %}
 {% if sample %}
 <section id="result-card">
@@ -90,6 +92,7 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 {% endif %}</div>
 <p class="hint">Open your JSON export in the reader to save rows with all key fields or review gaps separately. Errors remain visible.</p>
 </section>
+{% if trial %}{% include sample-comparison.html %}{% endif %}
 {% assign check = site.data.buyer_checks[slug] %}
 {% if check %}
 <section class="preview">

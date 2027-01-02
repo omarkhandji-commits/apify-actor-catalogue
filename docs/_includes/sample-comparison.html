@@ -1,0 +1,23 @@
+<section class="preview" id="sheet-example">
+<h2>{{ trial.title | escape }}</h2>
+<p>{{ trial.method | escape }}</p>
+<p><b>Try two fictional samples</b> · Edit the totals below. Calculations stay in your browser. No Apify run.</p>
+<form data-mode="{{ trial.mode }}">
+<div style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+{% for group in trial.groups %}
+<fieldset style="min-width:0;border:1px solid #91aca6;border-radius:12px;padding:16px">
+<legend><b>{{ group[0] | escape }}</b></legend>
+{% for label in trial.labels %}{% assign idx = forloop.index %}
+<label style="display:block">{{ label | capitalize | escape }}
+<input type="number" min="0" max="1000000000000" step="{% if trial.mode == 'sum' or trial.fee and idx == 1 %}any{% else %}1{% endif %}" required value="{{ group[idx] }}" style="display:block;width:100%;font:inherit;padding:7px;margin:4px 0 12px;border:1px solid #647b78;border-radius:6px"></label>
+{% endfor %}
+{{ trial.metric | escape }} <output style="display:block;font-size:1.45em;font-weight:700;color:#006550">{{ group[3] }}</output>
+</fieldset>
+{% endfor %}</div>
+<button type="reset" style="margin:12px 0;padding:9px 14px;font:inherit;cursor:pointer">Restore sample</button>
+</form>
+<noscript>Enable JavaScript to recalculate the example.</noscript>
+<p><strong>With the original numbers</strong> · {{ trial.answer | escape }}</p>
+<div class="actions"><a href="https://apify.com/om_kh/{{ slug }}">Check the Actor and current price ↗</a><a href="../guides/sample-comparisons.html">Other comparisons</a></div>
+</section>
+<script defer src="../sample-comparison.js"></script>

@@ -7,6 +7,8 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 
 # Guides
 
+[Try 17 comparisons with editable numbers](sample-comparisons.html) · Prices, reviews, leads and social engagement
+
 Compare sample fields before running an Actor
 
 [Shopping and suppliers](product-prices.html) · [Reviews and places](maps-reviews.html) · [Jobs and companies](jobs-hiring.html) · [Video and creators](video-creators.html) · [Travel and property](travel-property.html) · [Advertising and search](ads-search.html) · [Communities and publishing](community-posts.html)
