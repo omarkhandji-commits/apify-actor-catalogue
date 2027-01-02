@@ -1,13 +1,13 @@
 ---
 title: "Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions"
-description: "Track Meta ads with the Facebook Ads Library scraper API. Compare Instagram and Facebook ad copy, headlines, CTAs, links and dates. Monitor changes by ad ID. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target."
+description: "Facebook Ads Library scraper API for Meta ad research. Compare Facebook and Instagram ad copy, headlines, CTA buttons and landing pages. Monitor changes by ad ID and check dates. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Facebook Ads Library Scraper API - Ad Copy, CTA, Impressions
 
-Track Meta ads with the Facebook Ads Library scraper API. Compare Instagram and Facebook ad copy, headlines, CTAs, links and dates. Monitor changes by ad ID. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target.
+Facebook Ads Library scraper API for Meta ad research. Compare Facebook and Instagram ad copy, headlines, CTA buttons and landing pages. Monitor changes by ad ID and check dates. $1.95 per 1,000 ads plus $0.001 per run and separate supplier fees. Optional scheduled checks cost $0.006 per target.
 
 **Run it on Apify:** [https://apify.com/om_kh/facebook-ads-library-scraper](https://apify.com/om_kh/facebook-ads-library-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

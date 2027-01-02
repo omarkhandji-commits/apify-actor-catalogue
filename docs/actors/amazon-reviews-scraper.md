@@ -1,13 +1,13 @@
 ---
 title: "Amazon Review Details Scraper - Ratings, Text, Verified"
-description: "Analyze Amazon reviews by ASIN. Prioritize complaints by topic and severity, then check rating, title, author, date and verified purchase. Rating-only rows are marked. Monitor new reviews. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check."
+description: "Scrape Amazon reviews by ASIN and compare low ratings by verified purchase status. Check complaint topics and severity, titles, authors and dates. Rating-only rows are marked. Monitor new reviews. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Amazon Review Details Scraper - Ratings, Text, Verified
 
-Analyze Amazon reviews by ASIN. Prioritize complaints by topic and severity, then check rating, title, author, date and verified purchase. Rating-only rows are marked. Monitor new reviews. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check.
+Scrape Amazon reviews by ASIN and compare low ratings by verified purchase status. Check complaint topics and severity, titles, authors and dates. Rating-only rows are marked. Monitor new reviews. $0.45 per 1,000 reviews + $0.001 per run + supplier fees. Monitoring adds $0.008 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/amazon-reviews-scraper](https://apify.com/om_kh/amazon-reviews-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

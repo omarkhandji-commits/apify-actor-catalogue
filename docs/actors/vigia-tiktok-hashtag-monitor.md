@@ -1,13 +1,13 @@
 ---
 title: "TikTok Hashtag Posts Scraper - Views, Creator Bio, Music"
-description: "Track TikTok hashtags gaining momentum. Compare views, comments, shares, saves and engagement. Export captions, URLs, duration, music and creator bios. Monitor new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "TikTok hashtag analytics for public videos. Compare views, comments, shares, saves and engagement by clip. Export captions, URLs, duration, music and creator bios. Monitor new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # TikTok Hashtag Posts Scraper - Views, Creator Bio, Music
 
-Track TikTok hashtags gaining momentum. Compare views, comments, shares, saves and engagement. Export captions, URLs, duration, music and creator bios. Monitor new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+TikTok hashtag analytics for public videos. Compare views, comments, shares, saves and engagement by clip. Export captions, URLs, duration, music and creator bios. Monitor new videos only. $0.25 per 1,000 videos + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/vigia-tiktok-hashtag-monitor](https://apify.com/om_kh/vigia-tiktok-hashtag-monitor) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

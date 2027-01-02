@@ -1,13 +1,13 @@
 ---
 title: "Google Maps Business Scraper API - Name, Rating, Phone"
-description: "Google Maps business scraper API for local leads by city and category. Compare names, addresses, phone numbers, websites and ratings. Monitor changes. No Google login. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
+description: "Google Maps business scraper API for local leads. Export names, phone numbers, addresses, websites, ratings and place IDs by city and category. Monitor changes. No Google login. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Google Maps Business Scraper API - Name, Rating, Phone
 
-Google Maps business scraper API for local leads by city and category. Compare names, addresses, phone numbers, websites and ratings. Monitor changes. No Google login. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
+Google Maps business scraper API for local leads. Export names, phone numbers, addresses, websites, ratings and place IDs by city and category. Monitor changes. No Google login. $0.92 per 1,000 places + $0.001 per run + supplier fees. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/google-maps-business-scraper](https://apify.com/om_kh/google-maps-business-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 

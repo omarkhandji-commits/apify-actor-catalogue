@@ -1,13 +1,13 @@
 ---
 title: "Instagram & TikTok Profile Scraper - Followers, Bio"
-description: "Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check."
+description: "Track Instagram, TikTok and YouTube profiles in one table. Compare follower growth across runs by platform and username. Monitor bio changes and public links. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check."
 ---
 
 [← All Actors](index.md) · [Catalogue home](../index.md)
 
 # Instagram & TikTok Profile Scraper - Followers, Bio
 
-Track Instagram, TikTok and YouTube profiles in one table. Compare follower counts, bio changes and public links over time by platform and username. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check.
+Track Instagram, TikTok and YouTube profiles in one table. Compare follower growth across runs by platform and username. Monitor bio changes and public links. $2.16 per 1,000 profiles + $0.001 per run. Supplier fee on Instagram only. Monitoring adds $0.005 per check.
 
 **Run it on Apify:** [https://apify.com/om_kh/instagram-tiktok-profile-scraper](https://apify.com/om_kh/instagram-tiktok-profile-scraper) — browser, API, schedules, n8n / Make / Zapier, or an AI agent through MCP.
 
