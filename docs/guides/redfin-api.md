@@ -7,6 +7,8 @@ description: "How to get every Redfin home for sale in a city, county or neighbo
 
 # How do I get Redfin listings for a whole city as data?
 
+[See sample fields and inputs](../actors/redfin-scraper.html)
+
 *Written by the maker of the Actor (om_kh). Figures come from a dated run on Apify and anyone can repeat it.*
 
 ## Short answer

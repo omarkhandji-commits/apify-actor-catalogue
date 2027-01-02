@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:clamp(16px,4vw,44px);font:17px/1.6 system-ui;color:#143743;background:#f5f7f4}a{color:#006550;text-underline-offset:3px}a:focus-visible{outline:3px solid #a64804}h1,h2,h3{line-height:1.2}h1{font-size:clamp(30px,4vw,46px);max-width:28ch}p{max-width:76ch}nav,.links{display:flex;flex-wrap:wrap;gap:12px 24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:16px}article{display:flex;flex-direction:column;background:white;border:1px solid #cadbd4;border-radius:16px;padding:21px;overflow-wrap:anywhere}h3{margin:0;font-size:20px}article p{margin:10px 0}small{display:block;margin-bottom:18px}.links{margin-top:auto;font-weight:650}.lead{background:#103443;color:white;border-radius:16px;padding:8px 24px}.lead a{color:#a0efd0}footer{margin-top:28px}
+</style></head><body>
+<nav><a href="../index.html">Catalogue</a><a href="index.html">Guides</a><a href="#tools">Compare tools</a></nav>
+<main><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p>
+<section class="lead"><h2>Which data do you need?</h2>{{ content }}</section>
+<h2 id="tools">Compare sample fields</h2>
+<p>Published by om_kh. Examples use fictional data. Field availability varies. Check current prices and any supplier fees on Apify before running.</p>
+<div class="grid">
+{% for entry in site.data.previews %}{% assign slug = entry[0] %}{% assign sample = entry[1] %}{% if sample.group == page.category_name %}
+{% assign file_name = slug | append: '.md' %}{% assign listing = site.pages | where: "name", file_name | first %}
+<article id="{{ slug }}"><h3><a href="../actors/{{ slug }}.html">{{ listing.title | default: slug | escape }}</a></h3>
+<p>{{ sample.q | escape }}</p><small>{% for cell in sample.cells limit:3 %}{{ cell.label | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</small>
+<div class="links"><a href="../actors/{{ slug }}.html">View example</a><a href="https://apify.com/om_kh/{{ slug }}">Open on Apify ↗</a></div></article>
+{% endif %}{% endfor %}
+</div></main><footer><a href="../measurement.html">Anonymous click counts and privacy</a></footer>
+<script defer src="../events.js" data-endpoint="https://omkh-catalogue-count.catalogue-stats.workers.dev/count"></script></body></html>

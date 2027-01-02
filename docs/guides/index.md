@@ -7,6 +7,10 @@ description: "Step-by-step guides to get YouTube transcripts and comments, Googl
 
 # Guides
 
+Compare sample fields before running an Actor
+
+[Shopping and suppliers](product-prices.html) · [Reviews and places](maps-reviews.html) · [Jobs and companies](jobs-hiring.html) · [Video and creators](video-creators.html) · [Travel and property](travel-property.html) · [Advertising and search](ads-search.html) · [Communities and publishing](community-posts.html)
+
 **Try a spreadsheet exercise** · [Hiring links](google-jobs-sheets-duplicates.md) · [Offres en français](offres-emploi-google-sheets.md) · [Hotel quotes](hotel-price-comparison-google-sheets.md) · [All 102 tools on SilentCoreTech](https://silentcoretech.com/products/data-robots/)
 
 **[Check duplicate rows in your CSV](../sheet-kit/)** · Download [102 free spreadsheet templates](../sheet-kit/sheet-kit.zip). Try fictional examples or check a file on your device. No account or API key needed for the checks.

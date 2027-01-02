@@ -9,6 +9,8 @@ description: "Use a sample CSV to compare hotel prices for the same stay, handle
 
 # Compare Google Hotels rates in Google Sheets without counting blanks as zero
 
+[See sample fields and inputs](../actors/google-hotels-scraper.html)
+
 The cheapest quoted night in [this four-row CSV](../sheet-kit/csv/google-hotels-scraper.csv) is **112 USD**. Park Inn has no quote and Harbour House appears twice. Treating a missing quote as zero would pick the wrong hotel.
 
 [Inspect the fictional rates](../sheet-kit/?src=guide#google-hotels-scraper)

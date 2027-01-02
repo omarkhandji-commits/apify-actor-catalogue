@@ -7,6 +7,8 @@ description: "Get AliExpress products for any keyword with the seller's own pric
 
 # AliExpress Search API — Real Seller Prices, Units Sold, Ratings
 
+[See sample fields and inputs](../actors/aliexpress-search-scraper.html)
+
 ## How do I scrape AliExpress search results with real prices?
 
 Use the **AliExpress Search Scraper**. Give it keywords or AliExpress search links, pick a sort (best match, most

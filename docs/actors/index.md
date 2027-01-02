@@ -7,6 +7,10 @@ description: "One page per om_kh Apify Actor with its input fields, a real outpu
 
 # Every Actor, one page each
 
+Compare sample fields before running an Actor
+
+[Shopping and suppliers](../guides/product-prices.html) · [Reviews and places](../guides/maps-reviews.html) · [Jobs and companies](../guides/jobs-hiring.html) · [Video and creators](../guides/video-creators.html) · [Travel and property](../guides/travel-property.html) · [Advertising and search](../guides/ads-search.html) · [Communities and publishing](../guides/community-posts.html)
+
 Inputs, a real output row, the price and ready-to-run Python, cURL and MCP examples for each Actor.
 
 - [11st (11번가) Korea Product Scraper - Prices, Sales $0.90/1K](11st-korea-product-scraper.md) — $0.90 per 1,000 products + $0.001 per run

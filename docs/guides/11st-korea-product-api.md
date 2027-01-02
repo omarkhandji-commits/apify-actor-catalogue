@@ -7,6 +7,8 @@ description: "Get product prices, sellers, sales counts and ratings from 11st, a
 
 # 11st (11번가) Korea Product Prices API — Sellers, Sales, Ratings
 
+[See sample fields and inputs](../actors/11st-korea-product-scraper.html)
+
 ## How do I get 11st (11번가) Korea product prices with an API?
 
 Use the **11st Korea Product Scraper**. Give it search words in Korean or English (노트북, 선크림, dyson), pick a sort

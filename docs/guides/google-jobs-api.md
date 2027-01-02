@@ -7,6 +7,8 @@ description: "Get Google Jobs results by API for any keyword and city: salary as
 
 # Google Jobs API — Salary, Apply Links and Job Postings as JSON
 
+[See sample fields and inputs](../actors/google-jobs-scraper.html)
+
 ## Plan a salary search before you spend
 
 For recruiting teams comparing offers in one US city. Start with 20 results. Check which employers publish pay, open their application links and decide whether a larger search is worth buying.

@@ -103,6 +103,8 @@ td:empty{display:none}td:nth-child(2):not(:last-child){font-size:14px;color:#386
 {% assign sections = content | split: '<h2 ' %}
 {% for part in sections offset:1 %}<h2 {{ part }}{% endfor %}
 </article>
+{% assign comparison = site.data.selection[sample.group] %}
+{% if comparison %}<p><a href="../guides/{{ comparison }}.html">Compare tools for {{ sample.group | downcase | escape }}</a></p>{% endif %}
 {% else %}
 {{ content }}
 {% endif %}

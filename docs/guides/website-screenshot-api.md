@@ -7,6 +7,8 @@ description: "Take full-page or viewport screenshots of up to 1,000 URLs as PNG,
 
 # How do I take screenshots of many websites with an API?
 
+[See sample fields and inputs](../actors/website-screenshot-api.html)
+
 Use the **[Website Screenshot API (om_kh)](https://apify.com/om_kh/website-screenshot-api)** on Apify. Give it a list of URLs; it opens each one in a real Chrome browser and returns one row per page with a **public link to the PNG, JPEG or PDF**, the final URL, the HTTP status, the page title and the load time.
 
 *Written by the maker of the Actor (om_kh). Prices of other Actors were read from the Apify Store on 2026-10-18.*

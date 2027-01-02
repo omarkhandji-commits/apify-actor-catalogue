@@ -11,6 +11,8 @@ description: "Find repeated Google Jobs application links, separate missing URLs
 
 # How to count unique Google Jobs links in Google Sheets
 
+[See sample fields and inputs](../actors/google-jobs-scraper.html)
+
 Four rows can represent only **two distinct application links**. In this [fictional jobs CSV](../sheet-kit/csv/google-jobs-scraper.csv), Harbor Studio appears twice, Field Studio has one link and Cedar Labs has none.
 
 [Try the four rows in the browser](../sheet-kit/?src=guide#google-jobs-scraper) · [Guide en français](offres-emploi-google-sheets.md)

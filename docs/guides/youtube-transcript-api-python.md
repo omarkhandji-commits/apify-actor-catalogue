@@ -7,6 +7,8 @@ description: "Get the transcript of any YouTube video as text, timestamped segme
 
 # YouTube Transcript API in Python — No API Key, With Timestamps
 
+[See sample fields and inputs](../actors/youtube-transcript-api.html)
+
 ## How do I get the transcript of a YouTube video with an API?
 
 Call the **YouTube Transcript API** Actor on Apify with a list of video URLs. It returns, for each video, the full text, timestamped segments, the caption language and, on request, SRT, VTT or ~250-word RAG chunks with start and end seconds. No YouTube API key, no OAuth, no cookies. Videos without captions are never charged.

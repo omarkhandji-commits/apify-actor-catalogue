@@ -2,6 +2,10 @@
 
 ## Pick a workflow by task
 
+Compare sample fields before running an Actor
+
+[Shopping and suppliers](guides/product-prices.html) · [Reviews and places](guides/maps-reviews.html) · [Jobs and companies](guides/jobs-hiring.html) · [Video and creators](guides/video-creators.html) · [Travel and property](guides/travel-property.html) · [Advertising and search](guides/ads-search.html) · [Communities and publishing](guides/community-posts.html)
+
 [Try 22 free calculators for pricing, leads, jobs and social monitoring](guides/decision-tools.html) · Edit sample numbers and download CSV results.
 
 **Try two sample exports** · [LinkedIn Ad Library monitoring](guides/linkedin-ad-monitor.html) · [LinkedIn company headcount tracker](guides/linkedin-headcount-tracker.html) · [Telegram channel view tracking](guides/telegram-post-views.html) · [1688 supplier price and MOQ tracker](guides/1688-minimum-order.html) · [1688 reverse image search comparison](guides/1688-photo-compare.html)
