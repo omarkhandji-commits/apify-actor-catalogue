@@ -92,7 +92,7 @@ The complete list of **102 public Actors**, with what each one returns and its c
 | Actor | What you get | Price |
 |---|---|---|
 | [Google News Scraper - Headlines, Source, Date, API](https://apify.com/om_kh/google-news-scraper) | Monitor brand mentions with the Google News scraper API. Search by keyword, topic, location or date. Check original links, publisher domains and publication times by language and country. No Google News API key required. $1.50 per 1,000 articles. | **$1.50 per 1,000 articles**, no start fee |
-| [Polymarket & Kalshi API - Prediction Market Odds](https://apify.com/om_kh/kalshi-polymarket-scraper) | Polymarket & Kalshi API: prediction-market odds in one table: implied probability, yes price, bid/ask, spread, 24h move, volume, liquidity, open interest, close time, rules, optional live order book. Open or resolved markets, any topic. Optional AI reading. $3/1K markets. | $3 per 1,000 markets + $0.001 per run |
+| [Polymarket & Kalshi API - Prediction Market Odds](https://apify.com/om_kh/kalshi-polymarket-scraper) | Get Kalshi and Polymarket odds together in one table. Search any topic and compare implied probability, yes price, bid/ask, spread and volume. Also 24h move, liquidity, open interest, close time and rules. Open or resolved markets, optional live order book and AI reading. $3 per 1,000 markets. | $3 per 1,000 markets + $0.001 per run |
 
 ## Real estate
 
